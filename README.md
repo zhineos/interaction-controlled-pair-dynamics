@@ -10,7 +10,7 @@
 
 Registered protocols, solvers, verifiers, certificate receipts and a Lean 4 formalization for the paper *Interaction-Controlled Pair Dynamics in a Molecular Hubbard Model* (D. Souza). Part of the research programme *Geometry, Spectral Selection and Dynamics in Correlated Fermion Systems*, with [hubbard-spectral-moments](https://github.com/zhineos/hubbard-spectral-moments) and [hubbard-graph-theorems](https://github.com/zhineos/hubbard-graph-theorems).
 
-The scientific content is final. This repository is not yet released or archived; a Zenodo DOI will be added at the first release.
+Release v1.0.0 is archived on Zenodo as [doi:10.5281/zenodo.24863709](https://doi.org/10.5281/zenodo.24863709), with the numerical archives and the DYN-04 checkpoints that are too large for git.
 
 ## Results
 
@@ -82,7 +82,7 @@ The audit checks 67 declarations in 10 modules. Each depends only on `propext`, 
 
 ## Data on Zenodo
 
-The numerical archives (`data/`, 456 files, about 700 MB) and the 147 DYN-04 production checkpoints (8.0 GB) are too large for git. They are archived with a snapshot of this repository and the paper PDFs in the Zenodo record [doi:ZENODO-DOI](https://doi.org/ZENODO-DOI). Unpack both archives at the repository root; they restore the paths the code expects:
+The numerical archives (`data/`, 456 files, about 700 MB) and the 147 DYN-04 production checkpoints (8.0 GB) are too large for git. They are archived with a snapshot of this repository and the paper PDFs in the Zenodo record [doi:10.5281/zenodo.24863709](https://doi.org/10.5281/zenodo.24863709). Unpack both archives at the repository root; they restore the paths the code expects:
 
 ```sh
 tar -xzf interaction-controlled-pair-dynamics-data-v1.0.0.tar.gz
@@ -131,4 +131,4 @@ The reviews cited here are independent AI-assisted reviews and computational rep
 
 ## Citation and license
 
-Author: D. Souza (ORCID [0000-0003-2671-9227](https://orcid.org/0000-0003-2671-9227)). Cite the paper and this repository; see [`CITATION.cff`](CITATION.cff). Licensed under Apache-2.0 (see [`LICENSE`](LICENSE)), as for the other repositories of the programme.
+Author: D. Souza (ORCID [0000-0003-2671-9227](https://orcid.org/0000-0003-2671-9227)). Cite the paper and this repository: release v1.0.0, [doi:10.5281/zenodo.24863709](https://doi.org/10.5281/zenodo.24863709); see [`CITATION.cff`](CITATION.cff). Licensed under Apache-2.0 (see [`LICENSE`](LICENSE)), as for the other repositories of the programme.

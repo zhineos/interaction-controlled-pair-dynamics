@@ -1,8 +1,11 @@
-# Citation metadata. At the first release add version, date-released and the Zenodo version doi;
-# each later release needs a new version, date-released and doi. Add the arXiv identifier when posted.
+# Citation metadata. doi is the Zenodo version DOI of this release; each new release needs a new
+# version, date-released and doi. Add the arXiv identifier when posted.
 cff-version: 1.2.0
 message: "If you use these records, solvers, certificates or the Lean formalization, please cite the paper and this repository."
 type: software
+version: 1.0.0
+date-released: "2026-12-05"
+doi: "10.5281/zenodo.24863709"
 title: "Interaction-Controlled Pair Dynamics: Records, Certificates and Lean Formalization"
 abstract: >-
   Registered protocols, solvers, verifiers, certificate receipts and a Lean 4 formalization for
