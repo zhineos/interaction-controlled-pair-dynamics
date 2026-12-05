@@ -1,0 +1,70 @@
+{
+  "scope": "Local synthetic diagnostic in anonymous process memory only; no slab/data files or disk-backed buffers",
+  "host": "callisto",
+  "python": "3.13.11",
+  "kernel": "6.12.117+deb13-amd64",
+  "started": "2026-12-03T05:58:43.593137+01:00",
+  "bytes_per_trial": 67108864,
+  "four_process_waves": [
+    [
+      {
+        "cpu": 0,
+        "pid": 81575,
+        "trials": 16,
+        "mismatches": [],
+        "seconds": 0.8299120289739221
+      },
+      {
+        "cpu": 1,
+        "pid": 81576,
+        "trials": 16,
+        "mismatches": [],
+        "seconds": 0.8208531381096691
+      },
+      {
+        "cpu": 2,
+        "pid": 81577,
+        "trials": 16,
+        "mismatches": [],
+        "seconds": 0.8111049919389188
+      },
+      {
+        "cpu": 3,
+        "pid": 81578,
+        "trials": 16,
+        "mismatches": [],
+        "seconds": 0.8411419249605387
+      }
+    ],
+    [
+      {
+        "cpu": 12,
+        "pid": 81585,
+        "trials": 16,
+        "mismatches": [],
+        "seconds": 0.7648841980844736
+      },
+      {
+        "cpu": 13,
+        "pid": 81586,
+        "trials": 16,
+        "mismatches": [],
+        "seconds": 0.7769907338079065
+      },
+      {
+        "cpu": 14,
+        "pid": 81587,
+        "trials": 16,
+        "mismatches": [],
+        "seconds": 0.7967591809574515
+      },
+      {
+        "cpu": 15,
+        "pid": 81588,
+        "trials": 16,
+        "mismatches": [],
+        "seconds": 0.78823979687877
+      }
+    ]
+  ]
+}

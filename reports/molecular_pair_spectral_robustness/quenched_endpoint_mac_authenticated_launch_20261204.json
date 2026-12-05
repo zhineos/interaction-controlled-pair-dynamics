@@ -1,0 +1,33 @@
+{
+ "scope": "Authenticated launch check on the registered Mac host: archived inputs, preflight reproduction, row sums, nonzero-field gauge/derivative cross-check at j=73,193 with negative control. No time evolution.",
+ "started": "2026-12-04T22:36:52.024584+01:00",
+ "seconds": 8.75,
+ "platform": {
+  "system": "Darwin",
+  "machine": "arm64",
+  "python": "3.13.11"
+ },
+ "environment_record": "reports/molecular_pair_spectral_robustness/quenched_endpoint_mac_environment_20261204.json",
+ "environment_check": "passed",
+ "preflight_record": "reports/molecular_pair_spectral_robustness/quenched_endpoint_launch_preflight_20261202.json",
+ "preflight_sha256": "8759423c9ba012b7293ab9718f20898f332960edfe4a4c9c6a22a53f9a9f70b0",
+ "preflight_reproduced": true,
+ "jobs": [
+  "nominal/0",
+  "nominal/1",
+  "nominal/2",
+  "nominal/3",
+  "raw/0",
+  "raw/1",
+  "raw/2",
+  "raw/3"
+ ],
+ "receiving_row_norm_eV": {
+  "nominal": "67204651/100000000",
+  "raw": "67204651/100000000"
+ },
+ "launch_phase_radius_max": "4526027254965357/2475880078570760549798248448",
+ "launch_allowance_max_eV": "304170082086434834275407/61897001964269013744956211200000000",
+ "c_length_A": "84161/10000",
+ "field_checks": "passed (both scores, all eight receiver/fiber pairs; donor-phase negative control rejected)"
+}

@@ -1,0 +1,536 @@
+{
+  "scope": "Registered static pilot only; no native leakage or full pole contrast certification.",
+  "grid": [
+    64,
+    64
+  ],
+  "frames": {
+    "nominal/0/0": {
+      "test_energies_eV": [
+        2.3669088241852387,
+        2.3669088641852394,
+        2.3869088441852386
+      ],
+      "levels_above_tests": [
+        {
+          "count": 4,
+          "inertia_margin": 8.489873815362936e-09,
+          "max_solve_residual_abs1": 5.189452383438932e-15,
+          "entry_resolvent_error_bound": 2.029476807927419e-14
+        },
+        {
+          "count": 3,
+          "inertia_margin": 8.489878679830921e-09,
+          "max_solve_residual_abs1": 5.178610361714077e-15,
+          "entry_resolvent_error_bound": 2.0252366605991672e-14
+        },
+        {
+          "count": 3,
+          "inertia_margin": 0.005564502729047284,
+          "max_solve_residual_abs1": 5.1757304496934125e-15,
+          "entry_resolvent_error_bound": 1.9852903378167514e-14
+        }
+      ],
+      "launch": {
+        "state_norm_bounds": [
+          1.0000000000000018,
+          1.000000000000005
+        ],
+        "residual_upper_eV": 2.0681974748413442e-14,
+        "excluded_spectrum_distance_lower_eV": 0.01999999999999957,
+        "normalized_vector_phase_distance_upper": 1.4624364592932388e-12
+      }
+    },
+    "raw/0/0": {
+      "test_energies_eV": [
+        2.367168522315472,
+        2.367168562315473,
+        2.387168542315472
+      ],
+      "levels_above_tests": [
+        {
+          "count": 4,
+          "inertia_margin": 8.492873844233506e-09,
+          "max_solve_residual_abs1": 5.169150697759141e-15,
+          "entry_resolvent_error_bound": 2.0210241320645765e-14
+        },
+        {
+          "count": 3,
+          "inertia_margin": 8.492867770507419e-09,
+          "max_solve_residual_abs1": 5.161832333094864e-15,
+          "entry_resolvent_error_bound": 2.0181627336774625e-14
+        },
+        {
+          "count": 3,
+          "inertia_margin": 0.00507290944055792,
+          "max_solve_residual_abs1": 5.165234017411037e-15,
+          "entry_resolvent_error_bound": 1.9807708672695115e-14
+        }
+      ],
+      "launch": {
+        "state_norm_bounds": [
+          1.0000000000000047,
+          1.0000000000000082
+        ],
+        "residual_upper_eV": 1.9660560930833656e-14,
+        "excluded_spectrum_distance_lower_eV": 0.01999999999999957,
+        "normalized_vector_phase_distance_upper": 1.3902115956124027e-12
+      }
+    },
+    "nominal/0/1": {
+      "test_energies_eV": [
+        2.3669088241852383,
+        2.366908864185239,
+        2.386908844185238
+      ],
+      "levels_above_tests": [
+        {
+          "count": 4,
+          "inertia_margin": 8.489871048322567e-09,
+          "max_solve_residual_abs1": 5.190265535068296e-15,
+          "entry_resolvent_error_bound": 2.0297948130368585e-14
+        },
+        {
+          "count": 3,
+          "inertia_margin": 8.489882990110378e-09,
+          "max_solve_residual_abs1": 5.151871225635153e-15,
+          "entry_resolvent_error_bound": 2.0147795929927414e-14
+        },
+        {
+          "count": 3,
+          "inertia_margin": 0.005564502729044012,
+          "max_solve_residual_abs1": 5.1820527036117186e-15,
+          "entry_resolvent_error_bound": 1.9877154080052473e-14
+        }
+      ],
+      "launch": {
+        "state_norm_bounds": [
+          1.0000000000000027,
+          1.0000000000000062
+        ],
+        "residual_upper_eV": 2.5314014389335028e-14,
+        "excluded_spectrum_distance_lower_eV": 0.01999999999999957,
+        "normalized_vector_phase_distance_upper": 1.7899711233752993e-12
+      }
+    },
+    "raw/0/1": {
+      "test_energies_eV": [
+        2.3671685223154655,
+        2.367168562315466,
+        2.3871685423154654
+      ],
+      "levels_above_tests": [
+        {
+          "count": 4,
+          "inertia_margin": 8.49287416492699e-09,
+          "max_solve_residual_abs1": 5.168608596672898e-15,
+          "entry_resolvent_error_bound": 2.0208121824733756e-14
+        },
+        {
+          "count": 3,
+          "inertia_margin": 8.492861812834693e-09,
+          "max_solve_residual_abs1": 5.164054947548459e-15,
+          "entry_resolvent_error_bound": 2.0190317269674786e-14
+        },
+        {
+          "count": 3,
+          "inertia_margin": 0.005072909440560786,
+          "max_solve_residual_abs1": 5.156872108155743e-15,
+          "entry_resolvent_error_bound": 1.9775642310954792e-14
+        }
+      ],
+      "launch": {
+        "state_norm_bounds": [
+          1.0000000000000027,
+          1.0000000000000062
+        ],
+        "residual_upper_eV": 2.5852500624089568e-14,
+        "excluded_spectrum_distance_lower_eV": 0.01999999999999957,
+        "normalized_vector_phase_distance_upper": 1.8280478501923547e-12
+      }
+    },
+    "nominal/0/2": {
+      "test_energies_eV": [
+        2.366908824185238,
+        2.3669088641852385,
+        2.3869088441852377
+      ],
+      "levels_above_tests": [
+        {
+          "count": 4,
+          "inertia_margin": 8.489873357618665e-09,
+          "max_solve_residual_abs1": 5.182513489535025e-15,
+          "entry_resolvent_error_bound": 2.0267631643268764e-14
+        },
+        {
+          "count": 3,
+          "inertia_margin": 8.489878527462199e-09,
+          "max_solve_residual_abs1": 5.169276058635335e-15,
+          "entry_resolvent_error_bound": 2.0215862270898298e-14
+        },
+        {
+          "count": 3,
+          "inertia_margin": 0.005564502729044055,
+          "max_solve_residual_abs1": 5.182161123828967e-15,
+          "entry_resolvent_error_bound": 1.987756995489724e-14
+        }
+      ],
+      "launch": {
+        "state_norm_bounds": [
+          1.0000000000000022,
+          1.0000000000000058
+        ],
+        "residual_upper_eV": 2.3958131545647242e-14,
+        "excluded_spectrum_distance_lower_eV": 0.01999999999999957,
+        "normalized_vector_phase_distance_upper": 1.6940957280486848e-12
+      }
+    },
+    "raw/0/2": {
+      "test_energies_eV": [
+        2.3671685223154655,
+        2.367168562315466,
+        2.3871685423154654
+      ],
+      "levels_above_tests": [
+        {
+          "count": 4,
+          "inertia_margin": 8.492874171074793e-09,
+          "max_solve_residual_abs1": 5.168608596672898e-15,
+          "entry_resolvent_error_bound": 2.0208121824733756e-14
+        },
+        {
+          "count": 3,
+          "inertia_margin": 8.492861794567504e-09,
+          "max_solve_residual_abs1": 5.164054947548459e-15,
+          "entry_resolvent_error_bound": 2.0190317269674786e-14
+        },
+        {
+          "count": 3,
+          "inertia_margin": 0.005072909440560921,
+          "max_solve_residual_abs1": 5.156872108155743e-15,
+          "entry_resolvent_error_bound": 1.9775642310954792e-14
+        }
+      ],
+      "launch": {
+        "state_norm_bounds": [
+          1.000000000000003,
+          1.0000000000000067
+        ],
+        "residual_upper_eV": 2.5775500333185145e-14,
+        "excluded_spectrum_distance_lower_eV": 0.01999999999999957,
+        "normalized_vector_phase_distance_upper": 1.8226031074071686e-12
+      }
+    },
+    "nominal/0/3": {
+      "test_energies_eV": [
+        2.3669088241852405,
+        2.366908864185241,
+        2.3869088441852404
+      ],
+      "levels_above_tests": [
+        {
+          "count": 4,
+          "inertia_margin": 8.489819778625649e-09,
+          "max_solve_residual_abs1": 5.396033554878889e-15,
+          "entry_resolvent_error_bound": 2.11026600598034e-14
+        },
+        {
+          "count": 3,
+          "inertia_margin": 8.489878575491384e-09,
+          "max_solve_residual_abs1": 5.182676119860898e-15,
+          "entry_resolvent_error_bound": 2.0268266860841754e-14
+        },
+        {
+          "count": 3,
+          "inertia_margin": 0.005564502729045529,
+          "max_solve_residual_abs1": 5.180602583206019e-15,
+          "entry_resolvent_error_bound": 1.987159175400379e-14
+        }
+      ],
+      "launch": {
+        "state_norm_bounds": [
+          1.0000000000000022,
+          1.0000000000000056
+        ],
+        "residual_upper_eV": 2.249902681687773e-14,
+        "excluded_spectrum_distance_lower_eV": 0.01999999999999957,
+        "normalized_vector_phase_distance_upper": 1.5909214432312548e-12
+      }
+    },
+    "raw/0/3": {
+      "test_energies_eV": [
+        2.3671685223154713,
+        2.367168562315472,
+        2.387168542315471
+      ],
+      "levels_above_tests": [
+        {
+          "count": 4,
+          "inertia_margin": 8.492874158676938e-09,
+          "max_solve_residual_abs1": 5.169909639279881e-15,
+          "entry_resolvent_error_bound": 2.0213208614922784e-14
+        },
+        {
+          "count": 3,
+          "inertia_margin": 8.492869134032033e-09,
+          "max_solve_residual_abs1": 5.1570211859544595e-15,
+          "entry_resolvent_error_bound": 2.0162816811289827e-14
+        },
+        {
+          "count": 3,
+          "inertia_margin": 0.005072909440512944,
+          "max_solve_residual_abs1": 5.345062500244914e-15,
+          "entry_resolvent_error_bound": 2.0497317350059874e-14
+        }
+      ],
+      "launch": {
+        "state_norm_bounds": [
+          1.000000000000005,
+          1.0000000000000084
+        ],
+        "residual_upper_eV": 2.0725704757599077e-14,
+        "excluded_spectrum_distance_lower_eV": 0.01999999999999957,
+        "normalized_vector_phase_distance_upper": 1.4655286378968853e-12
+      }
+    },
+    "nominal/128/0": {
+      "test_energies_eV": [
+        2.367996282685879,
+        2.3679963226858796,
+        2.387996302685879
+      ],
+      "levels_above_tests": [
+        {
+          "count": 4,
+          "inertia_margin": 8.494069575877882e-09,
+          "max_solve_residual_abs1": 5.184085582685129e-15,
+          "entry_resolvent_error_bound": 2.0252247537863532e-14
+        },
+        {
+          "count": 3,
+          "inertia_margin": 8.494053367428975e-09,
+          "max_solve_residual_abs1": 5.1910786866976604e-15,
+          "entry_resolvent_error_bound": 2.0279566139031082e-14
+        },
+        {
+          "count": 3,
+          "inertia_margin": 0.005223620008652764,
+          "max_solve_residual_abs1": 5.186687667899094e-15,
+          "entry_resolvent_error_bound": 1.9874207712247707e-14
+        }
+      ]
+    },
+    "raw/128/0": {
+      "test_energies_eV": [
+        2.3681283661381425,
+        2.368128406138143,
+        2.3881283861381424
+      ],
+      "levels_above_tests": [
+        {
+          "count": 4,
+          "inertia_margin": 8.496158537021275e-09,
+          "max_solve_residual_abs1": 5.153456871312413e-15,
+          "entry_resolvent_error_bound": 2.0129996062136765e-14
+        },
+        {
+          "count": 3,
+          "inertia_margin": 8.496140997069915e-09,
+          "max_solve_residual_abs1": 5.169150697759141e-15,
+          "entry_resolvent_error_bound": 2.0191297166997793e-14
+        },
+        {
+          "count": 3,
+          "inertia_margin": 0.004777299525547027,
+          "max_solve_residual_abs1": 5.141178281709015e-15,
+          "entry_resolvent_error_bound": 1.9697333820121798e-14
+        }
+      ]
+    },
+    "nominal/128/1": {
+      "test_energies_eV": [
+        2.367971130547561,
+        2.3679711705475617,
+        2.387971150547561
+      ],
+      "levels_above_tests": [
+        {
+          "count": 4,
+          "inertia_margin": 8.493956982681896e-09,
+          "max_solve_residual_abs1": 5.176265774516077e-15,
+          "entry_resolvent_error_bound": 2.02221952835689e-14
+        },
+        {
+          "count": 3,
+          "inertia_margin": 8.493975450348547e-09,
+          "max_solve_residual_abs1": 5.166453744855083e-15,
+          "entry_resolvent_error_bound": 2.018386169132376e-14
+        },
+        {
+          "count": 3,
+          "inertia_margin": 0.00523151239875907,
+          "max_solve_residual_abs1": 5.1822424389919035e-15,
+          "entry_resolvent_error_bound": 1.985765306252211e-14
+        }
+      ]
+    },
+    "raw/128/1": {
+      "test_energies_eV": [
+        2.36810617763022,
+        2.3681062176302206,
+        2.38810619763022
+      ],
+      "levels_above_tests": [
+        {
+          "count": 4,
+          "inertia_margin": 8.49600198291295e-09,
+          "max_solve_residual_abs1": 5.3914678355349514e-15,
+          "entry_resolvent_error_bound": 2.1060150625454606e-14
+        },
+        {
+          "count": 3,
+          "inertia_margin": 8.496067716442578e-09,
+          "max_solve_residual_abs1": 5.1688254371073954e-15,
+          "entry_resolvent_error_bound": 2.0190464142724472e-14
+        },
+        {
+          "count": 3,
+          "inertia_margin": 0.004784151877482987,
+          "max_solve_residual_abs1": 5.1680664955866556e-15,
+          "entry_resolvent_error_bound": 1.980077112558111e-14
+        }
+      ]
+    },
+    "nominal/256/0": {
+      "test_energies_eV": [
+        2.371136356783529,
+        2.3711363967835295,
+        2.3911363767835287
+      ],
+      "levels_above_tests": [
+        {
+          "count": 4,
+          "inertia_margin": 8.506693725791564e-09,
+          "max_solve_residual_abs1": 5.1820255985574064e-15,
+          "entry_resolvent_error_bound": 2.0182305509274266e-14
+        },
+        {
+          "count": 3,
+          "inertia_margin": 8.50667770152009e-09,
+          "max_solve_residual_abs1": 5.184898734314493e-15,
+          "entry_resolvent_error_bound": 2.0193494652786494e-14
+        },
+        {
+          "count": 3,
+          "inertia_margin": 0.00423498239790647,
+          "max_solve_residual_abs1": 5.180711003423268e-15,
+          "entry_resolvent_error_bound": 1.9791772594167213e-14
+        }
+      ]
+    },
+    "raw/256/0": {
+      "test_energies_eV": [
+        2.37089428479083,
+        2.3708943247908305,
+        2.3908943047908298
+      ],
+      "levels_above_tests": [
+        {
+          "count": 4,
+          "inertia_margin": 8.506070462519285e-09,
+          "max_solve_residual_abs1": 5.165247569938193e-15,
+          "entry_resolvent_error_bound": 2.0121703184658277e-14
+        },
+        {
+          "count": 3,
+          "inertia_margin": 8.506087809550121e-09,
+          "max_solve_residual_abs1": 5.133480446284368e-15,
+          "entry_resolvent_error_bound": 1.9997950615499507e-14
+        },
+        {
+          "count": 3,
+          "inertia_margin": 0.003915653173862066,
+          "max_solve_residual_abs1": 4.948407135441092e-15,
+          "entry_resolvent_error_bound": 1.8908678112407472e-14
+        }
+      ]
+    },
+    "nominal/256/1": {
+      "test_energies_eV": [
+        2.371088322917891,
+        2.3710883629178916,
+        2.391088342917891
+      ],
+      "levels_above_tests": [
+        {
+          "count": 4,
+          "inertia_margin": 8.506567145830619e-09,
+          "max_solve_residual_abs1": 4.957622853907219e-15,
+          "entry_resolvent_error_bound": 1.9309232826368977e-14
+        },
+        {
+          "count": 3,
+          "inertia_margin": 8.506495449591297e-09,
+          "max_solve_residual_abs1": 5.179409960816285e-15,
+          "entry_resolvent_error_bound": 2.017306114008497e-14
+        },
+        {
+          "count": 3,
+          "inertia_margin": 0.004250159471061765,
+          "max_solve_residual_abs1": 5.170983677056999e-15,
+          "entry_resolvent_error_bound": 1.9755517771162118e-14
+        }
+      ]
+    },
+    "raw/256/1": {
+      "test_energies_eV": [
+        2.3708520330903617,
+        2.3708520730903624,
+        2.3908520530903616
+      ],
+      "levels_above_tests": [
+        {
+          "count": 4,
+          "inertia_margin": 8.505923372029603e-09,
+          "max_solve_residual_abs1": 5.167199133848667e-15,
+          "entry_resolvent_error_bound": 2.0130134015756322e-14
+        },
+        {
+          "count": 3,
+          "inertia_margin": 8.505839040467745e-09,
+          "max_solve_residual_abs1": 5.392496345291155e-15,
+          "entry_resolvent_error_bound": 2.1007835593212264e-14
+        },
+        {
+          "count": 3,
+          "inertia_margin": 0.0039289327888954095,
+          "max_solve_residual_abs1": 5.168933857324644e-15,
+          "entry_resolvent_error_bound": 1.975214426213961e-14
+        }
+      ]
+    }
+  },
+  "source_preparations": {
+    "nominal": {
+      "file": "data/molecular_pair_dynamics/short_arc/nominal_qualification/nominal_c_0.20_n64.npz",
+      "sha256": "7faf04ad1aad7267f81cf5ee3e2d783813a4b14ff8284712be637ef393e9a4eb"
+    },
+    "raw": {
+      "file": "data/molecular_pair_dynamics/short_arc/raw_reversal/raw_c_0.20_n64.npz",
+      "sha256": "b3b0b5fd62930ad8f39bf3d9d172aa25a4b25daaa90f9ccd3edfb44f077f374b"
+    }
+  },
+  "row_sum_eV_exact": {
+    "nominal": "67204651/100000000",
+    "raw": "67204651/100000000"
+  },
+  "free_to_four_poles_gap_eV_exact": "50855131/50000000",
+  "infidelity_upper_per_node": [
+    5.716326197402478e-05,
+    5.716326350468926e-05,
+    5.7163263302295604e-05,
+    5.716326238125458e-05
+  ],
+  "weighted_infidelity_upper": 5.716326279056608e-05,
+  "identity_for_counts": "negative eigenvalues of I-U J* (E-T)^-1 J count eigenvalues of H greater than E"
+}

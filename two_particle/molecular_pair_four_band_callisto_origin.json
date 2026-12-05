@@ -1,0 +1,48 @@
+{
+  "batch_sha256": "377c33f1429b733382dd92e3e04829e919b3717cbd243fd16640eb3d90398d78",
+  "job_sha256": "f617fd54593a81e66986d0e4c2135ab901480e0669d02d688f944715871fce74",
+  "model": {
+    "field_direction": "c",
+    "field_eV": "1/5000",
+    "frozen_model_sha256": "48c51a63045b6992b5335617a3a7782cb0a35c675f3ed8f6afbf0fefba2f0b45",
+    "production_registration_sha256": "c16ad4ffaecd1cfe4c57f84a58a3695a544835229c77a0967f91a354db28a7db",
+    "relative_grid": [
+      64,
+      64
+    ],
+    "schema": "molecular-pair-four-band-production/1",
+    "score_denominator": 2048,
+    "static_manifest_sha256": "3dbd7a15fbf8bc23bb86b3ac3bd0acbd5777ed231da627855caf49b2fbcc12b5",
+    "weights": [
+      "1/4",
+      "1/4",
+      "1/4",
+      "1/4"
+    ],
+    "wide_pilot_manifest_sha256": "9cfda8e7fdf992d32f397ea242c5f09059e7308fd4628aba605ebc795bb6470c"
+  },
+  "prefix_head_sha256": "fb69a3d0b48557a12ae941c419c53a1a4336150bd9c865a094db601db176a2be",
+  "preserved_files": {
+    "batch.json": "769ee43b202c695cbdfb627330725356f8468afb04235a2b1ba56644be3d58bd",
+    "interruption-1795786312304896000.json": "aacfe668d091e86df7ca1e361616c6175e32e73129ac3b2a447fa2d0c0061b64",
+    "nominal-0/budget.json": "a87dcea1d6b16299da7c76beac1b93a1441358a542be16b77a08434760a14d20",
+    "nominal-0/slab-00.json": "7e77a62095ecf1602cb4b84e4ae73c83d920def95cb483874e28d4c048861d02",
+    "nominal-0/slab-01.json": "f2bd3c869748720592095112c44cf767b02f4c84352a3ee5d5b2ba48466a6a09",
+    "nominal-0/slab-02.json": "2f836830681225ec7554bcd1f815894edd03515331651b1e1cd940154fda63be",
+    "nominal-0/slab-03.json": "e9329e0b3bbbbb76854b19c85c8b31664bb228627406fae9eef711c6ec9cd391",
+    "nominal-0/slab-04.json": "c29addd83c9f0b671d861fff01b1f751b76b7134229e412f0faf3b233e935a11",
+    "nominal-0/slab-05.json": "46d0b85c74008e8dc76620b1a47ae3790961970bda5ae0918d5ce3b018520b3f",
+    "nominal-0/slab-06.json": "d1562597d1bccad36ab4f4d9016fd6d0ac7d1540ee2008639465aef1b1987565",
+    "nominal-0/slab-07.json": "dc41ae373eba404396a0c6c7995114296d19633ba805d9e02dc370d678d27402",
+    "nominal-0/slab-08.json": "9190466f6bf82e60855b5c5abd4289ff685b1af4195e2231a7665b0752ec4981",
+    "nominal-0/slab-09.json": "4d94eb8b0982f2e7c51062fc25afedc8feaa2a1afe98a495b94e592d0526fd57",
+    "nominal-0/slab-10.json": "30b1aa8e35104951819f8e692f1b24b8dc718aee7435ac197b02272bb79c5313",
+    "nominal-0/slab-11.json": "226fad90c377930de4687fa76c8fbdae8e2171089bb604cd6eceef69ebce2601",
+    "nominal-0/slab-12.json": "7fd5471c07d66d4e2bb42d1c87a6e24a65a2a2f256830f3c6d6ae9b7be8e7e55",
+    "nominal-0/slab-13.json": "a1decbf8e4dc97ff6e64e842058261aeb70f011d3c510a04f9f78569435b0b8e",
+    "nominal-0/slab-14.json": "04630f517bfe11fe29da644f86ca469ae2aa18fe95ab21eec1c08bd4f4598022",
+    "nominal-0/slab-15.json": "f526dfac914ca0264b3a0a5db3da32af8e9a4e294d129864cc22cc1f4d21f0bc",
+    "nominal-0/slab-16.json": "d4566b334b071813ef49de95b95b77f966b75ab0ae424280b9eedbde6c6729fe"
+  },
+  "provenance": "Original production upstream manifests verified in full on the source machine; private archive dependencies were not copied."
+}

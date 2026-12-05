@@ -1,0 +1,117 @@
+{
+  "scope": "Read-only diagnostics on original synthetic slabs; not propagation or requalification",
+  "host": "callisto",
+  "python": "3.13.11",
+  "kernel": "6.12.117+deb13-amd64",
+  "started": "2026-12-03T05:59:20.782819+01:00",
+  "expected_slab_digest": [
+    "788d53e95f15f506aeefcf80f7f141d3e3ac0c55c44cb9cdf58f7c5f91c285b6",
+    "2b9dfa406040c7d3aa7d814b74352b29f9bb27c0241deea13ea8e5c77db50acd",
+    "bc8a9ffc6a97007d49ce3dc6652a5bf8016fb8b0431e404467541618ec0600cb",
+    "e67833eedbe3e857e803f589a8b8451b1186b3b447546ae6821b11f847762603"
+  ],
+  "measurements": {
+    "buffered": [
+      {
+        "worker": 0,
+        "bytes": 67337413,
+        "trials_attempted": 12,
+        "mismatches": [],
+        "read_errors": [],
+        "seconds": 0.6480497519951314
+      },
+      {
+        "worker": 1,
+        "bytes": 67337107,
+        "trials_attempted": 12,
+        "mismatches": [],
+        "read_errors": [],
+        "seconds": 0.6621815299149603
+      },
+      {
+        "worker": 2,
+        "bytes": 67337384,
+        "trials_attempted": 12,
+        "mismatches": [],
+        "read_errors": [],
+        "seconds": 0.682438557036221
+      },
+      {
+        "worker": 3,
+        "bytes": 67337297,
+        "trials_attempted": 12,
+        "mismatches": [],
+        "read_errors": [],
+        "seconds": 0.6566473538987339
+      }
+    ],
+    "mapped": [
+      {
+        "worker": 0,
+        "bytes": 67337413,
+        "trials_attempted": 12,
+        "mismatches": [],
+        "read_errors": [],
+        "seconds": 0.3945317149627954
+      },
+      {
+        "worker": 1,
+        "bytes": 67337107,
+        "trials_attempted": 12,
+        "mismatches": [],
+        "read_errors": [],
+        "seconds": 0.3969770879484713
+      },
+      {
+        "worker": 2,
+        "bytes": 67337384,
+        "trials_attempted": 12,
+        "mismatches": [],
+        "read_errors": [],
+        "seconds": 0.3952874280512333
+      },
+      {
+        "worker": 3,
+        "bytes": 67337297,
+        "trials_attempted": 12,
+        "mismatches": [],
+        "read_errors": [],
+        "seconds": 0.3951471440959722
+      }
+    ],
+    "direct_aligned_prefix": [
+      {
+        "worker": 0,
+        "bytes": 67337413,
+        "trials_attempted": 12,
+        "mismatches": [],
+        "read_errors": [],
+        "seconds": 1.1803341580089182
+      },
+      {
+        "worker": 1,
+        "bytes": 67337107,
+        "trials_attempted": 12,
+        "mismatches": [],
+        "read_errors": [],
+        "seconds": 1.2425587931647897
+      },
+      {
+        "worker": 2,
+        "bytes": 67337384,
+        "trials_attempted": 12,
+        "mismatches": [],
+        "read_errors": [],
+        "seconds": 1.2476493949070573
+      },
+      {
+        "worker": 3,
+        "bytes": 67337297,
+        "trials_attempted": 12,
+        "mismatches": [],
+        "read_errors": [],
+        "seconds": 1.3010401639621705
+      }
+    ]
+  }
+}

@@ -1,0 +1,115 @@
+{
+ "scope": "Concurrent reads of volatile sealed memfd patterns (SHAKE-256 labels); no project data.",
+ "host": "mac.home",
+ "python": "3.13.11",
+ "kernel": "25.6.0",
+ "started": "2026-12-03T19:37:47.288730+01:00",
+ "finished": "2026-12-03T19:37:55.306779+01:00",
+ "bytes_per_trial": 67108864,
+ "trials_per_method_per_worker": 12,
+ "expected_sha256_computed_off_host": [
+  "4dee59d762153706d7b2a6abc9a0eeeeb067f0a68b9c6c72d9644df1ba8a3125",
+  "36c2d3cc0c27cee596fbc3ecdcd39c978ea0a3516f09cee0ff09025aa3591eea",
+  "eab5685fe40085f1620b51f81a13ce9435a01859ced8e7856c4f114c2b3365f8",
+  "9da98471429e572304a108fcabac2b6884b52d59804592e0535927dd61eed4df"
+ ],
+ "generated_matches_expected": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "initial_read_matches_expected": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "cpu_regeneration_equal": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "mismatch_totals_of_48": {
+  "split": 0,
+  "whole": 0,
+  "chunked": 0
+ },
+ "trials_with_differing_methods": 0,
+ "workers": [
+  {
+   "worker": 0,
+   "generated": [
+    "4dee59d762153706d7b2a6abc9a0eeeeb067f0a68b9c6c72d9644df1ba8a3125",
+    "4dee59d762153706d7b2a6abc9a0eeeeb067f0a68b9c6c72d9644df1ba8a3125"
+   ],
+   "cpu_regeneration_equal": true,
+   "mismatches": {
+    "split": [],
+    "whole": [],
+    "chunked": []
+   },
+   "differing_methods_trials": [],
+   "initial_read": [
+    "4dee59d762153706d7b2a6abc9a0eeeeb067f0a68b9c6c72d9644df1ba8a3125",
+    "4dee59d762153706d7b2a6abc9a0eeeeb067f0a68b9c6c72d9644df1ba8a3125"
+   ]
+  },
+  {
+   "worker": 1,
+   "generated": [
+    "36c2d3cc0c27cee596fbc3ecdcd39c978ea0a3516f09cee0ff09025aa3591eea",
+    "36c2d3cc0c27cee596fbc3ecdcd39c978ea0a3516f09cee0ff09025aa3591eea"
+   ],
+   "cpu_regeneration_equal": true,
+   "mismatches": {
+    "split": [],
+    "whole": [],
+    "chunked": []
+   },
+   "differing_methods_trials": [],
+   "initial_read": [
+    "36c2d3cc0c27cee596fbc3ecdcd39c978ea0a3516f09cee0ff09025aa3591eea",
+    "36c2d3cc0c27cee596fbc3ecdcd39c978ea0a3516f09cee0ff09025aa3591eea"
+   ]
+  },
+  {
+   "worker": 2,
+   "generated": [
+    "eab5685fe40085f1620b51f81a13ce9435a01859ced8e7856c4f114c2b3365f8",
+    "eab5685fe40085f1620b51f81a13ce9435a01859ced8e7856c4f114c2b3365f8"
+   ],
+   "cpu_regeneration_equal": true,
+   "mismatches": {
+    "split": [],
+    "whole": [],
+    "chunked": []
+   },
+   "differing_methods_trials": [],
+   "initial_read": [
+    "eab5685fe40085f1620b51f81a13ce9435a01859ced8e7856c4f114c2b3365f8",
+    "eab5685fe40085f1620b51f81a13ce9435a01859ced8e7856c4f114c2b3365f8"
+   ]
+  },
+  {
+   "worker": 3,
+   "generated": [
+    "9da98471429e572304a108fcabac2b6884b52d59804592e0535927dd61eed4df",
+    "9da98471429e572304a108fcabac2b6884b52d59804592e0535927dd61eed4df"
+   ],
+   "cpu_regeneration_equal": true,
+   "mismatches": {
+    "split": [],
+    "whole": [],
+    "chunked": []
+   },
+   "differing_methods_trials": [],
+   "initial_read": [
+    "9da98471429e572304a108fcabac2b6884b52d59804592e0535927dd61eed4df",
+    "9da98471429e572304a108fcabac2b6884b52d59804592e0535927dd61eed4df"
+   ]
+  }
+ ],
+ "clean": true
+}

@@ -1,0 +1,65 @@
+{
+ "distributions": {
+  "contourpy": {
+   "record_sha256": "5c7e78edb2d06ef5520bfc8fa9bcae26553aa66b77e9796c4bfa8bb41f49db13",
+   "version": "1.4.0"
+  },
+  "cycler": {
+   "record_sha256": "cbcbee5f18d75bd4935199b135aa33c3ed62df14991110a35c428883798d7979",
+   "version": "0.12.1"
+  },
+  "fonttools": {
+   "record_sha256": "4f03ca352f7a96b4305b3b88e9653a360b5bda3abda569f641be5ca39e24c113",
+   "version": "4.69.1"
+  },
+  "kiwisolver": {
+   "record_sha256": "b82608828fd5b8cbf8a404de5d3b068a4e72dcfe106fae322efe68118b2a65b6",
+   "version": "1.5.1"
+  },
+  "matplotlib": {
+   "record_sha256": "a59137ecb8d111b0fe2947ebb70445db22b3050ea4e6dda08bef1d3591bc9d76",
+   "version": "3.10.5"
+  },
+  "numpy": {
+   "record_sha256": "5ebb11af4b10e6d2e498ba6d29e436d050e085a4ca625e82bbde4b963b879780",
+   "version": "2.3.1"
+  },
+  "packaging": {
+   "record_sha256": "f126cfa5a988ba4ff9640e4bf3fd39c0f42fc05a83924b1cbd8e0e81fc2b0a55",
+   "version": "26.4"
+  },
+  "pillow": {
+   "record_sha256": "712cf22a2567109818310044d795f02c79ae7e3a0964f039724fb601bfaf300d",
+   "version": "13.0.0"
+  },
+  "pyparsing": {
+   "record_sha256": "dbc82867d6a4a3b935f9a9f3f2c876e3056dfffb104e1c8b3a3117d90aa21ad3",
+   "version": "3.3.3"
+  },
+  "python-dateutil": {
+   "record_sha256": "8eb8af9b580133411716fcc5be769bb547e537bc127a4a6ebf2d92e182e80cfd",
+   "version": "4.0.0"
+  },
+  "scipy": {
+   "record_sha256": "44dfe44b7e906882c61eb0a5b64dc8d3c4f68b80c17d264de30333b80c21e4ea",
+   "version": "1.16.3"
+  },
+  "threadpoolctl": {
+   "record_sha256": "21fd60a7b59ad0785db0d87b7f45a58b9c6961097749168c577efa5b1619e95e",
+   "version": "3.6.0"
+  },
+  "tzdata": {
+   "record_sha256": "7264b3a15cf0a62ca4fe8429e35ae78fe380d58878647cefc95c42f19210ad1e",
+   "version": "2026.6"
+  }
+ },
+ "libc": [
+  "",
+  ""
+ ],
+ "machine": "arm64",
+ "python": "3.13.11",
+ "python_binary_sha256": "5a1070c11ba13896f34bc5e57b81640d972f7b3d7f1e7b39359562276ede4d79",
+ "soabi": "cpython-313-darwin",
+ "system": "Darwin"
+}

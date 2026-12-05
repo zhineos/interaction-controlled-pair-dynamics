@@ -1,0 +1,180 @@
+{
+  "scope": "Fixed repetition of the original mixed-mode read-only diagnostic; no propagation",
+  "host": "callisto",
+  "python": "3.13.11",
+  "kernel": "6.12.117+deb13-amd64",
+  "started": "2026-12-03T05:59:54.163623+01:00",
+  "expected_slab_digest": [
+    "788d53e95f15f506aeefcf80f7f141d3e3ac0c55c44cb9cdf58f7c5f91c285b6",
+    "2b9dfa406040c7d3aa7d814b74352b29f9bb27c0241deea13ea8e5c77db50acd",
+    "bc8a9ffc6a97007d49ce3dc6652a5bf8016fb8b0431e404467541618ec0600cb",
+    "e67833eedbe3e857e803f589a8b8451b1186b3b447546ae6821b11f847762603"
+  ],
+  "workers": [
+    {
+      "worker": 0,
+      "bytes": 67337413,
+      "trials": 12,
+      "mismatches": {
+        "split": [
+          {
+            "trial": 0,
+            "length": 67337413,
+            "embedded": "788d53e95f15f506aeefcf80f7f141d3e3ac0c55c44cb9cdf58f7c5f91c285b6",
+            "calculated": "2a2f63ff9894807ac0a80d221f5f18d84007c434391f2e4354b4cab038d403b9"
+          },
+          {
+            "trial": 5,
+            "length": 67337413,
+            "embedded": "788d53e95f15f506aeefcf80f7f141d3e3ac0c55c44cb9cdf58f7c5f91c285b6",
+            "calculated": "3c06d84ecb0cf6c2fbfe54d381e64ef97d52846bd50d2e0b4bc6d6cbf0884179"
+          }
+        ],
+        "whole": [],
+        "chunked": []
+      },
+      "mismatching_byte_sequences": [
+        5
+      ]
+    },
+    {
+      "worker": 1,
+      "bytes": 67337107,
+      "trials": 12,
+      "mismatches": {
+        "split": [],
+        "whole": [],
+        "chunked": []
+      },
+      "mismatching_byte_sequences": []
+    },
+    {
+      "worker": 2,
+      "bytes": 67337384,
+      "trials": 12,
+      "mismatches": {
+        "split": [
+          {
+            "trial": 1,
+            "length": 67337384,
+            "embedded": "bc8a9ffc6a97007d49ce3dc6652a5bf8016fb8b0431e404467541618ec0600cb",
+            "calculated": "318e124733c74e5d3cbbe7e7da4587657979e3ac4ff5b86a89203e0015714c6d"
+          },
+          {
+            "trial": 2,
+            "length": 67337384,
+            "embedded": "bc8a9ffc6a97007d49ce3dc6652a5bf8016fb8b0431e404467541618ec0600cb",
+            "calculated": "b1ec9fabe66ce9dbd9ae6d561529c1f650968a9aa8b552a9c109550e42b8df23"
+          }
+        ],
+        "whole": [
+          {
+            "trial": 1,
+            "length": 67337384,
+            "embedded": "bc8a9ffc6a97007d49ce3dc6652a5bf8016fb8b0431e404467541618ec0600cb",
+            "calculated": "c46d10b832693e1f50dd4aac5f2b07a06208a2dd1974fdb4d2492b7a2fa21b88"
+          },
+          {
+            "trial": 3,
+            "length": 67337384,
+            "embedded": "bc8a9ffc6a97007d49ce3dc6652a5bf8016fb8b0431e404467541618ec0600cb",
+            "calculated": "8318017a48aa83e975b8748a22d640bcd94ce982cff5a2df01c20eaf4efe0d3a"
+          }
+        ],
+        "chunked": [
+          {
+            "trial": 0,
+            "length": 67337384,
+            "embedded": "bc8a9ffc6a97007d49ce3dc6652a5bf8016fb8b0431e404467541618ec0600cb",
+            "calculated": "3183a3503bd3d2cc7e81c45fed068f3c03eace6447a1fab06c3834ddc4b347fa"
+          },
+          {
+            "trial": 1,
+            "length": 67337384,
+            "embedded": "bc8a9ffc6a97007d49ce3dc6652a5bf8016fb8b0431e404467541618ec0600cb",
+            "calculated": "318e124733c74e5d3cbbe7e7da4587657979e3ac4ff5b86a89203e0015714c6d"
+          }
+        ]
+      },
+      "mismatching_byte_sequences": [
+        2,
+        3
+      ]
+    },
+    {
+      "worker": 3,
+      "bytes": 67337297,
+      "trials": 12,
+      "mismatches": {
+        "split": [
+          {
+            "trial": 5,
+            "length": 67337297,
+            "embedded": "e67833eedbe3e857e803f589a8b8451b1186b3b447546ae6821b11f847762603",
+            "calculated": "e8b0fe24b6d8ea3ff8e79ae717d8f525c57644eed4a97ad5689a2c2cd3a64a00"
+          },
+          {
+            "trial": 8,
+            "length": 67337297,
+            "embedded": "e67833eedbe3e857e803f589a8b8451b1186b3b447546ae6821b11f847762603",
+            "calculated": "789876c2c9a03c6d006d0216d367d02a6807b83b284407584d976527996b96ad"
+          },
+          {
+            "trial": 9,
+            "length": 67337297,
+            "embedded": "e67833eedbe3e857e803f589a8b8451b1186b3b447546ae6821b11f847762603",
+            "calculated": "aa18c69d671eb73e37e665a0ccc04cc30cfaea3342af306142306bcbdfdf429d"
+          }
+        ],
+        "whole": [
+          {
+            "trial": 6,
+            "length": 67337297,
+            "embedded": "e67833eedbe3e857e803f589a8b8451b1186b3b447546ae6821b11f847762603",
+            "calculated": "789876c2c9a03c6d006d0216d367d02a6807b83b284407584d976527996b96ad"
+          },
+          {
+            "trial": 8,
+            "length": 67337297,
+            "embedded": "e67833eedbe3e857e803f589a8b8451b1186b3b447546ae6821b11f847762603",
+            "calculated": "d597263197fa524f96071601cdf891aeeeff4c63e602977aacf8056e23d1b52c"
+          },
+          {
+            "trial": 10,
+            "length": 67337297,
+            "embedded": "e67833eedbe3e857e803f589a8b8451b1186b3b447546ae6821b11f847762603",
+            "calculated": "837c7f73206ca83cce99e6bdf81abf073589e30a77b618c36d66df0495d32952"
+          }
+        ],
+        "chunked": [
+          {
+            "trial": 7,
+            "length": 67337297,
+            "embedded": "e67833eedbe3e857e803f589a8b8451b1186b3b447546ae6821b11f847762603",
+            "calculated": "d597263197fa524f96071601cdf891aeeeff4c63e602977aacf8056e23d1b52c"
+          },
+          {
+            "trial": 8,
+            "length": 67337297,
+            "embedded": "e67833eedbe3e857e803f589a8b8451b1186b3b447546ae6821b11f847762603",
+            "calculated": "789876c2c9a03c6d006d0216d367d02a6807b83b284407584d976527996b96ad"
+          },
+          {
+            "trial": 11,
+            "length": 67337297,
+            "embedded": "e67833eedbe3e857e803f589a8b8451b1186b3b447546ae6821b11f847762603",
+            "calculated": "e6b73d1e44a5fd9d6765ab6d473dc2e96cbfae8d846a4768b65f77fc73249e21"
+          }
+        ]
+      },
+      "mismatching_byte_sequences": [
+        5,
+        6,
+        7,
+        9,
+        10,
+        11
+      ]
+    }
+  ]
+}

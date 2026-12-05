@@ -1,0 +1,19 @@
+Author-side synthetic tests only: Darwin arm64, Python 3.13.11, NumPy 2.3.1, SciPy 1.18.0, threadpoolctl 3.6.0
+test_analytic_energy_and_excursion_with_entangled_launch_uncertainty (two_particle.test_molecular_pair_quenched_endpoint.QuenchedEndpointTests.test_analytic_energy_and_excursion_with_entangled_launch_uncertainty) ... ok
+test_donor_phases_and_continuous_noncommuting_step (two_particle.test_molecular_pair_quenched_endpoint.QuenchedEndpointTests.test_donor_phases_and_continuous_noncommuting_step) ... ok
+test_inversion_and_nonunitary_tensor_contraction (two_particle.test_molecular_pair_quenched_endpoint.QuenchedEndpointTests.test_inversion_and_nonunitary_tensor_contraction) ... ok
+test_packet_average_before_extrema_and_failure (two_particle.test_molecular_pair_quenched_endpoint.QuenchedEndpointTests.test_packet_average_before_extrema_and_failure) ... ok
+test_registered_radius_dominates_separate_leg_transfer (two_particle.test_molecular_pair_quenched_endpoint.QuenchedEndpointTests.test_registered_radius_dominates_separate_leg_transfer) ... ok
+test_trace_norm_for_deliberately_nonunitary_candidate (two_particle.test_molecular_pair_quenched_endpoint.QuenchedEndpointTests.test_trace_norm_for_deliberately_nonunitary_candidate) ... ok
+test_zero_endpoint_derivatives_do_not_hide_interior_error (two_particle.test_molecular_pair_quenched_endpoint.QuenchedEndpointTests.test_zero_endpoint_derivatives_do_not_hide_interior_error) ... ok
+test_activation_refuses_missing_seal_before_loading_inputs (two_particle.test_quenched_endpoint_runner.EndpointRunner.test_activation_refuses_missing_seal_before_loading_inputs) ... ok
+test_bitwise_resume_preserves_prefix_and_ignores_partial_file (two_particle.test_quenched_endpoint_runner.EndpointRunner.test_bitwise_resume_preserves_prefix_and_ignores_partial_file) ... ok
+test_eight_jobs_reduce_against_rotating_frame_oracle (two_particle.test_quenched_endpoint_runner.EndpointRunner.test_eight_jobs_reduce_against_rotating_frame_oracle) ... ok
+test_nonzero_donor_phase_and_rescaled_derivative (two_particle.test_quenched_endpoint_runner.EndpointRunner.test_nonzero_donor_phase_and_rescaled_derivative) ... ok
+test_original_job_clock_is_reused_and_enforced (two_particle.test_quenched_endpoint_runner.EndpointRunner.test_original_job_clock_is_reused_and_enforced) ... ok
+test_payload_tamper_and_rehashed_semantic_tamper_are_rejected (two_particle.test_quenched_endpoint_runner.EndpointRunner.test_payload_tamper_and_rehashed_semantic_tamper_are_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 4.379s
+
+OK

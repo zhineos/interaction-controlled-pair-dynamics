@@ -1,0 +1,222 @@
+{
+ "scope": "Concurrent reads of volatile sealed memfd patterns (SHAKE-256 labels); no project data.",
+ "host": "callisto",
+ "python": "3.13.11",
+ "kernel": "6.12.117+deb13-amd64",
+ "started": "2026-12-03T18:01:19.736933+01:00",
+ "finished": "2026-12-03T18:01:29.286046+01:00",
+ "bytes_per_trial": 67108864,
+ "trials_per_method_per_worker": 12,
+ "expected_sha256_computed_off_host": [
+  "4dee59d762153706d7b2a6abc9a0eeeeb067f0a68b9c6c72d9644df1ba8a3125",
+  "36c2d3cc0c27cee596fbc3ecdcd39c978ea0a3516f09cee0ff09025aa3591eea",
+  "eab5685fe40085f1620b51f81a13ce9435a01859ced8e7856c4f114c2b3365f8",
+  "9da98471429e572304a108fcabac2b6884b52d59804592e0535927dd61eed4df"
+ ],
+ "generated_matches_expected": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "initial_read_matches_expected": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "cpu_regeneration_equal": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "mismatch_totals_of_48": {
+  "split": 6,
+  "whole": 2,
+  "chunked": 6
+ },
+ "trials_with_differing_methods": 11,
+ "workers": [
+  {
+   "worker": 0,
+   "generated": [
+    "4dee59d762153706d7b2a6abc9a0eeeeb067f0a68b9c6c72d9644df1ba8a3125",
+    "4dee59d762153706d7b2a6abc9a0eeeeb067f0a68b9c6c72d9644df1ba8a3125"
+   ],
+   "cpu_regeneration_equal": true,
+   "mismatches": {
+    "split": [],
+    "whole": [
+     {
+      "trial": 8,
+      "length": 67108864,
+      "openssl": "209d27be369a4434d418737e9b2ca84f74dda6ee3914141df919347f7fe9d8b6",
+      "builtin": "209d27be369a4434d418737e9b2ca84f74dda6ee3914141df919347f7fe9d8b6"
+     }
+    ],
+    "chunked": [
+     {
+      "trial": 7,
+      "length": 67108864,
+      "openssl": "3d3bff4047de1ac760b0f677c050012b790c98f0c59b5e08726ae051b2bd4a42",
+      "builtin": "3d3bff4047de1ac760b0f677c050012b790c98f0c59b5e08726ae051b2bd4a42"
+     },
+     {
+      "trial": 10,
+      "length": 67108864,
+      "openssl": "73085267b2ba6a6c5aa470a4a56763dade1dfec75aa2f669a60b9504af0e7142",
+      "builtin": "73085267b2ba6a6c5aa470a4a56763dade1dfec75aa2f669a60b9504af0e7142"
+     }
+    ]
+   },
+   "differing_methods_trials": [
+    7,
+    8,
+    10
+   ],
+   "initial_read": [
+    "4dee59d762153706d7b2a6abc9a0eeeeb067f0a68b9c6c72d9644df1ba8a3125",
+    "4dee59d762153706d7b2a6abc9a0eeeeb067f0a68b9c6c72d9644df1ba8a3125"
+   ]
+  },
+  {
+   "worker": 1,
+   "generated": [
+    "36c2d3cc0c27cee596fbc3ecdcd39c978ea0a3516f09cee0ff09025aa3591eea",
+    "36c2d3cc0c27cee596fbc3ecdcd39c978ea0a3516f09cee0ff09025aa3591eea"
+   ],
+   "cpu_regeneration_equal": true,
+   "mismatches": {
+    "split": [
+     {
+      "trial": 5,
+      "length": 67108864,
+      "openssl": "63c8b3564bede464cec02cd704db7d7b7367a1bc15ee0684f0d05c87329d0990",
+      "builtin": "881a845ef906cff79058e5bb08d8e8e8163c89520385498aa55f49696654a0f3"
+     }
+    ],
+    "whole": [
+     {
+      "trial": 6,
+      "length": 67108864,
+      "openssl": "74f238dfe06e6b4d2436fbd30d5e57b9a26bbb96a2106c8786ef29ec565fd3f4",
+      "builtin": "74f238dfe06e6b4d2436fbd30d5e57b9a26bbb96a2106c8786ef29ec565fd3f4"
+     }
+    ],
+    "chunked": []
+   },
+   "differing_methods_trials": [
+    5,
+    6
+   ],
+   "initial_read": [
+    "36c2d3cc0c27cee596fbc3ecdcd39c978ea0a3516f09cee0ff09025aa3591eea",
+    "36c2d3cc0c27cee596fbc3ecdcd39c978ea0a3516f09cee0ff09025aa3591eea"
+   ]
+  },
+  {
+   "worker": 2,
+   "generated": [
+    "eab5685fe40085f1620b51f81a13ce9435a01859ced8e7856c4f114c2b3365f8",
+    "eab5685fe40085f1620b51f81a13ce9435a01859ced8e7856c4f114c2b3365f8"
+   ],
+   "cpu_regeneration_equal": true,
+   "mismatches": {
+    "split": [
+     {
+      "trial": 8,
+      "length": 67108864,
+      "openssl": "7bdcbe56f1030ee39b56e2a85f62910229fed45e327d04c1eedc0adbba49706d",
+      "builtin": "7bdcbe56f1030ee39b56e2a85f62910229fed45e327d04c1eedc0adbba49706d"
+     },
+     {
+      "trial": 9,
+      "length": 67108864,
+      "openssl": "57521fb6a009e7e1f61344875af1fe5443f3c054a802f622666acafb41378577",
+      "builtin": "57521fb6a009e7e1f61344875af1fe5443f3c054a802f622666acafb41378577"
+     }
+    ],
+    "whole": [],
+    "chunked": [
+     {
+      "trial": 4,
+      "length": 67108864,
+      "openssl": "402f4bdf7eb33c014dbb96930bc77984517166d4e0316b89e5e6113f2d89373a",
+      "builtin": "402f4bdf7eb33c014dbb96930bc77984517166d4e0316b89e5e6113f2d89373a"
+     }
+    ]
+   },
+   "differing_methods_trials": [
+    4,
+    8,
+    9
+   ],
+   "initial_read": [
+    "eab5685fe40085f1620b51f81a13ce9435a01859ced8e7856c4f114c2b3365f8",
+    "eab5685fe40085f1620b51f81a13ce9435a01859ced8e7856c4f114c2b3365f8"
+   ]
+  },
+  {
+   "worker": 3,
+   "generated": [
+    "9da98471429e572304a108fcabac2b6884b52d59804592e0535927dd61eed4df",
+    "9da98471429e572304a108fcabac2b6884b52d59804592e0535927dd61eed4df"
+   ],
+   "cpu_regeneration_equal": true,
+   "mismatches": {
+    "split": [
+     {
+      "trial": 4,
+      "length": 67108864,
+      "openssl": "9da98471429e572304a108fcabac2b6884b52d59804592e0535927dd61eed4df",
+      "builtin": "3d0d29acc3915e57e879deb5eeaf70d990747ab499fa39f17b7ee7f5dc08d0d0"
+     },
+     {
+      "trial": 7,
+      "length": 67108864,
+      "openssl": "a2731015cded74c11a1b9e8666651e8388f8c0544b25666b97341d4bbed6ab72",
+      "builtin": "a2731015cded74c11a1b9e8666651e8388f8c0544b25666b97341d4bbed6ab72"
+     },
+     {
+      "trial": 10,
+      "length": 67108864,
+      "openssl": "327b000be1600964c8793027993f0cd3214f0b1734e3f448a513348edef660bf",
+      "builtin": "327b000be1600964c8793027993f0cd3214f0b1734e3f448a513348edef660bf"
+     }
+    ],
+    "whole": [],
+    "chunked": [
+     {
+      "trial": 4,
+      "length": 67108864,
+      "openssl": "17cff34047b47e88120a256d503992c7efffc8ba2632714c69b6991db930a7a1",
+      "builtin": "17cff34047b47e88120a256d503992c7efffc8ba2632714c69b6991db930a7a1"
+     },
+     {
+      "trial": 7,
+      "length": 67108864,
+      "openssl": "92818a97b2e27192805ef9a7ee50e943f7073efe3af60565f27819de61142002",
+      "builtin": "92818a97b2e27192805ef9a7ee50e943f7073efe3af60565f27819de61142002"
+     },
+     {
+      "trial": 10,
+      "length": 67108864,
+      "openssl": "83c95553a4c1d3eea676803a3b1e6d1f354f2e03be9cff9b607e8dc3f2248741",
+      "builtin": "83c95553a4c1d3eea676803a3b1e6d1f354f2e03be9cff9b607e8dc3f2248741"
+     }
+    ]
+   },
+   "differing_methods_trials": [
+    4,
+    7,
+    10
+   ],
+   "initial_read": [
+    "9da98471429e572304a108fcabac2b6884b52d59804592e0535927dd61eed4df",
+    "9da98471429e572304a108fcabac2b6884b52d59804592e0535927dd61eed4df"
+   ]
+  }
+ ],
+ "clean": false
+}

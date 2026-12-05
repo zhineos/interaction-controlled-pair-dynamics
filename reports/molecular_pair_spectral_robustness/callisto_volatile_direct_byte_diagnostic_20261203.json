@@ -1,0 +1,43 @@
+{
+  "scope": "Fixed 4 KiB reference independently pinned; four workers compare 64 MiB buffers and sealed memfd reads with no persisted input.",
+  "host": "callisto",
+  "python": "3.13.11",
+  "kernel": "6.12.117+deb13-amd64",
+  "started": "2026-12-03T06:03:15.271926+01:00",
+  "expected_sha256_computed_off_host": [
+    "bac0adeb1a840849772f3802c84a5ff52be3899eb35e4bace0a5ca2094c7b366",
+    "d78b1661b9801fdcba36411f6358b02d65eda9f66d2f8ee22e258bfc00137ec1",
+    "ed7b155aec4a3ca5ab4455abfd0cab35a689a82bd56d23cd75f39d3182f82ba5",
+    "d708c7691911dada1833e62de11a8a1cab24b12b8a56475ee3faf7552f496450"
+  ],
+  "workers": [
+    {
+      "worker": 0,
+      "small_reference_sha256": "f62692d720fdb375606aa0bae7f2340fc00e40bcb7c1c73d460af60405d87e49",
+      "trials": 12,
+      "original_mismatches": [],
+      "memfd_read_mismatches": []
+    },
+    {
+      "worker": 1,
+      "small_reference_sha256": "6f794c3b11d6e195e92e607fb4358d5c5d79d7b641acc4c8e9102e9f845896a9",
+      "trials": 12,
+      "original_mismatches": [],
+      "memfd_read_mismatches": []
+    },
+    {
+      "worker": 2,
+      "small_reference_sha256": "cb7b87c12d7a6e0fdca6444376551d984afdb51ad06fd87a4f940955ce6a44bb",
+      "trials": 12,
+      "original_mismatches": [],
+      "memfd_read_mismatches": []
+    },
+    {
+      "worker": 3,
+      "small_reference_sha256": "d85e24496ef776e4ce975124a7112834cc863ff6069f3e7941168217c3b655a6",
+      "trials": 12,
+      "original_mismatches": [],
+      "memfd_read_mismatches": []
+    }
+  ]
+}

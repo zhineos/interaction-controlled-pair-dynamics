@@ -1,0 +1,399 @@
+{
+ "protocol_passed": false,
+ "field_gate_failures": {
+  "0.60": {
+   "bound": [],
+   "separated": [
+    "relative_seam"
+   ],
+   "free": [
+    "relative_seam"
+   ]
+  },
+  "0.90": {
+   "bound": [],
+   "separated": [],
+   "free": []
+  },
+  "0.60_refined": {
+   "bound": [],
+   "separated": [],
+   "free": []
+  }
+ },
+ "t": 1.0,
+ "dynamics_U_over_t": 16.0,
+ "finite_preflight": {
+  "energy_error_t": 3.9968028886505635e-14,
+  "pole_weight_error": 1.7763568394002505e-15,
+  "contact_resolution_error": 4.440892098500626e-16,
+  "total_momentum_block_invariance": 9.284944563584872e-15,
+  "bound_exchange_symmetry_error": 3.926866319097261e-16
+ },
+ "open_gauge_preflight": {
+  "gauge_state_max_norm_error": 9.822819168882523e-13,
+  "integrated_vs_direct_displacement_error_a": 1.2212853937789564e-10
+ },
+ "bound_band": {
+  "6": {
+   "gamma_energy_t": 8.82415290320147,
+   "M_energy_t": 6.0,
+   "width_t": 2.8241529032014707,
+   "min_gap_to_same_K_continuum_t": 0.8241529032014707,
+   "gap_to_global_scattering_top_t": -2.0,
+   "gamma_contact_weight": 0.520006384886599,
+   "maximum_mean_separation_a": 0.7213910176326255,
+   "energy_mesh_error_t": 1.7763568394002505e-15,
+   "contact_weight_mesh_error": 1.4654943925052066e-14,
+   "max_eigenpair_residual_t": 3.033782894060535e-14,
+   "one_dimensional_formula_error_t": 8.881784197001252e-16,
+   "strong_coupling_width_relative_error": 0.059057338700551576,
+   "strong_coupling_max_dispersion_error_t": 0.15748623653480465
+  },
+  "10": {
+   "gamma_energy_t": 11.653232882948046,
+   "M_energy_t": 10.000000000000048,
+   "width_t": 1.6532328829479983,
+   "min_gap_to_same_K_continuum_t": 3.6532328829480463,
+   "gap_to_global_scattering_top_t": 2.000000000000048,
+   "gamma_contact_weight": 0.8262500345155797,
+   "maximum_mean_separation_a": 0.19633267385924277,
+   "energy_mesh_error_t": 3.552713678800501e-15,
+   "contact_weight_mesh_error": 8.215650382226158e-15,
+   "max_eigenpair_residual_t": 4.796163466380676e-14,
+   "one_dimensional_formula_error_t": 4.796163466380676e-14,
+   "strong_coupling_width_relative_error": 0.033270551842498886,
+   "strong_coupling_max_dispersion_error_t": 0.053232882948044846
+  },
+  "15": {
+   "gamma_energy_t": 16.084244025138997,
+   "M_energy_t": 15.0,
+   "width_t": 1.0842440251389966,
+   "min_gap_to_same_K_continuum_t": 8.084244025138997,
+   "gap_to_global_scattering_top_t": 7.0,
+   "gamma_contact_weight": 0.9255624559689115,
+   "maximum_mean_separation_a": 0.07828677143039156,
+   "energy_mesh_error_t": 7.105427357601002e-15,
+   "contact_weight_mesh_error": 5.329070518200751e-15,
+   "max_eigenpair_residual_t": 5.956569466434173e-14,
+   "one_dimensional_formula_error_t": 1.7763568394002505e-15,
+   "strong_coupling_width_relative_error": 0.01647877356780937,
+   "strong_coupling_max_dispersion_error_t": 0.017577358472330218
+  },
+  "40": {
+   "gamma_energy_t": 40.40098995694073,
+   "M_energy_t": 39.99999999999999,
+   "width_t": 0.4009899569407338,
+   "min_gap_to_same_K_continuum_t": 32.40098995694073,
+   "gap_to_global_scattering_top_t": 31.999999999999993,
+   "gamma_contact_weight": 0.9899262575006805,
+   "maximum_mean_separation_a": 0.010141517738614268,
+   "energy_mesh_error_t": 1.2079226507921703e-13,
+   "contact_weight_mesh_error": 1.4210854715202004e-14,
+   "max_eigenpair_residual_t": 1.2539021111127591e-13,
+   "one_dimensional_formula_error_t": 1.0658141036401503e-13,
+   "strong_coupling_width_relative_error": 0.0024748923518344568,
+   "strong_coupling_max_dispersion_error_t": 0.0009899569407210151
+  },
+  "80": {
+   "gamma_energy_t": 80.20012468715944,
+   "M_energy_t": 80.00000000000001,
+   "width_t": 0.20012468715943044,
+   "min_gap_to_same_K_continuum_t": 72.20012468715944,
+   "gap_to_global_scattering_top_t": 72.00000000000001,
+   "gamma_contact_weight": 0.9974953320610063,
+   "maximum_mean_separation_a": 0.0025088403990112433,
+   "energy_mesh_error_t": 1.7053025658242404e-13,
+   "contact_weight_mesh_error": 1.4876988529977098e-14,
+   "max_eigenpair_residual_t": 2.4648113852826555e-13,
+   "one_dimensional_formula_error_t": 1.4210854715202004e-14,
+   "strong_coupling_width_relative_error": 0.0006234357971521276,
+   "strong_coupling_max_dispersion_error_t": 0.00012468715945601616
+  }
+ },
+ "dynamics": {
+  "0.60": {
+   "L": 48,
+   "substeps_per_output": 8,
+   "F_per_axis_over_t": 0.6,
+   "packets": {
+    "bound": {
+     "peak_omega_over_omegaB": 1.9999985620420215,
+     "A1": 5.515067346412476e-05,
+     "A2": 0.4807941241544748,
+     "A2_over_A1": 8717.828703709829,
+     "gates": {
+      "norm": true,
+      "relative_seam": true,
+      "frequency": true,
+      "harmonic": true,
+      "survival": true
+     },
+     "norm_error": 8.435474541101939e-13,
+     "max_seam_weight": 6.048337545098867e-13,
+     "survival_min_max": [
+      0.9998291133832535,
+      1.0
+     ],
+     "contact_min_max": [
+      0.9357373406422014,
+      0.9982549055690287
+     ],
+     "mean_separation_min_max_a": [
+      0.0018401709329295068,
+      0.06712597494757816
+     ],
+     "COM_x_excursion_a": 0.40080107093498274
+    },
+    "separated": {
+     "peak_omega_over_omegaB": 1.0000120406703656,
+     "A1": 3.7906750069245465,
+     "A2": 6.564815381417519e-06,
+     "A2_over_A1": 1.731832818541648e-06,
+     "gates": {
+      "norm": true,
+      "relative_seam": false,
+      "frequency": true,
+      "harmonic": true,
+      "initial_orthogonality": true,
+      "survival": true
+     },
+     "norm_error": 2.886579864025407e-15,
+     "max_seam_weight": 8.684014302945403e-05,
+     "survival_min_max": [
+      4.059661576060929e-36,
+      7.440978895362542e-09
+     ],
+     "contact_min_max": [
+      1.446645962649398e-13,
+      3.376350155716082e-07
+     ],
+     "mean_separation_min_max_a": [
+      12.851293952740965,
+      13.142810021098573
+     ],
+     "COM_x_excursion_a": 6.317945336400597
+    },
+    "free": {
+     "peak_omega_over_omegaB": 1.00001187732237,
+     "A1": 3.790776786634226,
+     "A2": 1.3921615730311622e-16,
+     "A2_over_A1": 3.6724968295145693e-17,
+     "gates": {
+      "norm": true,
+      "relative_seam": false,
+      "frequency": true,
+      "harmonic": true
+     },
+     "norm_error": 2.220446049250313e-16,
+     "max_seam_weight": 8.684014302943121e-05,
+     "survival_min_max": null,
+     "contact_min_max": [
+      1.4723515329235364e-13,
+      1.4534226258565477e-05
+     ],
+     "mean_separation_min_max_a": [
+      12.851293952740965,
+      13.142786764999027
+     ],
+     "COM_x_excursion_a": 6.317961351317119
+    }
+   }
+  },
+  "0.90": {
+   "L": 48,
+   "substeps_per_output": 8,
+   "F_per_axis_over_t": 0.9,
+   "packets": {
+    "bound": {
+     "peak_omega_over_omegaB": 1.999998514505249,
+     "A1": 9.591840979144776e-05,
+     "A2": 0.4815835604856524,
+     "A2_over_A1": 5020.762557810785,
+     "gates": {
+      "norm": true,
+      "relative_seam": true,
+      "frequency": true,
+      "harmonic": true,
+      "survival": true
+     },
+     "norm_error": 3.1372682229857674e-12,
+     "max_seam_weight": 3.8313356656125084e-19,
+     "survival_min_max": [
+      0.9995838839709471,
+      1.0
+     ],
+     "contact_min_max": [
+      0.9349918115668631,
+      0.998294326011971
+     ],
+     "mean_separation_min_max_a": [
+      0.0018399623532989072,
+      0.06808955128213429
+     ],
+     "COM_x_excursion_a": 0.2678699311910253
+    },
+    "separated": {
+     "peak_omega_over_omegaB": 1.0000118810964758,
+     "A1": 3.7907745117510747,
+     "A2": 1.4393266489705286e-07,
+     "A2_over_A1": 3.7969197178801846e-08,
+     "gates": {
+      "norm": true,
+      "relative_seam": true,
+      "frequency": true,
+      "harmonic": true,
+      "initial_orthogonality": true,
+      "survival": true
+     },
+     "norm_error": 3.9968028886505635e-15,
+     "max_seam_weight": 1.157342813178849e-06,
+     "survival_min_max": [
+      4.059661576060929e-36,
+      3.792962441687441e-10
+     ],
+     "contact_min_max": [
+      1.4516284408847183e-13,
+      8.574775602380378e-09
+     ],
+     "mean_separation_min_max_a": [
+      12.851293952740965,
+      12.980105286166744
+     ],
+     "COM_x_excursion_a": 4.2119739860596175
+    },
+    "free": {
+     "peak_omega_over_omegaB": 1.00001187732237,
+     "A1": 3.790776786634226,
+     "A2": 1.6485548316606645e-16,
+     "A2_over_A1": 4.3488575678558796e-17,
+     "gates": {
+      "norm": true,
+      "relative_seam": true,
+      "frequency": true,
+      "harmonic": true
+     },
+     "norm_error": 4.440892098500626e-16,
+     "max_seam_weight": 1.1573428131782304e-06,
+     "survival_min_max": null,
+     "contact_min_max": [
+      1.4723515329235364e-13,
+      2.2819497203411324e-07
+     ],
+     "mean_separation_min_max_a": [
+      12.851293952740965,
+      12.98010498058792
+     ],
+     "COM_x_excursion_a": 4.211974234211406
+    }
+   }
+  }
+ },
+ "F060_refined": {
+  "L": 72,
+  "substeps_per_output": 16,
+  "F_per_axis_over_t": 0.6,
+  "packets": {
+   "bound": {
+    "peak_omega_over_omegaB": 1.9999985620427705,
+    "A1": 5.5151197610169663e-05,
+    "A2": 0.48079453464257077,
+    "A2_over_A1": 8717.753294153565,
+    "gates": {
+     "norm": true,
+     "relative_seam": true,
+     "frequency": true,
+     "harmonic": true,
+     "survival": true
+    },
+    "norm_error": 2.3934187964869125e-12,
+    "max_seam_weight": 1.1121445508855505e-27,
+    "survival_min_max": [
+     0.9998291114616213,
+     1.0
+    ],
+    "contact_min_max": [
+     0.9357372097781844,
+     0.9982549001503329
+    ],
+    "mean_separation_min_max_a": [
+     0.0018401763327869317,
+     0.06712610147988574
+    ],
+    "COM_x_excursion_a": 0.40080141291478627
+   },
+   "separated": {
+    "peak_omega_over_omegaB": 1.0000120406692623,
+    "A1": 3.790675007630687,
+    "A2": 6.564787623554613e-06,
+    "A2_over_A1": 1.731825495548839e-06,
+    "gates": {
+     "norm": true,
+     "relative_seam": true,
+     "frequency": true,
+     "harmonic": true,
+     "initial_orthogonality": true,
+     "survival": true
+    },
+    "norm_error": 7.993605777301127e-15,
+    "max_seam_weight": 2.0352415609023632e-14,
+    "survival_min_max": [
+     2.01204741817132e-36,
+     7.440989270167518e-09
+    ],
+    "contact_min_max": [
+     1.4466487129500583e-13,
+     3.3763560770263585e-07
+    ],
+    "mean_separation_min_max_a": [
+     12.85129395274096,
+     13.142812359991815
+    ],
+    "COM_x_excursion_a": 6.317945336509921
+   },
+   "free": {
+    "peak_omega_over_omegaB": 1.00001187732237,
+    "A1": 3.7907767866342286,
+    "A2": 8.048789982662356e-17,
+    "A2_over_A1": 2.1232561123201216e-17,
+    "gates": {
+     "norm": true,
+     "relative_seam": true,
+     "frequency": true,
+     "harmonic": true
+    },
+    "norm_error": 4.440892098500626e-16,
+    "max_seam_weight": 2.0352415590711264e-14,
+    "survival_min_max": null,
+    "contact_min_max": [
+     1.4723515328933297e-13,
+     1.4534226258565825e-05
+    ],
+    "mean_separation_min_max_a": [
+     12.85129395274096,
+     13.142789103865152
+    ],
+    "COM_x_excursion_a": 6.317961351317121
+   }
+  }
+ },
+ "F060_joint_step_box_comparison": {
+  "errors": {
+   "bound": {
+    "survival": 1.0637995484508167e-08,
+    "separation": 4.4014898144956183e-07,
+    "displacement": 2.5595552177737346e-07
+   },
+   "separated": {
+    "survival": 3.293236029212377e-14,
+    "separation": 2.552588918902643e-06,
+    "displacement": 1.2438761132216314e-09
+   },
+   "free": {
+    "separation": 2.552530308008727e-06,
+    "displacement": 5.329070518200751e-15
+   }
+  },
+  "passed": true
+ }
+}

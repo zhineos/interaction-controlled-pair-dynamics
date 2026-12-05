@@ -1,0 +1,27 @@
+Callisto continuation 58a25d807785a8ce50f11af4e04225060c179d2a3e82f488c4116f9dffe01636: 6 workers, 16h/job, 128h batch
+Callisto nominal/0: continuing at slab 17/64
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/kov/git/structure-to-hamiltonian-validation/two_particle/continue_molecular_pair_four_band_callisto.py", line 176, in <module>
+    main()
+    ~~~~^^
+  File "/home/kov/git/structure-to-hamiltonian-validation/two_particle/continue_molecular_pair_four_band_callisto.py", line 150, in main
+    run_job(model,bh,act,ah,arm,node)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kov/git/structure-to-hamiltonian-validation/two_particle/continue_molecular_pair_four_band_callisto.py", line 80, in run_job
+    chunksize=1).get(timeout=p.remaining(deadline))
+                 ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kov/git/structure-to-hamiltonian-validation/.callisto-pythons/cpython-3.13.11-linux-x86_64-gnu/lib/python3.13/multiprocessing/pool.py", line 768, in get
+    self.wait(timeout)
+    ~~~~~~~~~^^^^^^^^^
+  File "/home/kov/git/structure-to-hamiltonian-validation/.callisto-pythons/cpython-3.13.11-linux-x86_64-gnu/lib/python3.13/multiprocessing/pool.py", line 765, in wait
+    self._event.wait(timeout)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/home/kov/git/structure-to-hamiltonian-validation/.callisto-pythons/cpython-3.13.11-linux-x86_64-gnu/lib/python3.13/threading.py", line 660, in wait
+    signaled = self._cond.wait(timeout)
+  File "/home/kov/git/structure-to-hamiltonian-validation/.callisto-pythons/cpython-3.13.11-linux-x86_64-gnu/lib/python3.13/threading.py", line 363, in wait
+    gotit = waiter.acquire(True, timeout)
+  File "/home/kov/git/structure-to-hamiltonian-validation/two_particle/run_molecular_pair_four_band_production.py", line 330, in terminate
+    raise KeyboardInterrupt("External termination")
+KeyboardInterrupt: External termination

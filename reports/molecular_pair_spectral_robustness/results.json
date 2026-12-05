@@ -1,0 +1,116 @@
+{
+  "grid": [
+    64,
+    64
+  ],
+  "field_meV": 0.2,
+  "direction": "c",
+  "interaction_eV": 2.36119564,
+  "weighted_infidelity": 5.716325625458826e-05,
+  "max_infidelity": 5.716325625458905e-05,
+  "arms": {
+    "nominal": {
+      "max_hopping_row_sum_eV": 0.6720465099999999,
+      "min_lowest_to_next_eV": 0.029777911072152996,
+      "max_independent_static_gram_error": 1.5952609902060735e-12,
+      "max_independent_static_residual_eV": 4.5728534705264214e-14,
+      "native_norm_drift": 3.33288951992472e-13,
+      "native_peak_leakages_lowest_outside_upper": [
+        4.1942169204389756e-07,
+        3.4338598631222794e-10,
+        4.191911741058263e-07
+      ],
+      "sampled_pole_excursion_meV_A": 17.688604096085953
+    },
+    "raw": {
+      "max_hopping_row_sum_eV": 0.6720465099999999,
+      "min_lowest_to_next_eV": 0.02905402125706935,
+      "max_independent_static_gram_error": 1.6528285520843244e-12,
+      "max_independent_static_residual_eV": 5.0308042244391205e-14,
+      "native_norm_drift": 3.623767952376511e-13,
+      "native_peak_leakages_lowest_outside_upper": [
+        4.806833269199728e-07,
+        2.693640865913949e-10,
+        4.80439878658423e-07
+      ],
+      "sampled_pole_excursion_meV_A": 15.589296150362824
+    }
+  },
+  "comparisons": {
+    "nominal": {
+      "unsplit_global": {
+        "pole_contrast_meV_A": -2.0993079457231296,
+        "sum_uniform_allowance_meV_A": 1.8441965535739004,
+        "uniform_bound_negative_margin_meV_A": 0.2551113921492292,
+        "samplewise_conditional_contrast_interval_meV_A": [
+          -3.7715744819494557,
+          -0.3129321836731549
+        ],
+        "samplewise_upper_sign_margin_meV_A": 0.3129321836731549
+      },
+      "split_global": {
+        "pole_contrast_meV_A": -2.0993079457231296,
+        "sum_uniform_allowance_meV_A": 1.607579694369354,
+        "uniform_bound_negative_margin_meV_A": 0.4917282513537755,
+        "samplewise_conditional_contrast_interval_meV_A": [
+          -3.6423460703767017,
+          -0.5231122995980542
+        ],
+        "samplewise_upper_sign_margin_meV_A": 0.5231122995980542
+      },
+      "split_finite_slices": {
+        "pole_contrast_meV_A": -2.0993079457231296,
+        "sum_uniform_allowance_meV_A": 0.8329656231980097,
+        "uniform_bound_negative_margin_meV_A": 1.2663423225251198,
+        "samplewise_conditional_contrast_interval_meV_A": [
+          -2.9216087772014454,
+          -1.2726794529246774
+        ],
+        "samplewise_upper_sign_margin_meV_A": 1.2726794529246774
+      }
+    },
+    "raw": {
+      "unsplit_global": {
+        "pole_contrast_meV_A": -2.0993079457231296,
+        "sum_uniform_allowance_meV_A": 1.8256105841446957,
+        "uniform_bound_negative_margin_meV_A": 0.27369736157843394,
+        "samplewise_conditional_contrast_interval_meV_A": [
+          -3.846530178409001,
+          -0.5096606251202438
+        ],
+        "samplewise_upper_sign_margin_meV_A": 0.5096606251202438
+      },
+      "split_global": {
+        "pole_contrast_meV_A": -2.0993079457231296,
+        "sum_uniform_allowance_meV_A": 1.604352805898689,
+        "uniform_bound_negative_margin_meV_A": 0.4949551398244407,
+        "samplewise_conditional_contrast_interval_meV_A": [
+          -3.653787757449491,
+          -0.5556015757056993
+        ],
+        "samplewise_upper_sign_margin_meV_A": 0.5556015757056993
+      },
+      "split_finite_slices": {
+        "pole_contrast_meV_A": -2.0993079457231296,
+        "sum_uniform_allowance_meV_A": 0.8726527353694729,
+        "uniform_bound_negative_margin_meV_A": 1.2266552103536568,
+        "samplewise_conditional_contrast_interval_meV_A": [
+          -2.9624633858962444,
+          -1.2387199230187065
+        ],
+        "samplewise_upper_sign_margin_meV_A": 1.2387199230187065
+      }
+    }
+  },
+  "inputs": {
+    "nominal": {
+      "file": "data/molecular_pair_dynamics/short_arc/nominal_qualification/nominal_c_0.20_n64.npz",
+      "sha256": "7faf04ad1aad7267f81cf5ee3e2d783813a4b14ff8284712be637ef393e9a4eb"
+    },
+    "raw": {
+      "file": "data/molecular_pair_dynamics/short_arc/raw_reversal/raw_c_0.20_n64.npz",
+      "sha256": "b3b0b5fd62930ad8f39bf3d9d172aa25a4b25daaa90f9ccd3edfb44f077f374b"
+    }
+  },
+  "verdict": "Feasibility only; floating-point inputs are not enclosures."
+}

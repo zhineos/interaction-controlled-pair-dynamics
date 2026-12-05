@@ -1,0 +1,65 @@
+{
+  "distributions": {
+    "contourpy": {
+      "record_sha256": "2aedb5c167597a84e169b1afece7c4d17148fe6fc2596e93b8194df2dd5e2004",
+      "version": "1.4.0"
+    },
+    "cycler": {
+      "record_sha256": "cbcbee5f18d75bd4935199b135aa33c3ed62df14991110a35c428883798d7979",
+      "version": "0.12.1"
+    },
+    "fonttools": {
+      "record_sha256": "7ce1cdb0439afef320dc7793185489de2dc6a3ec222cb8ecc5ca2f7699f220c2",
+      "version": "4.69.1"
+    },
+    "kiwisolver": {
+      "record_sha256": "5659866126146c2e0e0c50d9f11cdc9d7aa6ca182ff33e90159eb797cead4ce3",
+      "version": "1.5.1"
+    },
+    "matplotlib": {
+      "record_sha256": "950b74d50ec2aed0bd824db31d6cdac979a3148dc789dbdb2389917e2c0df85d",
+      "version": "3.10.5"
+    },
+    "numpy": {
+      "record_sha256": "944e7bd15cd1e12b499d18f75ffbe63456119e0351f6d0f704603d28cbcdbc60",
+      "version": "2.3.1"
+    },
+    "packaging": {
+      "record_sha256": "f126cfa5a988ba4ff9640e4bf3fd39c0f42fc05a83924b1cbd8e0e81fc2b0a55",
+      "version": "26.4"
+    },
+    "pillow": {
+      "record_sha256": "b43fb14ad2ede5115b1f8885d482592152f7478a86db61dde6bcaca770d0fcf9",
+      "version": "13.0.0"
+    },
+    "pyparsing": {
+      "record_sha256": "dbc82867d6a4a3b935f9a9f3f2c876e3056dfffb104e1c8b3a3117d90aa21ad3",
+      "version": "3.3.3"
+    },
+    "python-dateutil": {
+      "record_sha256": "8eb8af9b580133411716fcc5be769bb547e537bc127a4a6ebf2d92e182e80cfd",
+      "version": "4.0.0"
+    },
+    "scipy": {
+      "record_sha256": "bd848f2ec9db88d640f149590b109d95bced179d230d7feab4a4d7442355bbbf",
+      "version": "1.16.3"
+    },
+    "threadpoolctl": {
+      "record_sha256": "21fd60a7b59ad0785db0d87b7f45a58b9c6961097749168c577efa5b1619e95e",
+      "version": "3.6.0"
+    },
+    "tzdata": {
+      "record_sha256": "7264b3a15cf0a62ca4fe8429e35ae78fe380d58878647cefc95c42f19210ad1e",
+      "version": "2026.6"
+    }
+  },
+  "libc": [
+    "glibc",
+    "2.41"
+  ],
+  "machine": "x86_64",
+  "python": "3.13.11",
+  "python_binary_sha256": "700660abb666fb5db819af3f03a92bc7d53c15e40b235c17fca6023b5755d784",
+  "soabi": "cpython-313-x86_64-linux-gnu",
+  "system": "Linux"
+}

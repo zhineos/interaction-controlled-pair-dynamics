@@ -1,0 +1,7 @@
+{
+ "schema": 1,
+ "authorization": "physical-endpoint-authorized-after-independent-review",
+ "approval_receipt": "docs/reviewer/ENDPOINT_EXECUTABLE_APPROVAL_20261205.md",
+ "budgets_seconds": {"production_job_s": 14400, "production_batch_s": 28800, "replay_job_s": 14400, "replay_batch_s": 32400},
+ "minimum_free_bytes": 9663676416
+}

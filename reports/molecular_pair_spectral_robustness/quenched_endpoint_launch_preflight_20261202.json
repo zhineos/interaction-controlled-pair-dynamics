@@ -1,0 +1,63 @@
+{
+  "scope": "Static launch preflight only; no time evolution.",
+  "grid": "np.indices((64,64)).reshape(2,-1).T, unshifted (a,c)",
+  "initial_axes": [
+    "packet fiber",
+    "relative momentum index",
+    "plus orbital",
+    "minus orbital"
+  ],
+  "source_archives": {
+    "nominal": {
+      "file": "data/molecular_pair_dynamics/short_arc/nominal_qualification/nominal_c_0.20_n64.npz",
+      "sha256": "7faf04ad1aad7267f81cf5ee3e2d783813a4b14ff8284712be637ef393e9a4eb"
+    },
+    "raw": {
+      "file": "data/molecular_pair_dynamics/short_arc/raw_reversal/raw_c_0.20_n64.npz",
+      "sha256": "b3b0b5fd62930ad8f39bf3d9d172aa25a4b25daaa90f9ccd3edfb44f077f374b"
+    }
+  },
+  "launch": {
+    "nominal/0": {
+      "phase_distance_upper_binary64": 1.4624364592932388e-12,
+      "launch_energy_radius_upper_eV_exact": "243335762694949586093539/61897001964269013744956211200000000"
+    },
+    "nominal/1": {
+      "phase_distance_upper_binary64": 1.7899711233752993e-12,
+      "launch_energy_radius_upper_eV_exact": "595668941020469352568707/123794003928538027489912422400000000"
+    },
+    "nominal/2": {
+      "phase_distance_upper_binary64": 1.6940957280486848e-12,
+      "launch_energy_radius_upper_eV_exact": "112752680212090897782577/24758800785707605497982484480000000"
+    },
+    "nominal/3": {
+      "phase_distance_upper_binary64": 1.5909214432312548e-12,
+      "launch_energy_radius_upper_eV_exact": "264714463535405321244857/61897001964269013744956211200000000"
+    },
+    "raw/0": {
+      "phase_distance_upper_binary64": 1.3902115956124027e-12,
+      "launch_energy_radius_upper_eV_exact": "115659110102189868539259/30948500982134506872478105600000000"
+    },
+    "raw/1": {
+      "phase_distance_upper_binary64": 1.8280478501923547e-12,
+      "launch_energy_radius_upper_eV_exact": "304170082086434834275407/61897001964269013744956211200000000"
+    },
+    "raw/2": {
+      "phase_distance_upper_binary64": 1.8226031074071686e-12,
+      "launch_energy_radius_upper_eV_exact": "303264127759399413535023/61897001964269013744956211200000000"
+    },
+    "raw/3": {
+      "phase_distance_upper_binary64": 1.4655286378968853e-12,
+      "launch_energy_radius_upper_eV_exact": "1524064202019557662499/386856262276681335905976320000000"
+    }
+  },
+  "checks": "8 reference kinetic matrices; centered-grid negative control; 16 static launch contractions",
+  "member_sha256": {
+    "nominal/initial.npy": "890bdc61a0c48385d1124ab3b2929c5bd76a8ba0728a7ddf66a679d292435dd5",
+    "nominal/k.npy": "a407799e81eb8b86607684035bca899186a7d1db5cf83e4c5df4318d4e09a0a8",
+    "nominal/weights.npy": "7a5a09a3a95dc2f34372dd7fef3025ff52dc95eed56a92f204e280f8a70cc983",
+    "raw/initial.npy": "5b818ae4501d9bd7abe73aa4f926929000291b50858bdc45eecd328a565e0003",
+    "raw/k.npy": "a407799e81eb8b86607684035bca899186a7d1db5cf83e4c5df4318d4e09a0a8",
+    "raw/weights.npy": "7a5a09a3a95dc2f34372dd7fef3025ff52dc95eed56a92f204e280f8a70cc983"
+  }
+}

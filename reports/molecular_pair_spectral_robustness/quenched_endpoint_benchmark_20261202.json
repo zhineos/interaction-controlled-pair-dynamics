@@ -1,0 +1,66 @@
+{
+ "kind": "synthetic transport benchmark; no frozen model, source archive or production record opened",
+ "seed": 20261202,
+ "grid": "64x64",
+ "orbitals": 4,
+ "hops": 24,
+ "row_sum_scale_eV": "672047/1000000",
+ "microsteps_timed": 3,
+ "registered_shape": {
+  "microsteps": 1024,
+  "step": "1/8192",
+  "per_score": 4,
+  "scores": 257,
+  "arms": 2,
+  "fibers": 4,
+  "sources": 2,
+  "hamiltonian_degree": 8,
+  "state_degree": 16
+ },
+ "platform": {
+  "python": "3.13.11",
+  "numpy": "2.3.1",
+  "machine": "arm64",
+  "system": "Darwin",
+  "processor": "arm",
+  "cpus": 8
+ },
+ "seconds_per_microstep_mean": {
+  "generator_s": 0.21562416688539088,
+  "candidate_s": 0.040299665881320834,
+  "replay_s": 3.1853273548185825,
+  "contraction_s": 0.07017860375344753
+ },
+ "seconds_per_microstep_total": 3.4412511875852942,
+ "serial_estimate_hours": 7.910917818703585,
+ "parallel_estimate_hours_8_workers": 0.9888647273379482,
+ "storage_MB": {
+  "dyadic_state_interval_form": 2.0,
+  "state_coefficients_per_microstep": 34.0,
+  "all_endpoints_every_microstep": 8192.0,
+  "all_coefficients_every_microstep": 278528.0
+ },
+ "synthetic_allowances_per_microstep": [
+  {
+   "polynomial_defect": 1.1521376432728314e-14,
+   "hamiltonian_remainder": 4.0358463236863963e-35,
+   "jump": 4.729041935066472e-15,
+   "contraction_width_eV": 6.862782911398746e-15
+  },
+  {
+   "polynomial_defect": 1.5903663834549726e-14,
+   "hamiltonian_remainder": 4.0358462666716894e-35,
+   "jump": 5.968732516358903e-15,
+   "contraction_width_eV": 1.4703733022813914e-14
+  },
+  {
+   "polynomial_defect": 1.809011169433852e-14,
+   "hamiltonian_remainder": 4.035846202162401e-35,
+   "jump": 6.2854927785689004e-15,
+   "contraction_width_eV": 2.061740535241885e-14
+  }
+ ],
+ "synthetic_cumulative_extrapolated_to_1024": 2.1332793750736502e-11,
+ "registered_one_leg_cap": "1/5000000",
+ "note": "Allowances depend on the synthetic table and are a feasibility indicator only; the registered 2e-7 cap and 6e-6 eV packet width are not tuned to them."
+}

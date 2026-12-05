@@ -1,0 +1,764 @@
+Callisto parallel handoff 43d21e7c9e061ef45b71a013543fb17739d4f3da95d1b3a8c933f196523b4467: {'nominal-0': {'callisto_job_sha256': 'e7252739e78a7ca410a7723ccd32d180836422f7a05030d9ebc721e2a6c639f1', 'count': 17, 'head_sha256': 'fb69a3d0b48557a12ae941c419c53a1a4336150bd9c865a094db601db176a2be', 'legacy_job_sha256': 'f617fd54593a81e66986d0e4c2135ab901480e0669d02d688f944715871fce74'}}
+Fixed clock; scheduling up to 3 fibers with 5 workers each
+Scheduled nominal/0 (supervisor PID 63386)
+Scheduled nominal/1 (supervisor PID 63387)
+Scheduled nominal/2 (supervisor PID 63388)
+Callisto nominal/1: continuing at slab 0/64
+Callisto nominal/2: continuing at slab 0/64
+Callisto nominal/0: continuing at slab 17/64
+resolved contour sample 2
+resolved contour sample 1
+resolved contour sample 2
+resolved contour sample 4
+resolved contour sample 1
+resolved contour sample 0
+resolved contour sample 3
+resolved contour sample 4
+resolved contour sample 0
+resolved contour sample 3
+resolved contour sample 1
+resolved contour sample 3
+resolved contour sample 2
+resolved contour sample 4
+resolved contour sample 5
+resolved contour sample 6
+resolved contour sample 5
+resolved contour sample 8
+resolved contour sample 5
+resolved contour sample 6
+resolved contour sample 9
+resolved contour sample 6
+resolved contour sample 7
+resolved contour sample 8
+resolved contour sample 7
+resolved contour sample 9
+resolved contour sample 8
+resolved contour sample 9
+resolved contour sample 7
+resolved contour sample 10
+nominal/0: sealed slab 18/64 b7775e8df62ee27c5a5a105654724295a8134ee2270f945ff6fefb17f196449a
+resolved contour sample 10
+nominal/1: sealed slab 1/64 03eccf0db02b201b5400d4686b920c0d9fe063147f65cf4cb188d8c1f49c9f9c
+resolved contour sample 10
+nominal/2: sealed slab 1/64 2279f1bdfc3c281402c4fe80074704e61fdf0cfb7c12d81e359ca2eeca285ce6
+resolved contour sample 4
+resolved contour sample 5
+resolved contour sample 1
+resolved contour sample 3
+resolved contour sample 2
+resolved contour sample 5
+resolved contour sample 1
+resolved contour sample 3
+resolved contour sample 4
+resolved contour sample 2
+resolved contour sample 2
+resolved contour sample 1
+resolved contour sample 4
+resolved contour sample 3
+resolved contour sample 5
+resolved contour sample 6
+resolved contour sample 7
+resolved contour sample 8
+resolved contour sample 9
+resolved contour sample 10
+nominal/0: sealed slab 19/64 554c155fce83225f84ca1553d5288ea0ca9b6cc83a996d9487f8b0a179bbe52b
+resolved contour sample 6
+resolved contour sample 7
+resolved contour sample 10
+resolved contour sample 8
+resolved contour sample 9
+nominal/1: sealed slab 2/64 5b3e1324ed3a4b47ac0b2200c1ed0248c4ed8e498b82748a84c6d782562260cb
+resolved contour sample 8
+resolved contour sample 10
+resolved contour sample 6
+resolved contour sample 7
+resolved contour sample 9
+nominal/2: sealed slab 2/64 fde89e3d340b954021384a63e4e5118e01884d8a373b9a732233de4beda3bb60
+resolved contour sample 5
+resolved contour sample 1
+resolved contour sample 4
+resolved contour sample 3
+resolved contour sample 2
+resolved contour sample 1
+resolved contour sample 5
+resolved contour sample 3
+resolved contour sample 2
+resolved contour sample 4
+resolved contour sample 5
+resolved contour sample 2
+resolved contour sample 3
+resolved contour sample 4
+resolved contour sample 1
+resolved contour sample 6
+resolved contour sample 9
+resolved contour sample 8
+resolved contour sample 7
+resolved contour sample 10
+nominal/0: sealed slab 20/64 1aeaf6fecd621b2bc0f6f6111428c502a43601f4ccc58f77ea6bfd14dabe5050
+resolved contour sample 6
+resolved contour sample 7
+resolved contour sample 9
+resolved contour sample 10
+resolved contour sample 8
+resolved contour sample 8
+nominal/1: sealed slab 3/64 3af3b808a16f0ca7bb8948384aa0ade754e4228eba878c2cb5528d87c0a7fffd
+resolved contour sample 9
+resolved contour sample 7
+resolved contour sample 6
+resolved contour sample 10
+nominal/2: sealed slab 3/64 5b9c9f8c4cd24ea40720906040005b9e883526f86515db619d862277208c45f4
+resolved contour sample 3
+resolved contour sample 4
+resolved contour sample 1
+resolved contour sample 5
+resolved contour sample 2
+resolved contour sample 5
+resolved contour sample 3
+resolved contour sample 4
+resolved contour sample 1
+resolved contour sample 2
+resolved contour sample 4
+resolved contour sample 3
+resolved contour sample 1
+resolved contour sample 2
+resolved contour sample 5
+resolved contour sample 6
+resolved contour sample 7
+resolved contour sample 8
+resolved contour sample 9
+resolved contour sample 10
+nominal/0: sealed slab 21/64 267f199231b4307d030771f61305692dc8450e83d48e65303c64edfd5ce9373a
+resolved contour sample 6
+resolved contour sample 7
+resolved contour sample 8
+resolved contour sample 10
+resolved contour sample 9
+resolved contour sample 6
+resolved contour sample 9
+nominal/1: sealed slab 4/64 4e7705dfe406ae998ae08c058b1926e7d8b65dded66d7f5196b402c93f8422dc
+resolved contour sample 8
+resolved contour sample 7
+resolved contour sample 10
+nominal/2: sealed slab 4/64 d657616ca80243ea5eed344a171ca5ceabf5af4eaed6a3252639f9abce833513
+resolved contour sample 5
+resolved contour sample 3
+resolved contour sample 1
+resolved contour sample 2
+resolved contour sample 4
+resolved contour sample 5
+resolved contour sample 2
+resolved contour sample 4
+resolved contour sample 3
+resolved contour sample 1
+resolved contour sample 1
+resolved contour sample 2
+resolved contour sample 3
+resolved contour sample 5
+resolved contour sample 4
+resolved contour sample 6
+resolved contour sample 7
+resolved contour sample 9
+resolved contour sample 8
+resolved contour sample 10
+nominal/0: sealed slab 22/64 87d1ce9e52cfe4aa382761c20c06a0ff4fb87443e6b52c54ddb51538f2197cc1
+resolved contour sample 6
+resolved contour sample 7
+resolved contour sample 8
+resolved contour sample 9
+resolved contour sample 10
+nominal/1: sealed slab 5/64 b60d8e293d9d260abfb367fca4b08636f9058386f41f52c69a60528016762a53
+resolved contour sample 9
+resolved contour sample 6
+resolved contour sample 10
+resolved contour sample 8
+resolved contour sample 7
+nominal/2: sealed slab 5/64 1e438ec39d031ea56e4394036d12ac3f713bd8c15890c4284d5f5c9d1db13da0
+resolved contour sample 2
+resolved contour sample 3
+resolved contour sample 5
+resolved contour sample 4
+resolved contour sample 1
+resolved contour sample 2
+resolved contour sample 4
+resolved contour sample 3
+resolved contour sample 5
+resolved contour sample 1
+resolved contour sample 3
+resolved contour sample 2
+resolved contour sample 5
+resolved contour sample 1
+resolved contour sample 4
+resolved contour sample 8
+resolved contour sample 9
+resolved contour sample 7
+resolved contour sample 6
+resolved contour sample 10
+nominal/0: sealed slab 23/64 a048d1107f7b9fbbae55364e609d2125c439e36eb1a65091eb2085abb7a36a0e
+resolved contour sample 6
+resolved contour sample 8
+resolved contour sample 9
+resolved contour sample 10
+resolved contour sample 7
+resolved contour sample 6
+nominal/1: sealed slab 6/64 b87e3ea0423caa67c1b4cb2ac38094817949934ee0df1a67ac36e4adcf4be9b3
+resolved contour sample 8
+resolved contour sample 7
+resolved contour sample 9
+resolved contour sample 3
+resolved contour sample 10
+nominal/2: sealed slab 6/64 a4f615af1254a821202a32f4a6a6bded154c852b7150353d92b0e8c313790f20
+resolved contour sample 2
+resolved contour sample 5
+resolved contour sample 4
+resolved contour sample 1
+resolved contour sample 1
+resolved contour sample 4
+resolved contour sample 3
+resolved contour sample 5
+resolved contour sample 2
+resolved contour sample 6
+resolved contour sample 3
+resolved contour sample 4
+resolved contour sample 2
+resolved contour sample 5
+resolved contour sample 7
+resolved contour sample 1
+resolved contour sample 8
+resolved contour sample 9
+resolved contour sample 10
+nominal/0: sealed slab 24/64 62a4e581b442f5a78b6db4a34bda9d94a765297f9919f51120aa0581f6b463bb
+resolved contour sample 6
+resolved contour sample 7
+resolved contour sample 9
+resolved contour sample 10
+resolved contour sample 9
+resolved contour sample 8
+nominal/1: sealed slab 7/64 9ea7dd35ace3184e5141ef3092097484724952b585084a5fdaecf4f9fa288f04
+resolved contour sample 10
+resolved contour sample 8
+resolved contour sample 7
+resolved contour sample 6
+nominal/2: sealed slab 7/64 c494150fef250a4f9c3a1e70bf668522fd664a96ede3efc58cb7a240b2acd32a
+resolved contour sample 3
+resolved contour sample 5
+resolved contour sample 2
+resolved contour sample 4
+resolved contour sample 1
+resolved contour sample 2
+resolved contour sample 3
+resolved contour sample 1
+resolved contour sample 4
+resolved contour sample 2
+resolved contour sample 5
+resolved contour sample 3
+resolved contour sample 4
+resolved contour sample 5
+resolved contour sample 1
+resolved contour sample 6
+resolved contour sample 7
+resolved contour sample 8
+resolved contour sample 9
+resolved contour sample 10
+nominal/0: sealed slab 25/64 a2e6ffbc1e866280f7492b96c603de52daec8cd152ab678cb8c61d31650ed45a
+resolved contour sample 6
+resolved contour sample 7
+resolved contour sample 9
+resolved contour sample 8
+resolved contour sample 6
+resolved contour sample 8
+resolved contour sample 10
+resolved contour sample 7
+resolved contour sample 9
+nominal/1: sealed slab 8/64 b983157fef959a536e7feef560e3256f32abe18ea213f940b96f8f6b2fd962de
+resolved contour sample 4
+resolved contour sample 5
+resolved contour sample 10
+nominal/2: sealed slab 8/64 9e1e19f92c3f5174d959a11889fe69353c437654e29f0b911fb910ba914c775a
+resolved contour sample 3
+resolved contour sample 2
+resolved contour sample 1
+resolved contour sample 4
+resolved contour sample 3
+resolved contour sample 2
+resolved contour sample 5
+resolved contour sample 6
+resolved contour sample 1
+resolved contour sample 7
+resolved contour sample 2
+resolved contour sample 1
+resolved contour sample 5
+resolved contour sample 4
+resolved contour sample 8
+resolved contour sample 3
+resolved contour sample 10
+resolved contour sample 9
+nominal/0: sealed slab 26/64 17eec118da0212405c3291af0717a29a35992d4c4af5832e720b0d28b172db1c
+resolved contour sample 6
+resolved contour sample 7
+resolved contour sample 8
+resolved contour sample 9
+resolved contour sample 10
+nominal/1: sealed slab 9/64 c887664b62e85cd91e4654c8c746f2d304e3c8a8bb9ffebfbf8904e00e66d729
+resolved contour sample 6
+resolved contour sample 8
+resolved contour sample 7
+resolved contour sample 9
+resolved contour sample 1
+resolved contour sample 3
+resolved contour sample 4
+resolved contour sample 2
+resolved contour sample 10
+nominal/2: sealed slab 9/64 b8c5eae5819228b5a644fa7e959f0ba88c0e06a35260de9cdff34294ae3aca1a
+resolved contour sample 5
+resolved contour sample 5
+resolved contour sample 2
+resolved contour sample 3
+resolved contour sample 1
+resolved contour sample 4
+resolved contour sample 7
+resolved contour sample 9
+resolved contour sample 6
+resolved contour sample 8
+resolved contour sample 5
+resolved contour sample 3
+resolved contour sample 2
+resolved contour sample 1
+resolved contour sample 10
+nominal/0: sealed slab 27/64 4ba7f4bd9729460f9b827ff06f3520b2f84641a2e42cd0fe66fdd556c609b8e0
+resolved contour sample 4
+resolved contour sample 6
+resolved contour sample 7
+resolved contour sample 8
+resolved contour sample 10
+resolved contour sample 9
+nominal/1: sealed slab 10/64 82c2bbb4d9b8170c6f5a503003e310c07437ac0de8a8417d8b2b1f1c158ee52c
+resolved contour sample 7
+resolved contour sample 1
+resolved contour sample 6
+resolved contour sample 9
+resolved contour sample 10
+resolved contour sample 8
+resolved contour sample 3
+nominal/2: sealed slab 10/64 a012c8b0664455c426e9e48146795fe7bfd1852eadf29dd5bf92ad473c1818f8
+resolved contour sample 4
+resolved contour sample 2
+resolved contour sample 5
+resolved contour sample 5
+resolved contour sample 3
+resolved contour sample 1
+resolved contour sample 4
+resolved contour sample 2
+resolved contour sample 6
+resolved contour sample 1
+resolved contour sample 2
+resolved contour sample 4
+resolved contour sample 3
+resolved contour sample 5
+resolved contour sample 7
+resolved contour sample 10
+resolved contour sample 9
+resolved contour sample 8
+nominal/0: sealed slab 28/64 814052a7b1b84a5166b4db4a9a4fe61316b1f7058e26e307f2de9afc8a693cf1
+resolved contour sample 8
+resolved contour sample 7
+resolved contour sample 6
+resolved contour sample 9
+resolved contour sample 10
+nominal/1: sealed slab 11/64 679952caedd46032d7d04759d98cc92e01110e188647a1a05003e4739f8e5d01
+resolved contour sample 7
+resolved contour sample 6
+resolved contour sample 10
+resolved contour sample 9
+resolved contour sample 5
+resolved contour sample 3
+resolved contour sample 1
+resolved contour sample 8
+resolved contour sample 2
+resolved contour sample 4
+nominal/2: sealed slab 11/64 0fc9d9ea40ae087683d1a7c179446afa0f7a46bc1a648f7091d79158eb06e791
+resolved contour sample 1
+resolved contour sample 5
+resolved contour sample 2
+resolved contour sample 3
+resolved contour sample 4
+resolved contour sample 6
+resolved contour sample 8
+resolved contour sample 10
+resolved contour sample 7
+resolved contour sample 3
+resolved contour sample 5
+resolved contour sample 4
+resolved contour sample 2
+resolved contour sample 9
+resolved contour sample 1
+nominal/0: sealed slab 29/64 ceacb7ed244d4e6c139d253ee870c4193498bcbf2d8af234bb01c8f02fade47e
+resolved contour sample 8
+resolved contour sample 6
+resolved contour sample 10
+resolved contour sample 7
+resolved contour sample 9
+nominal/1: sealed slab 12/64 7c5cef7cb60afb985263f78b24e6e9b429ab27e4b919d97e03d92b45359cd17b
+resolved contour sample 6
+resolved contour sample 7
+resolved contour sample 9
+resolved contour sample 8
+resolved contour sample 1
+resolved contour sample 2
+resolved contour sample 5
+resolved contour sample 10
+resolved contour sample 3
+nominal/2: sealed slab 12/64 36e4e9c40975b4a785c1c10c7e965bc4e0e1158d3d14cf001ed7ed075cb3b32d
+resolved contour sample 4
+resolved contour sample 4
+resolved contour sample 2
+resolved contour sample 1
+resolved contour sample 5
+resolved contour sample 3
+resolved contour sample 7
+resolved contour sample 6
+resolved contour sample 9
+resolved contour sample 3
+resolved contour sample 8
+resolved contour sample 5
+resolved contour sample 4
+resolved contour sample 1
+resolved contour sample 10
+resolved contour sample 2
+nominal/0: sealed slab 30/64 62c965c6a6178f59f8ae88f40295b22da9d485943be6464e0445b21947d91cc9
+resolved contour sample 9
+resolved contour sample 6
+resolved contour sample 7
+resolved contour sample 8
+resolved contour sample 10
+nominal/1: sealed slab 13/64 7d839f5e619c33761870886c7d61410deb1aec077c459db0cc1005d39811582a
+resolved contour sample 3
+resolved contour sample 10
+resolved contour sample 8
+resolved contour sample 7
+resolved contour sample 2
+resolved contour sample 6
+resolved contour sample 1
+resolved contour sample 9
+resolved contour sample 4
+nominal/2: sealed slab 13/64 0a6d2f1a7e5d73db9d424c2a03d6587e730151d9c3edb3786fc55b1a67c6ea29
+resolved contour sample 5
+resolved contour sample 4
+resolved contour sample 3
+resolved contour sample 1
+resolved contour sample 2
+resolved contour sample 5
+resolved contour sample 6
+resolved contour sample 7
+resolved contour sample 8
+resolved contour sample 5
+resolved contour sample 1
+resolved contour sample 3
+resolved contour sample 4
+resolved contour sample 2
+resolved contour sample 9
+resolved contour sample 10
+nominal/0: sealed slab 31/64 62ce9f3702b705bf599e6b9732d6ec2c880024141584fbbf62117440d2e95ec7
+resolved contour sample 10
+resolved contour sample 6
+resolved contour sample 9
+resolved contour sample 7
+resolved contour sample 8
+nominal/1: sealed slab 14/64 391cf96fbce0751945acb5c6daf1c8cb1833c40f0e146f8fd59d09312b1ff915
+resolved contour sample 8
+resolved contour sample 7
+resolved contour sample 6
+resolved contour sample 9
+resolved contour sample 3
+resolved contour sample 5
+resolved contour sample 1
+resolved contour sample 4
+resolved contour sample 10
+nominal/2: sealed slab 14/64 6f4ce608b641c2e36c3f49b7c30d6cb0230ef1ebac3f2a994e28374b4b5459ae
+resolved contour sample 2
+resolved contour sample 5
+resolved contour sample 3
+resolved contour sample 1
+resolved contour sample 4
+resolved contour sample 2
+resolved contour sample 8
+resolved contour sample 6
+resolved contour sample 7
+resolved contour sample 2
+resolved contour sample 1
+resolved contour sample 9
+resolved contour sample 5
+resolved contour sample 4
+resolved contour sample 3
+resolved contour sample 10
+nominal/0: sealed slab 32/64 5970ac3da253d83ecaa6c0e446f0cbd01e3137f00b35a1f636cd20d36642b065
+resolved contour sample 8
+resolved contour sample 6
+resolved contour sample 7
+resolved contour sample 10
+resolved contour sample 9
+nominal/1: sealed slab 15/64 d7691edc5a253cc7d7a6a8c2353ee13a80c6f5c41df2ed3295354b86c725e920
+resolved contour sample 6
+resolved contour sample 7
+resolved contour sample 8
+resolved contour sample 10
+resolved contour sample 5
+resolved contour sample 9
+nominal/2: sealed slab 15/64 bfaaa49933a2506a683e87659909cdd685fcf4166f2d4d46faf14c29066134aa
+resolved contour sample 3
+resolved contour sample 2
+resolved contour sample 4
+resolved contour sample 1
+resolved contour sample 5
+resolved contour sample 4
+resolved contour sample 3
+resolved contour sample 1
+resolved contour sample 2
+resolved contour sample 6
+resolved contour sample 3
+resolved contour sample 4
+resolved contour sample 2
+resolved contour sample 5
+resolved contour sample 1
+resolved contour sample 8
+resolved contour sample 7
+resolved contour sample 9
+resolved contour sample 10
+nominal/0: sealed slab 33/64 c3c37c44325a5d09b88d013ebcbe0a02a8799b0946df30f6638e6fb29d8ab272
+resolved contour sample 6
+resolved contour sample 8
+resolved contour sample 10
+resolved contour sample 7
+resolved contour sample 9
+nominal/1: sealed slab 16/64 f72e3f58c77d2cb6433935102daf0040312e74144cf21b3bc5eae5d935b81e20
+resolved contour sample 9
+resolved contour sample 8
+resolved contour sample 10
+resolved contour sample 6
+resolved contour sample 7
+nominal/2: sealed slab 16/64 7d1b035e033f9a27f9bb9c81d4d59a8ff89e1e42975689cc5a751ec28195a356
+resolved contour sample 1
+resolved contour sample 3
+resolved contour sample 4
+resolved contour sample 5
+resolved contour sample 2
+resolved contour sample 1
+resolved contour sample 5
+resolved contour sample 2
+resolved contour sample 3
+resolved contour sample 4
+resolved contour sample 3
+resolved contour sample 2
+resolved contour sample 5
+resolved contour sample 4
+resolved contour sample 1
+resolved contour sample 6
+resolved contour sample 8
+resolved contour sample 7
+resolved contour sample 10
+resolved contour sample 9
+nominal/0: sealed slab 34/64 a576d8098e19af9a5e3cfa8f53926bdde93e0dceebd827e588d910fd5527fda8
+resolved contour sample 7
+resolved contour sample 8
+resolved contour sample 6
+resolved contour sample 10
+resolved contour sample 9
+nominal/1: sealed slab 17/64 87351345c2fb212f47d77b8e6d455cd21538643666aa70a942fbe5faf841867a
+resolved contour sample 7
+resolved contour sample 6
+resolved contour sample 9
+resolved contour sample 8
+resolved contour sample 4
+resolved contour sample 10
+resolved contour sample 2
+nominal/2: sealed slab 17/64 8f0038afb711dc48d3060212b94d23e5815a1174bc42a71f759b11c2186a64c9
+resolved contour sample 1
+resolved contour sample 5
+resolved contour sample 3
+resolved contour sample 5
+resolved contour sample 3
+resolved contour sample 4
+resolved contour sample 1
+resolved contour sample 2
+resolved contour sample 6
+resolved contour sample 3
+resolved contour sample 1
+resolved contour sample 7
+resolved contour sample 4
+resolved contour sample 2
+resolved contour sample 8
+resolved contour sample 5
+resolved contour sample 10
+resolved contour sample 9
+nominal/0: sealed slab 35/64 0782218fca9e8f4dbf765ec817e031d8a958c3f0f53bb98e40ef6a48125de969
+resolved contour sample 6
+resolved contour sample 7
+resolved contour sample 8
+resolved contour sample 10
+resolved contour sample 9
+nominal/1: sealed slab 18/64 9ca30c8618c554eb4ac70b2ab3ccba92b7bcc034482d3c6a0f5f94cee1e4008b
+resolved contour sample 9
+resolved contour sample 3
+resolved contour sample 6
+resolved contour sample 7
+resolved contour sample 10
+resolved contour sample 8
+nominal/2: sealed slab 18/64 2dc9217f62fdec67f5f5f52de23cb56d11332a4f8eda8ff8bc85b83de87b24c2
+resolved contour sample 2
+resolved contour sample 1
+resolved contour sample 5
+resolved contour sample 4
+resolved contour sample 4
+resolved contour sample 1
+resolved contour sample 2
+resolved contour sample 5
+resolved contour sample 3
+resolved contour sample 6
+resolved contour sample 3
+resolved contour sample 5
+resolved contour sample 1
+resolved contour sample 8
+resolved contour sample 2
+resolved contour sample 7
+resolved contour sample 4
+resolved contour sample 9
+resolved contour sample 10
+nominal/0: sealed slab 36/64 e11fd780fb44ddd25ae0a305fc49c9f7d25401af0dc1cb5d4c6d7774ae7e37b2
+resolved contour sample 6
+resolved contour sample 7
+resolved contour sample 8
+resolved contour sample 9
+resolved contour sample 10
+nominal/1: sealed slab 19/64 4cb3b87febe27edae8363ab6606c51fb1d99aa0ad410f93eeadd943e33fb22ff
+resolved contour sample 8
+resolved contour sample 7
+resolved contour sample 10
+resolved contour sample 5
+resolved contour sample 6
+resolved contour sample 3
+resolved contour sample 9
+nominal/2: sealed slab 19/64 a548a840dbe2d1f775ce349d33cd207477da67dc2d07f91336740f193d775ba5
+resolved contour sample 4
+resolved contour sample 1
+resolved contour sample 2
+resolved contour sample 2
+resolved contour sample 1
+resolved contour sample 3
+resolved contour sample 4
+resolved contour sample 5
+resolved contour sample 7
+resolved contour sample 3
+resolved contour sample 6
+resolved contour sample 1
+resolved contour sample 4
+resolved contour sample 2
+resolved contour sample 5
+resolved contour sample 8
+resolved contour sample 9
+resolved contour sample 10
+nominal/0: sealed slab 37/64 66677693c2ca585c0b80e7723004e44ce46dd38ab72aa31e7c20df3eea88f696
+resolved contour sample 8
+resolved contour sample 7
+resolved contour sample 6
+resolved contour sample 10
+resolved contour sample 9
+nominal/1: sealed slab 20/64 5c22c93aa0939b7781e6b729eb6b491472035c8ad0e1d170bedb4533973d5066
+resolved contour sample 6
+resolved contour sample 7
+resolved contour sample 9
+resolved contour sample 8
+resolved contour sample 10
+resolved contour sample 5
+nominal/2: sealed slab 20/64 893c3fd7c4d8183951075d514a33655423254af672a8d2cb5bc9882cfaa22b6f
+resolved contour sample 4
+resolved contour sample 2
+resolved contour sample 1
+resolved contour sample 3
+resolved contour sample 4
+resolved contour sample 1
+resolved contour sample 5
+resolved contour sample 2
+resolved contour sample 3
+resolved contour sample 4
+resolved contour sample 1
+resolved contour sample 5
+resolved contour sample 6
+resolved contour sample 7
+resolved contour sample 2
+resolved contour sample 9
+resolved contour sample 8
+resolved contour sample 3
+resolved contour sample 10
+nominal/0: sealed slab 38/64 d0593d74fa9f5185a35af4f92c7cb71af694f444d40674c71f5484ab0a1fa99c
+resolved contour sample 6
+resolved contour sample 7
+resolved contour sample 9
+resolved contour sample 8
+resolved contour sample 10
+nominal/1: sealed slab 21/64 c27607a35a98703abc14b498c0ec5112481aa4166f9e2b97e3388d7a25baf02d
+resolved contour sample 7
+resolved contour sample 6
+resolved contour sample 10
+resolved contour sample 9
+resolved contour sample 8
+nominal/2: sealed slab 21/64 5c4feba7349500cfd919b883d5f30e9c297507996a50e18e28b035e84fcba101
+resolved contour sample 2
+resolved contour sample 1
+resolved contour sample 5
+resolved contour sample 4
+resolved contour sample 3
+resolved contour sample 2
+resolved contour sample 3
+resolved contour sample 5
+resolved contour sample 1
+resolved contour sample 4
+resolved contour sample 1
+resolved contour sample 3
+resolved contour sample 5
+resolved contour sample 4
+resolved contour sample 2
+resolved contour sample 7
+resolved contour sample 6
+resolved contour sample 8
+resolved contour sample 9
+resolved contour sample 10
+nominal/0: sealed slab 39/64 1e5cfd480c6b67c25a5115164174b3c3b34cbe68ac9a34623e6338cf08e9397c
+resolved contour sample 9
+resolved contour sample 6
+resolved contour sample 10
+resolved contour sample 8
+resolved contour sample 7
+nominal/1: sealed slab 22/64 7085021a4cbc4b468d526aed38990bf4d77fda6c388b742286977e856a9d0b81
+resolved contour sample 6
+resolved contour sample 8
+resolved contour sample 7
+resolved contour sample 10
+resolved contour sample 9
+nominal/2: sealed slab 22/64 1df4d43eb82271ddcb2d2bfad076f0d42f209901e89c2fb9d6e756f8b3f1a7bc
+resolved contour sample 3
+resolved contour sample 1
+resolved contour sample 4
+resolved contour sample 5
+resolved contour sample 2
+resolved contour sample 3
+resolved contour sample 1
+resolved contour sample 2
+resolved contour sample 5
+resolved contour sample 4
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/kov/git/structure-to-hamiltonian-validation/two_particle/run_molecular_pair_four_band_callisto_parallel.py", line 181, in <module>
+    main()
+    ~~~~^^
+  File "/home/kov/git/structure-to-hamiltonian-validation/two_particle/run_molecular_pair_four_band_callisto_parallel.py", line 153, in main
+    schedule(p.JOBS,fiber,(model,bh,act,ah),act["deadline_ns"])
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kov/git/structure-to-hamiltonian-validation/two_particle/run_molecular_pair_four_band_callisto_parallel.py", line 102, in schedule
+    done = wait(live,timeout=p.remaining(deadline))
+  File "/home/kov/git/structure-to-hamiltonian-validation/.callisto-pythons/cpython-3.13.11-linux-x86_64-gnu/lib/python3.13/multiprocessing/connection.py", line 1148, in wait
+    ready = selector.select(timeout)
+  File "/home/kov/git/structure-to-hamiltonian-validation/.callisto-pythons/cpython-3.13.11-linux-x86_64-gnu/lib/python3.13/selectors.py", line 398, in select
+    fd_event_list = self._selector.poll(timeout)
+  File "/home/kov/git/structure-to-hamiltonian-validation/two_particle/run_molecular_pair_four_band_production.py", line 330, in terminate
+    raise KeyboardInterrupt("External termination")
+KeyboardInterrupt: External termination

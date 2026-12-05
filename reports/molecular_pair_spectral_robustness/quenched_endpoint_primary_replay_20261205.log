@@ -1,0 +1,6 @@
+primary replay: start 2026-12-05 03:16:00 CET
+certified-positive-quenched-contrasts (primary receipt)
+primary replay: end 2026-12-05 06:15:41 CET; exit status 0
+rational recheck:
+Rational re-reduction reproduced: certified-positive-quenched-contrasts
+recheck exit status 0

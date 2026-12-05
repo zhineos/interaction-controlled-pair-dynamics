@@ -1,0 +1,827 @@
+{
+ "normalization": {
+  "W": 8.0,
+  "U": 16.0,
+  "U_over_W": 2.0,
+  "field_over_W": [
+   0.075,
+   0.1125
+  ]
+ },
+ "gates_pass": false,
+ "gate_failures": [
+  [
+   "-1",
+   "axial_0.60",
+   "separated",
+   "relative_seam"
+  ],
+  [
+   "-1",
+   "refinement",
+   "joint refinement"
+  ],
+  [
+   "0",
+   "axial_0.60",
+   "separated",
+   "relative_seam"
+  ],
+  [
+   "0.5",
+   "axial_0.60",
+   "separated",
+   "relative_seam"
+  ],
+  [
+   "1",
+   "axial_0.60",
+   "separated",
+   "relative_seam"
+  ],
+  [
+   "1",
+   "refinement",
+   "joint refinement"
+  ]
+ ],
+ "spectrum": {
+  "by_eta": {
+   "-1": {
+    "unscaled_bandwidth": 9.0,
+    "bandwidth": 8.0,
+    "one_electron_min_max": [
+     -2.6666666666666665,
+     5.333333333333333
+    ],
+    "scale": 0.8888888888888888,
+    "hopping": [
+     0.8888888888888888,
+     0.8888888888888888,
+     -0.8888888888888888
+    ],
+    "signed_loop_product": 0.7023319615912208,
+    "uniform_gap_lower_bound": 5.333333333333334,
+    "field_path_min_gaps": {
+     "axial": 6.9464853399777375,
+     "diagonal": 6.820062035463023
+    },
+    "sampled_pair_energy_min_max": [
+     16.266073039544754,
+     17.48672870212969
+    ],
+    "sampled_pair_width": 1.2206556625849352,
+    "gamma_contact_weight": 0.8867148734820058,
+    "path_max_mean_separation_a": 0.13885986088404334,
+    "mesh_error_energy": 7.105427357601002e-15,
+    "mesh_error_contact": 4.440892098500626e-16,
+    "path_residual": 5.252701436717257e-15,
+    "moment_max_error": 2.1316282072803006e-14,
+    "strong_coupling": {
+     "40": {
+      "second_order_max_error": 0.044904594796953745,
+      "through_third_order_max_error": 0.0027646771014804977
+     },
+     "80": {
+      "second_order_max_error": 0.010884875578923925,
+      "through_third_order_max_error": 0.00034989615505561303
+     }
+    },
+    "raw_comparison": {
+     "unscaled_U_over_W": 1.7777777777777777,
+     "pair_width": 1.6006570142078367
+    }
+   },
+   "-0.5": {
+    "unscaled_bandwidth": 8.0,
+    "bandwidth": 8.0,
+    "one_electron_min_max": [
+     -3.0,
+     5.0
+    ],
+    "scale": 1.0,
+    "hopping": [
+     1.0,
+     1.0,
+     -0.5
+    ],
+    "signed_loop_product": 0.5,
+    "uniform_gap_lower_bound": 6.0,
+    "field_path_min_gaps": {
+     "axial": 7.468935744510169,
+     "diagonal": 7.339742096426846
+    },
+    "sampled_pair_energy_min_max": [
+     16.1245154965971,
+     17.33974209642685
+    ],
+    "sampled_pair_width": 1.2152265998297516,
+    "gamma_contact_weight": 0.9016653001050521,
+    "path_max_mean_separation_a": 0.11236244969133191,
+    "mesh_error_energy": 3.552713678800501e-15,
+    "mesh_error_contact": 8.881784197001252e-16,
+    "path_residual": 5.140310873091304e-15,
+    "moment_max_error": 1.4210854715202004e-14,
+    "strong_coupling": {
+     "40": {
+      "second_order_max_error": 0.031940415987108395,
+      "through_third_order_max_error": 0.001940415987108396
+     },
+     "80": {
+      "second_order_max_error": 0.007745278585090887,
+      "through_third_order_max_error": 0.000245278585090887
+     }
+    },
+    "raw_comparison": null
+   },
+   "0": {
+    "unscaled_bandwidth": 8.0,
+    "bandwidth": 8.0,
+    "one_electron_min_max": [
+     -4.0,
+     4.0
+    ],
+    "scale": 1.0,
+    "hopping": [
+     1.0,
+     1.0,
+     0.0
+    ],
+    "signed_loop_product": -0.0,
+    "uniform_gap_lower_bound": 8.0,
+    "field_path_min_gaps": {
+     "axial": 9.116446785830556,
+     "diagonal": 9.0146244261291
+    },
+    "sampled_pair_energy_min_max": [
+     16.0,
+     17.0146244261291
+    ],
+    "sampled_pair_width": 1.0146244261290995,
+    "gamma_contact_weight": 0.9348856493957264,
+    "path_max_mean_separation_a": 0.06804170476691736,
+    "mesh_error_energy": 7.105427357601002e-15,
+    "mesh_error_contact": 6.661338147750939e-16,
+    "path_residual": 4.943473725158777e-15,
+    "moment_max_error": 1.8947806286936004e-14,
+    "strong_coupling": {
+     "40": {
+      "second_order_max_error": 0.0009899569407210151,
+      "through_third_order_max_error": 0.0009899569407210151
+     },
+     "80": {
+      "second_order_max_error": 0.0001246871595412813,
+      "through_third_order_max_error": 0.0001246871595412813
+     }
+    },
+    "raw_comparison": null
+   },
+   "0.5": {
+    "unscaled_bandwidth": 8.0,
+    "bandwidth": 8.0,
+    "one_electron_min_max": [
+     -5.0,
+     3.0
+    ],
+    "scale": 1.0,
+    "hopping": [
+     1.0,
+     1.0,
+     0.5
+    ],
+    "signed_loop_product": -0.5,
+    "uniform_gap_lower_bound": 10.0,
+    "field_path_min_gaps": {
+     "axial": 10.789869381879477,
+     "diagonal": 10.781515898746992
+    },
+    "sampled_pair_energy_min_max": [
+     16.1245154965971,
+     16.966675102145885
+    ],
+    "sampled_pair_width": 0.8421596055487868,
+    "gamma_contact_weight": 0.9478164364966792,
+    "path_max_mean_separation_a": 0.05470724334440637,
+    "mesh_error_energy": 3.552713678800501e-15,
+    "mesh_error_contact": 6.661338147750939e-16,
+    "path_residual": 4.379821917050987e-15,
+    "moment_max_error": 2.842170943040401e-14,
+    "strong_coupling": {
+     "40": {
+      "second_order_max_error": 0.028051692130610206,
+      "through_third_order_max_error": 0.0019483078693897926
+     },
+     "80": {
+      "second_order_max_error": 0.007254598296611903,
+      "through_third_order_max_error": 0.000245401703388097
+     }
+    },
+    "raw_comparison": null
+   },
+   "1": {
+    "unscaled_bandwidth": 9.0,
+    "bandwidth": 8.0,
+    "one_electron_min_max": [
+     -5.333333333333333,
+     2.6666666666666665
+    ],
+    "scale": 0.8888888888888888,
+    "hopping": [
+     0.8888888888888888,
+     0.8888888888888888,
+     0.8888888888888888
+    ],
+    "signed_loop_product": -0.7023319615912208,
+    "uniform_gap_lower_bound": 10.666666666666668,
+    "field_path_min_gaps": {
+     "axial": 11.106849088212412,
+     "diagonal": 10.998556850059064
+    },
+    "sampled_pair_energy_min_max": [
+     16.3318901833924,
+     16.96338718492713
+    ],
+    "sampled_pair_width": 0.6314970015347292,
+    "gamma_contact_weight": 0.9512818762155334,
+    "path_max_mean_separation_a": 0.05736204653641962,
+    "mesh_error_energy": 3.552713678800501e-15,
+    "mesh_error_contact": 6.661338147750939e-16,
+    "path_residual": 5.1544726955151094e-15,
+    "moment_max_error": 4.263256414560601e-14,
+    "strong_coupling": {
+     "40": {
+      "second_order_max_error": 0.03936138150639579,
+      "through_third_order_max_error": 0.00277853618907746
+     },
+     "80": {
+      "second_order_max_error": 0.010184867264442232,
+      "through_third_order_max_error": 0.0003501121594260796
+     }
+    },
+    "raw_comparison": {
+     "unscaled_U_over_W": 1.7777777777777777,
+     "pair_width": 0.7647258772185097
+    }
+   }
+  },
+  "strong_sign_odd": {
+   "0.5": {
+    "40": {
+     "relative_error": 0.0001315313713566117,
+     "gamma_half_difference": -0.0299960540588593,
+     "gamma_prediction": -0.03
+    },
+    "80": {
+     "relative_error": 8.207886480667467e-06,
+     "gamma_half_difference": -0.007499938440851395,
+     "gamma_prediction": -0.0075
+    }
+   },
+   "1": {
+    "40": {
+     "relative_error": 0.00016444132256161463,
+     "gamma_half_difference": -0.042132988151674766,
+     "gamma_prediction": -0.04213991769547325
+    },
+    "80": {
+     "relative_error": 1.0251769926441852e-05,
+     "gamma_half_difference": -0.010534871421683079,
+     "gamma_prediction": -0.010534979423868312
+    }
+   }
+  }
+ },
+ "finite_spectrum_preflight": {
+  "energy_error": 4.618527782440651e-14,
+  "residue_error": 3.3306690738754696e-16,
+  "completeness_error": 2.220446049250313e-16,
+  "exchange_error": 1.8690192922460942e-16,
+  "momentum_invariance_error": 1.0308315041842294e-14
+ },
+ "open_gauge_preflight": {
+  "-1:axial": {
+   "state_error": 9.113270663678314e-13,
+   "displacement_error_a": 1.6468715280382185e-10
+  },
+  "-1:diagonal": {
+   "state_error": 9.212313937997285e-13,
+   "displacement_error_a": 1.8866730400191045e-10
+  },
+  "1:axial": {
+   "state_error": 9.238459752957674e-13,
+   "displacement_error_a": 1.7629075976799413e-10
+  },
+  "1:diagonal": {
+   "state_error": 8.923473460907354e-13,
+   "displacement_error_a": 1.7035839405821207e-10
+  }
+ },
+ "single_electron": {
+  "-1": {
+   "0.60": {
+    "axial": {
+     "A1": 0.9202454936978496,
+     "A2": 1.7013506997690594e-16,
+     "A2_over_A1": 1.8488009030421565e-16,
+     "analytical_amplitude_max_error": 1.887379141862766e-15
+    },
+    "diagonal": {
+     "A1": 1.7777777777777768,
+     "A2": 1.777777777777778,
+     "A2_over_A1": 1.0000000000000007,
+     "analytical_amplitude_max_error": 8.881784197001252e-16
+    }
+   },
+   "0.90": {
+    "axial": {
+     "A1": 0.9202454936978496,
+     "A2": 1.9231487778206367e-16,
+     "A2_over_A1": 2.0898214563298663e-16,
+     "analytical_amplitude_max_error": 1.887379141862766e-15
+    },
+    "diagonal": {
+     "A1": 1.7777777777777775,
+     "A2": 1.777777777777778,
+     "A2_over_A1": 1.0000000000000002,
+     "analytical_amplitude_max_error": 2.220446049250313e-16
+    }
+   }
+  },
+  "0": {
+   "0.60": {
+    "axial": {
+     "A1": 1.9999999999999998,
+     "A2": 2.934185596084255e-16,
+     "A2_over_A1": 1.4670927980421276e-16,
+     "analytical_amplitude_max_error": 2.934185596084255e-16
+    },
+    "diagonal": {
+     "A1": 1.9999999999999998,
+     "A2": 2.617250011656945e-16,
+     "A2_over_A1": 1.3086250058284728e-16,
+     "analytical_amplitude_max_error": 2.617250011656945e-16
+    }
+   },
+   "0.90": {
+    "axial": {
+     "A1": 1.9999999999999993,
+     "A2": 1.7549867131102762e-16,
+     "A2_over_A1": 8.774933565551383e-17,
+     "analytical_amplitude_max_error": 6.661338147750939e-16
+    },
+    "diagonal": {
+     "A1": 1.9999999999999993,
+     "A2": 1.477611128725181e-16,
+     "A2_over_A1": 7.388055643625907e-17,
+     "analytical_amplitude_max_error": 6.661338147750939e-16
+    }
+   }
+  },
+  "0.5": {
+   "0.60": {
+    "axial": {
+     "A1": 2.909312911176409,
+     "A2": 3.044710454647825e-16,
+     "A2_over_A1": 1.0465393540004835e-16,
+     "analytical_amplitude_max_error": 8.881784197001252e-16
+    },
+    "diagonal": {
+     "A1": 1.9999999999999998,
+     "A2": 1.0000000000000002,
+     "A2_over_A1": 0.5000000000000002,
+     "analytical_amplitude_max_error": 2.220446049250313e-16
+    }
+   },
+   "0.90": {
+    "axial": {
+     "A1": 2.9093129111764093,
+     "A2": 2.1972659488114365e-16,
+     "A2_over_A1": 7.552525341534852e-17,
+     "analytical_amplitude_max_error": 4.440892098500626e-16
+    },
+    "diagonal": {
+     "A1": 1.9999999999999998,
+     "A2": 1.0000000000000002,
+     "A2_over_A1": 0.5000000000000002,
+     "analytical_amplitude_max_error": 2.220446049250313e-16
+    }
+   }
+  },
+  "1": {
+   "0.60": {
+    "axial": {
+     "A1": 3.434402937916687,
+     "A2": 3.8224789224031496e-16,
+     "A2_over_A1": 1.112996637698508e-16,
+     "analytical_amplitude_max_error": 3.8224789224031496e-16
+    },
+    "diagonal": {
+     "A1": 1.7777777777777777,
+     "A2": 1.7777777777777777,
+     "A2_over_A1": 1.0,
+     "analytical_amplitude_max_error": 0.0
+    }
+   },
+   "0.90": {
+    "axial": {
+     "A1": 3.434402937916687,
+     "A2": 1.856342211375984e-16,
+     "A2_over_A1": 5.405138083483132e-17,
+     "analytical_amplitude_max_error": 1.856342211375984e-16
+    },
+    "diagonal": {
+     "A1": 1.777777777777778,
+     "A2": 1.777777777777777,
+     "A2_over_A1": 0.9999999999999996,
+     "analytical_amplitude_max_error": 6.661338147750939e-16
+    }
+   }
+  }
+ },
+ "qualified_comparisons": {
+  "axial_0.90_all_cases": true,
+  "axial_0.60_signed_endpoints": {
+   "-1": true,
+   "1": true
+  }
+ },
+ "bounded_follow_up": {
+  "-1": {
+   "run": {
+    "eta": -1.0,
+    "F": 0.6,
+    "shape": [
+     96,
+     480
+    ],
+    "substeps": 16,
+    "direction": "axial",
+    "packets": {
+     "bound": {
+      "peak_omega_over_omegaB": 1.9999969701047264,
+      "A1": 0.0003132481818417345,
+      "A2": 0.8254679306195848,
+      "A2_over_A1": 2635.1882579693442,
+      "A4": 0.003675019293359553,
+      "norm_error": 2.9591884498358922e-12,
+      "max_seam_weight": 3.466723221868663e-06,
+      "gates": {
+       "norm": true,
+       "relative_seam": true,
+       "frequency": true,
+       "harmonic": true,
+       "survival": true
+      },
+      "bound_weight_min_max": [
+       0.9997316769785296,
+       0.9999999999999997
+      ],
+      "contact_min_max": [
+       0.9085232246336147,
+       0.9759558804524421
+      ],
+      "mean_separation_min_max_a": [
+       0.02742124986335217,
+       0.12368513734239628
+      ],
+      "axial_COM_excursion_a": 0.6881998792847903,
+      "transverse_net_COM_displacement_a": -18.612345598477162
+     },
+     "separated": {
+      "peak_omega_over_omegaB": 1.000002579264586,
+      "A1": 1.7529542750094382,
+      "A2": 0.00012042282645989949,
+      "A2_over_A1": 6.8697072237809e-05,
+      "A4": 3.33097530999676e-06,
+      "norm_error": 1.6697754290362354e-13,
+      "max_seam_weight": 1.797212622235926e-06,
+      "gates": {
+       "norm": true,
+       "relative_seam": true,
+       "frequency": true,
+       "harmonic": true,
+       "initial_orthogonality": true,
+       "survival": true
+      },
+      "bound_weight_min_max": [
+       9.550891600431086e-39,
+       3.3972668587480095e-09
+      ],
+      "contact_min_max": [
+       9.629890203792511e-09,
+       6.063795377523842e-06
+      ],
+      "mean_separation_min_max_a": [
+       36.11455638763042,
+       36.70019687810393
+      ],
+      "axial_COM_excursion_a": 2.927882612362348,
+      "transverse_net_COM_displacement_a": 73.21780520027649
+     },
+     "free": {
+      "peak_omega_over_omegaB": 1.0000037901982708,
+      "A1": 1.7552160418182465,
+      "A2": 3.014933257761515e-16,
+      "A2_over_A1": 1.7176992381167587e-16,
+      "A4": 4.1165516918675985e-17,
+      "norm_error": 2.220446049250313e-16,
+      "max_seam_weight": 3.13416729826084e-08,
+      "gates": {
+       "norm": true,
+       "relative_seam": true,
+       "frequency": true,
+       "harmonic": true
+      },
+      "bound_weight_min_max": null,
+      "contact_min_max": [
+       1.3787152637134563e-07,
+       0.000735900217584717
+      ],
+      "mean_separation_min_max_a": [
+       36.11455638763042,
+       36.26527199351483
+      ],
+      "axial_COM_excursion_a": 2.9250410903324418,
+      "transverse_net_COM_displacement_a": 73.32520664555608
+     }
+    }
+   },
+   "refinement_from_72x360": {
+    "differences": {
+     "bound": {
+      "survival": 2.4057489333983995e-09,
+      "separation": 0.0031195535273338265,
+      "displacement": 2.0358447173407512e-05
+     },
+     "separated": {
+      "survival": 1.3711695731202174e-13,
+      "separation": 0.002927753322282456,
+      "displacement": 3.925302394236496e-08
+     },
+     "free": {
+      "separation": 3.428836163976712e-05,
+      "displacement": 3.126388037344441e-13
+     }
+    },
+    "passes": true
+   }
+  },
+  "1": {
+   "run": {
+    "eta": 1.0,
+    "F": 0.6,
+    "shape": [
+     96,
+     480
+    ],
+    "substeps": 16,
+    "direction": "axial",
+    "packets": {
+     "bound": {
+      "peak_omega_over_omegaB": 1.9999969987515023,
+      "A1": 2.8140887095273878e-05,
+      "A2": 0.4275532645302007,
+      "A2_over_A1": 15193.311535726469,
+      "A4": 0.0041729529695499045,
+      "norm_error": 3.053002295416718e-12,
+      "max_seam_weight": 1.335330045587579e-06,
+      "gates": {
+       "norm": true,
+       "relative_seam": true,
+       "frequency": true,
+       "harmonic": true,
+       "survival": true
+      },
+      "bound_weight_min_max": [
+       0.9998964403945463,
+       1.0
+      ],
+      "contact_min_max": [
+       0.9576589150382533,
+       0.9753847122568835
+      ],
+      "mean_separation_min_max_a": [
+       0.027042817746976287,
+       0.05434423515944016
+      ],
+      "axial_COM_excursion_a": 0.35633091164702235,
+      "transverse_net_COM_displacement_a": -9.597457441077909
+     },
+     "separated": {
+      "peak_omega_over_omegaB": 0.9999916183635457,
+      "A1": 6.523288504103075,
+      "A2": 0.0004571759763934979,
+      "A2_over_A1": 7.008366655957948e-05,
+      "A4": 4.8783932342636604e-05,
+      "norm_error": 1.6542323066914832e-13,
+      "max_seam_weight": 5.349192037639487e-07,
+      "gates": {
+       "norm": true,
+       "relative_seam": true,
+       "frequency": true,
+       "harmonic": true,
+       "initial_orthogonality": true,
+       "survival": true
+      },
+      "bound_weight_min_max": [
+       1.4870003537901937e-37,
+       2.8252686299128707e-08
+      ],
+      "contact_min_max": [
+       1.2526972386319923e-08,
+       1.732899850806394e-05
+      ],
+      "mean_separation_min_max_a": [
+       36.11454997620495,
+       36.74867358247655
+      ],
+      "axial_COM_excursion_a": 10.882468694791175,
+      "transverse_net_COM_displacement_a": 73.14943340577787
+     },
+     "free": {
+      "peak_omega_over_omegaB": 1.0000002738712919,
+      "A1": 6.529600638217187,
+      "A2": 2.0037014713292378e-16,
+      "A2_over_A1": 3.068643217782335e-17,
+      "A4": 4.852517433543112e-16,
+      "norm_error": 2.220446049250313e-16,
+      "max_seam_weight": 3.144049751118773e-08,
+      "gates": {
+       "norm": true,
+       "relative_seam": true,
+       "frequency": true,
+       "harmonic": true
+      },
+      "bound_weight_min_max": null,
+      "contact_min_max": [
+       2.1812062582880103e-07,
+       0.0007358570140849816
+      ],
+      "mean_separation_min_max_a": [
+       36.11454997620495,
+       36.46977078023165
+      ],
+      "axial_COM_excursion_a": 10.882486531612905,
+      "transverse_net_COM_displacement_a": 73.32522401941733
+     }
+    }
+   },
+   "refinement_from_72x360": {
+    "differences": {
+     "bound": {
+      "survival": 6.041172007087425e-10,
+      "separation": 0.0010524585111374857,
+      "displacement": 7.79524273575305e-06
+     },
+     "separated": {
+      "survival": 9.986236282428317e-13,
+      "separation": 0.0014915216676598675,
+      "displacement": 2.7857272755227314e-07
+     },
+     "free": {
+      "separation": 2.6991235678508474e-05,
+      "displacement": 4.263256414560601e-13
+     }
+    },
+    "passes": true
+   }
+  }
+ },
+ "adiabatic_band_comparison": {
+  "-1": {
+   "axial_0.60": {
+    "bound_band": {
+     "axial_COM_excursion_a": 0.6866318676144889,
+     "max_trace_difference_a": 0.0027496072324452586
+    },
+    "second_order": {
+     "axial_COM_excursion_a": 0.4984313303747445,
+     "max_trace_difference_a": 0.1006123465496862
+    },
+    "through_third_order": {
+     "axial_COM_excursion_a": 0.6645751071663261,
+     "max_trace_difference_a": 0.013658733778912746
+    }
+   },
+   "axial_0.90": {
+    "bound_band": {
+     "axial_COM_excursion_a": 0.4577545784096593,
+     "max_trace_difference_a": 0.004069497919556547
+    },
+    "second_order": {
+     "axial_COM_excursion_a": 0.332287553583163,
+     "max_trace_difference_a": 0.06917099825415604
+    },
+    "through_third_order": {
+     "axial_COM_excursion_a": 0.4430500714442173,
+     "max_trace_difference_a": 0.011381337458530316
+    }
+   }
+  },
+  "0": {
+   "axial_0.60": {
+    "bound_band": {
+     "axial_COM_excursion_a": 0.4057872927594216,
+     "max_trace_difference_a": 0.0009068311619511715
+    },
+    "second_order": {
+     "axial_COM_excursion_a": 0.39433756729740627,
+     "max_trace_difference_a": 0.010961655275846749
+    },
+    "through_third_order": {
+     "axial_COM_excursion_a": 0.39433756729740627,
+     "max_trace_difference_a": 0.010961655275846749
+    }
+   },
+   "axial_0.90": {
+    "bound_band": {
+     "axial_COM_excursion_a": 0.27052486183961433,
+     "max_trace_difference_a": 0.0014040400896940808
+    },
+    "second_order": {
+     "axial_COM_excursion_a": 0.2628917115316042,
+     "max_trace_difference_a": 0.008107397892886087
+    },
+    "through_third_order": {
+     "axial_COM_excursion_a": 0.2628917115316042,
+     "max_trace_difference_a": 0.008107397892886087
+    }
+   }
+  },
+  "0.5": {
+   "axial_0.60": {
+    "bound_band": {
+     "axial_COM_excursion_a": 0.3492758740753862,
+     "max_trace_difference_a": 0.0007427922571041079
+    },
+    "second_order": {
+     "axial_COM_excursion_a": 0.44170596610698887,
+     "max_trace_difference_a": 0.050418273290859364
+    },
+    "through_third_order": {
+     "axial_COM_excursion_a": 0.3312876538450116,
+     "max_trace_difference_a": 0.012772519574518693
+    }
+   },
+   "axial_0.90": {
+    "bound_band": {
+     "axial_COM_excursion_a": 0.2328505827169241,
+     "max_trace_difference_a": 0.0011232840309775005
+    },
+    "second_order": {
+     "axial_COM_excursion_a": 0.2944706440713259,
+     "max_trace_difference_a": 0.033864704104078144
+    },
+    "through_third_order": {
+     "axial_COM_excursion_a": 0.22085843589667437,
+     "max_trace_difference_a": 0.009141586562700504
+    }
+   }
+  },
+  "1": {
+   "axial_0.60": {
+    "bound_band": {
+     "axial_COM_excursion_a": 0.35585895063983725,
+     "max_trace_difference_a": 0.0012805260213665307
+    },
+    "second_order": {
+     "axial_COM_excursion_a": 0.4984313303747445,
+     "max_trace_difference_a": 0.0746841252311716
+    },
+    "through_third_order": {
+     "axial_COM_excursion_a": 0.332287553583166,
+     "max_trace_difference_a": 0.012537116498486406
+    }
+   },
+   "axial_0.90": {
+    "bound_band": {
+     "axial_COM_excursion_a": 0.23723930042655814,
+     "max_trace_difference_a": 0.0018721935677877555
+    },
+    "second_order": {
+     "axial_COM_excursion_a": 0.332287553583163,
+     "max_trace_difference_a": 0.04901164804370427
+    },
+    "through_third_order": {
+     "axial_COM_excursion_a": 0.22152503572211063,
+     "max_trace_difference_a": 0.00917322203365488
+    }
+   }
+  }
+ },
+ "archive_manifest_sha256": {
+  "preflight": "291002b06ab462611cbc3c9f034773e8d7cc56e8ff1d8d76da263c58f30c6136",
+  "eta_-1": "3a5f0cc8d86837144c41d66d858a80a0063ade15fa968188fb67e49b36d7d527",
+  "eta_0": "2c5807c0df1c956fadbd8615c359cd2cabab07fe667e882d6a6007f5b8090b0e",
+  "eta_0.5": "f7c5360b1594353b4f7dc6adedcaec4060699e94d57a4314058053504a519b7b",
+  "eta_1": "f4131da6532593e8f89a371cc66c8a2970dd74ef7cb8bfcaa7e5f3cf087f20b2",
+  "eta_-1_extension": "65c5da2e565ece5d87832985f6d5d8e64a2801b901b588e2437d3c8c9e15bfca",
+  "eta_1_extension": "9aed13e4db736babc5c30d063dddfced111c9faa7e6bc5fe392147a13f405703"
+ },
+ "dynamics": {
+"-1":{"axial_0.60":{"eta":-1.0,"F":0.6,"shape":[48,288],"substeps":4,"direction":"axial","packets":{"bound":{"peak_omega_over_omegaB":1.999996970086168,"A1":0.00031325699520324716,"A2":0.8254532556937626,"A2_over_A1":2635.0672717083066,"A4":0.0036741094846814257,"norm_error":1.0107470416187425e-12,"max_seam_weight":4.6800954104229265e-06,"gates":{"norm":true,"relative_seam":true,"frequency":true,"harmonic":true,"survival":true},"bound_weight_min_max":[0.999731696091879,1.0],"contact_min_max":[0.908526620676786,0.975956527236538],"mean_separation_min_max_a":[0.02742034184329401,0.11890421779924003],"axial_COM_excursion_a":0.6881876156283255,"transverse_net_COM_displacement_a":-18.612000091129318},"separated":{"peak_omega_over_omegaB":1.0000025788446147,"A1":1.7529542905370141,"A2":0.00012042071476805073,"A2_over_A1":6.869586698188238e-05,"A4":3.3311692445469734e-06,"norm_error":2.864375403532904e-13,"max_seam_weight":3.008661569816962e-05,"gates":{"norm":true,"relative_seam":false,"frequency":true,"harmonic":true,"initial_orthogonality":true,"survival":true},"bound_weight_min_max":[3.1091825579249505e-36,3.3965872262990074e-09],"contact_min_max":[9.630933137729267e-09,6.063574317173384e-06],"mean_separation_min_max_a":[36.11455638763044,36.68970644133602],"axial_COM_excursion_a":2.9278826114372287,"transverse_net_COM_displacement_a":73.21780554940798},"free":{"peak_omega_over_omegaB":1.0000037901982706,"A1":1.755216041818237,"A2":3.268272720429278e-16,"A2_over_A1":1.8620344405259981e-16,"A4":3.912973033634577e-17,"norm_error":4.440892098500626e-16,"max_seam_weight":4.3908972757552536e-08,"gates":{"norm":true,"relative_seam":true,"frequency":true,"harmonic":true},"bound_weight_min_max":null,"contact_min_max":[1.3787152637134603e-07,0.000734533508687206],"mean_separation_min_max_a":[36.11455638763044,36.265205931340375],"axial_COM_excursion_a":2.9250410903324244,"transverse_net_COM_displacement_a":73.32520664555584}}},"axial_0.60_fine":{"eta":-1.0,"F":0.6,"shape":[72,360],"substeps":8,"direction":"axial","packets":{"bound":{"peak_omega_over_omegaB":1.9999969701040956,"A1":0.00031324868908532913,"A2":0.8254670684327711,"A2_over_A1":2635.181238405481,"A4":0.003674965845881863,"norm_error":9.039435866498025e-13,"max_seam_weight":4.873804430914648e-06,"gates":{"norm":true,"relative_seam":true,"frequency":true,"harmonic":true,"survival":true},"bound_weight_min_max":[0.9997316781073413,0.9999999999999998],"contact_min_max":[0.9085234241854334,0.9759559184298399],"mean_separation_min_max_a":[0.027421197552204353,0.1210478261438942],"axial_COM_excursion_a":0.6881991587103292,"transverse_net_COM_displacement_a":-18.61232524002999},"separated":{"peak_omega_over_omegaB":1.0000025792504288,"A1":1.752954275927696,"A2":0.00012042270016056053,"A2_over_A1":6.869700015240307e-05,"A4":3.3309845441565412e-06,"norm_error":3.228528555609955e-13,"max_seam_weight":9.840019345534452e-06,"gates":{"norm":true,"relative_seam":true,"frequency":true,"harmonic":true,"initial_orthogonality":true,"survival":true},"bound_weight_min_max":[7.975729170329222e-37,3.397226708627163e-09],"contact_min_max":[9.629951701717598e-09,6.063791529429012e-06],"mean_separation_min_max_a":[36.11455638763042,36.69726912478165],"axial_COM_excursion_a":2.927882612260176,"transverse_net_COM_displacement_a":73.21780523237406},"free":{"peak_omega_over_omegaB":1.0000037901982706,"A1":1.7552160418182483,"A2":3.439600023031413e-16,"A2_over_A1":1.9596448192601363e-16,"A4":2.902823597692335e-17,"norm_error":2.220446049250313e-16,"max_seam_weight":5.681623833794946e-08,"gates":{"norm":true,"relative_seam":true,"frequency":true,"harmonic":true},"bound_weight_min_max":null,"contact_min_max":[1.378715263713463e-07,0.0007359002175847174],"mean_separation_min_max_a":[36.11455638763042,36.26523770515319],"axial_COM_excursion_a":2.9250410903324466,"transverse_net_COM_displacement_a":73.32520664555581}}},"refinement":{"differences":{"bound":{"survival":1.113102797378751e-06,"separation":0.0033955390552993514,"displacement":0.0003348623944852136},"separated":{"survival":1.0786900422553186e-11,"separation":0.007562683445627272,"displacement":6.258525644398105e-07},"free":{"separation":3.263581086798695e-05,"displacement":1.5631940186722204e-13}},"passes":false},"axial_0.90":{"eta":-1.0,"F":0.9,"shape":[48,288],"substeps":4,"direction":"axial","packets":{"bound":{"peak_omega_over_omegaB":1.9999969054630224,"A1":0.0006930734870156224,"A2":0.8271749153227214,"A2_over_A1":1193.488036722542,"A4":0.004052434723289837,"norm_error":1.553646100660444e-12,"max_seam_weight":1.7908363771189243e-05,"gates":{"norm":true,"relative_seam":true,"frequency":true,"harmonic":true,"survival":true},"bound_weight_min_max":[0.9994211622380079,1.0],"contact_min_max":[0.9080649060663555,0.9758184012140951],"mean_separation_min_max_a":[0.028320553519403827,0.1307838869361732],"axial_COM_excursion_a":0.459970800599943,"transverse_net_COM_displacement_a":-12.425058009830302},"separated":{"peak_omega_over_omegaB":0.9999998160751454,"A1":1.7547778146200945,"A2":2.0038743849605755e-05,"A2_over_A1":1.1419533392006155e-05,"A4":1.8286229665365567e-06,"norm_error":3.049782648645305e-13,"max_seam_weight":2.9016462949205002e-06,"gates":{"norm":true,"relative_seam":true,"frequency":true,"harmonic":true,"initial_orthogonality":true,"survival":true},"bound_weight_min_max":[3.1091825579249505e-36,3.1739486121087104e-09],"contact_min_max":[6.042560545966398e-09,1.973682700758928e-06],"mean_separation_min_max_a":[36.11455638763044,36.19423699996894],"axial_COM_excursion_a":1.9504636655574756,"transverse_net_COM_displacement_a":48.86975325338535},"free":{"peak_omega_over_omegaB":1.0000037901982706,"A1":1.7552160418182368,"A2":2.970503137562774e-16,"A2_over_A1":1.6923860463841337e-16,"A4":7.327096937707953e-17,"norm_error":4.440892098500626e-16,"max_seam_weight":8.684361634975185e-08,"gates":{"norm":true,"relative_seam":true,"frequency":true,"harmonic":true},"bound_weight_min_max":null,"contact_min_max":[1.3787152637134603e-07,0.00020447545445597578],"mean_separation_min_max_a":[36.11455638763044,36.13079036691728],"axial_COM_excursion_a":1.95002739355495,"transverse_net_COM_displacement_a":48.883471097037265}}}},
+"0":{"axial_0.60":{"eta":0.0,"F":0.6,"shape":[48,288],"substeps":4,"direction":"axial","packets":{"bound":{"peak_omega_over_omegaB":1.9999984546289273,"A1":2.4580791301698156e-05,"A2":0.48773005252469614,"A2_over_A1":19841.918290523117,"A4":0.0032183175390820746,"norm_error":1.156186257844638e-12,"max_seam_weight":1.490253835671735e-06,"gates":{"norm":true,"relative_seam":true,"frequency":true,"harmonic":true,"survival":true},"bound_weight_min_max":[0.9999250085551808,1.0000000000000002],"contact_min_max":[0.9444502297967008,0.9767696489665255],"mean_separation_min_max_a":[0.023668610843765953,0.059035344255943915],"axial_COM_excursion_a":0.4064890582182276,"transverse_net_COM_displacement_a":-17.309636007330816},"separated":{"peak_omega_over_omegaB":0.999995681345183,"A1":3.8759735087136566,"A2":0.0006719007475418911,"A2_over_A1":0.00017335019086982332,"A4":5.274929820198394e-05,"norm_error":3.086420008457935e-13,"max_seam_weight":5.591936547814022e-05,"gates":{"norm":true,"relative_seam":false,"frequency":true,"harmonic":true,"initial_orthogonality":true,"survival":true},"bound_weight_min_max":[1.087332274510616e-36,1.3610236965557521e-08],"contact_min_max":[9.689753074962303e-09,1.5824590128028532e-05],"mean_separation_min_max_a":[36.11455090770425,37.096773282615544],"axial_COM_excursion_a":6.473836295452369,"transverse_net_COM_displacement_a":82.28201941995202},"free":{"peak_omega_over_omegaB":1.0000118773227185,"A1":3.884308974407079,"A2":1.8771523501817734e-16,"A2_over_A1":4.832654566230308e-17,"A4":2.549892177501716e-16,"norm_error":4.440892098500626e-16,"max_seam_weight":7.333008474084467e-08,"gates":{"norm":true,"relative_seam":true,"frequency":true,"harmonic":true},"bound_weight_min_max":null,"contact_min_max":[2.0461154748107065e-07,0.0009659828214509628],"mean_separation_min_max_a":[36.11455090770425,36.39732737075384],"axial_COM_excursion_a":6.473848331931895,"transverse_net_COM_displacement_a":82.49087276793101}}},"axial_0.90":{"eta":0.0,"F":0.9,"shape":[48,288],"substeps":4,"direction":"axial","packets":{"bound":{"peak_omega_over_omegaB":1.9999984447393118,"A1":5.331835856382364e-05,"A2":0.4887409942381238,"A2_over_A1":9166.467374517662,"A4":0.0032351743825995718,"norm_error":1.8278711877428577e-12,"max_seam_weight":3.2754218871957115e-06,"gates":{"norm":true,"relative_seam":true,"frequency":true,"harmonic":true,"survival":true},"bound_weight_min_max":[0.9998255006947278,1.0000000000000002],"contact_min_max":[0.9444398969178271,0.9766891865383135],"mean_separation_min_max_a":[0.0238228428794934,0.06127911963599642],"axial_COM_excursion_a":0.2716093098181295,"transverse_net_COM_displacement_a":-11.543070848439122},"separated":{"peak_omega_over_omegaB":1.0000091289512671,"A1":3.882900092761524,"A2":0.00010780165749056375,"A2_over_A1":2.7763180848131238e-05,"A4":9.280091470663754e-06,"norm_error":6.883382752675971e-13,"max_seam_weight":3.3723633531042567e-06,"gates":{"norm":true,"relative_seam":true,"frequency":true,"harmonic":true,"initial_orthogonality":true,"survival":true},"bound_weight_min_max":[1.087332274510616e-36,1.0607319733993468e-08],"contact_min_max":[1.0497927914938175e-08,8.117356801536293e-06],"mean_separation_min_max_a":[36.11455090770425,36.243841516992994],"axial_COM_excursion_a":4.315892729248845,"transverse_net_COM_displacement_a":54.96986063785544},"free":{"peak_omega_over_omegaB":1.0000118773227185,"A1":3.884308974407079,"A2":2.6238082691623365e-16,"A2_over_A1":6.754890732045455e-17,"A4":4.2207626926663356e-16,"norm_error":4.440892098500626e-16,"max_seam_weight":7.333773118681793e-08,"gates":{"norm":true,"relative_seam":true,"frequency":true,"harmonic":true},"bound_weight_min_max":null,"contact_min_max":[2.0461154748107065e-07,0.0003127449617285359],"mean_separation_min_max_a":[36.11455090770425,36.15313297568376],"axial_COM_excursion_a":4.315898887954595,"transverse_net_COM_displacement_a":54.993915178620256}}}},
+"0.5":{"axial_0.60":{"eta":0.5,"F":0.6,"shape":[48,288],"substeps":4,"direction":"axial","packets":{"bound":{"peak_omega_over_omegaB":1.9999980645562836,"A1":8.2422925592149e-06,"A2":0.4196881769586502,"A2_over_A1":50918.864374625715,"A4":0.002779437188437813,"norm_error":1.1723955140041653e-12,"max_seam_weight":1.164352600170703e-06,"gates":{"norm":true,"relative_seam":true,"frequency":true,"harmonic":true,"survival":true},"bound_weight_min_max":[0.9999426184126925,1.0000000000000002],"contact_min_max":[0.9539558700544432,0.9749540270943585],"mean_separation_min_max_a":[0.026532923693634494,0.049178303053464184],"axial_COM_excursion_a":0.3497691551274962,"transverse_net_COM_displacement_a":-14.275187536115217},"separated":{"peak_omega_over_omegaB":0.9999822122189379,"A1":5.563219734470632,"A2":0.0007693158372354165,"A2_over_A1":0.0001382860778388112,"A4":6.809084612095598e-05,"norm_error":3.0309088572266774e-13,"max_seam_weight":8.294833188794801e-05,"gates":{"norm":true,"relative_seam":false,"frequency":true,"harmonic":true,"initial_orthogonality":true,"survival":true},"bound_weight_min_max":[9.086571331856282e-37,2.2256355556956137e-08],"contact_min_max":[1.3882352596244628e-08,2.0283206626879793e-05],"mean_separation_min_max_a":[36.11454933782168,37.124764875958256],"axial_COM_excursion_a":9.289057521116542,"transverse_net_COM_displacement_a":82.22240722218618},"free":{"peak_omega_over_omegaB":1.0000044403641546,"A1":5.573490871709638,"A2":1.6622443044206272e-16,"A2_over_A1":2.982411459320723e-17,"A4":4.898141941872936e-16,"norm_error":2.220446049250313e-16,"max_seam_weight":9.37660172715188e-08,"gates":{"norm":true,"relative_seam":true,"frequency":true,"harmonic":true},"bound_weight_min_max":null,"contact_min_max":[2.282609611076423e-07,0.0009658426363548664],"mean_separation_min_max_a":[36.11454933782168,36.47925558703186],"axial_COM_excursion_a":9.289075131583377,"transverse_net_COM_displacement_a":82.49087763482935}}},"axial_0.90":{"eta":0.5,"F":0.9,"shape":[48,288],"substeps":4,"direction":"axial","packets":{"bound":{"peak_omega_over_omegaB":1.9999980618731275,"A1":1.7064525951610404e-05,"A2":0.4204056684120414,"A2_over_A1":24636.23481860433,"A4":0.0028330555571936364,"norm_error":1.8272050539280826e-12,"max_seam_weight":2.639475675513069e-06,"gates":{"norm":true,"relative_seam":true,"frequency":true,"harmonic":true,"survival":true},"bound_weight_min_max":[0.9998699918918784,1.0000000000000002],"contact_min_max":[0.9539020204080475,0.9748890401758414],"mean_separation_min_max_a":[0.02673773736400387,0.05113393312120973],"axial_COM_excursion_a":0.2335909759686305,"transverse_net_COM_displacement_a":-9.5128509422799},"separated":{"peak_omega_over_omegaB":1.0000006001305082,"A1":5.571685149522287,"A2":0.00012797700807354488,"A2_over_A1":2.2969174430920157e-05,"A4":1.320186498994793e-05,"norm_error":6.936673457857978e-13,"max_seam_weight":3.2379165637625723e-06,"gates":{"norm":true,"relative_seam":true,"frequency":true,"harmonic":true,"initial_orthogonality":true,"survival":true},"bound_weight_min_max":[9.086571331856282e-37,2.029755514951603e-08],"contact_min_max":[1.470217678761841e-08,9.44831439834457e-06],"mean_separation_min_max_a":[36.11454933782168,36.270180850098306],"axial_COM_excursion_a":6.192707699674991,"transverse_net_COM_displacement_a":54.96157402181429},"free":{"peak_omega_over_omegaB":1.0000044403641544,"A1":5.573490871709641,"A2":1.522403804078954e-16,"A2_over_A1":2.7315085628048482e-17,"A4":6.08987182372859e-16,"norm_error":2.220446049250313e-16,"max_seam_weight":6.01297687774182e-08,"gates":{"norm":true,"relative_seam":true,"frequency":true,"harmonic":true},"bound_weight_min_max":null,"contact_min_max":[2.282609611076423e-07,0.00031273844698463194],"mean_separation_min_max_a":[36.11454933782168,36.19077973257842],"axial_COM_excursion_a":6.192716754388922,"transverse_net_COM_displacement_a":54.99391842321963}}}},
+"1":{"axial_0.60":{"eta":1.0,"F":0.6,"shape":[48,288],"substeps":4,"direction":"axial","packets":{"bound":{"peak_omega_over_omegaB":1.9999969987420516,"A1":2.8160367771169107e-05,"A2":0.42754755874745576,"A2_over_A1":15182.598544937457,"A4":0.0041726013462200845,"norm_error":1.028510610012745e-12,"max_seam_weight":1.7912370868159351e-06,"gates":{"norm":true,"relative_seam":true,"frequency":true,"harmonic":true,"survival":true},"bound_weight_min_max":[0.9998964490577108,0.9999999999999998],"contact_min_max":[0.9576603610857333,0.9753853880733137],"mean_separation_min_max_a":[0.027042045795848554,0.05274683938627857],"axial_COM_excursion_a":0.35632618512138453,"transverse_net_COM_displacement_a":-9.597327290871705},"separated":{"peak_omega_over_omegaB":0.9999916181271237,"A1":6.523288375417983,"A2":0.00045718419264301934,"A2_over_A1":7.008492746784709e-05,"A4":4.878402066322556e-05,"norm_error":2.973177259946169e-13,"max_seam_weight":0.00011269682937812948,"gates":{"norm":true,"relative_seam":false,"frequency":true,"harmonic":true,"initial_orthogonality":true,"survival":true},"bound_weight_min_max":[2.0507968318033334e-36,2.8263690471283866e-08],"contact_min_max":[1.2527129667509178e-08,1.7330129784719933e-05],"mean_separation_min_max_a":[36.11454997620497,36.74542854606771],"axial_COM_excursion_a":10.882468695205041,"transverse_net_COM_displacement_a":73.1494287103434},"free":{"peak_omega_over_omegaB":1.0000002738712919,"A1":6.529600638217158,"A2":1.049492272027573e-16,"A2_over_A1":1.6072840134892634e-17,"A4":5.013352058876055e-16,"norm_error":2.220446049250313e-16,"max_seam_weight":1.1459451233084108e-06,"gates":{"norm":true,"relative_seam":true,"frequency":true,"harmonic":true},"bound_weight_min_max":null,"contact_min_max":[2.181206258288012e-07,0.0007346874836749954],"mean_separation_min_max_a":[36.11454997620497,36.46972801580755],"axial_COM_excursion_a":10.88248653161286,"transverse_net_COM_displacement_a":73.32522401941692}}},"axial_0.60_fine":{"eta":1.0,"F":0.6,"shape":[72,360],"substeps":8,"direction":"axial","packets":{"bound":{"peak_omega_over_omegaB":1.999996998750293,"A1":2.8142029711436263e-05,"A2":0.42755293015088797,"A2_over_A1":15192.682778568045,"A4":0.004172932443729383,"norm_error":9.35695965154082e-13,"max_seam_weight":1.9932084866995856e-06,"gates":{"norm":true,"relative_seam":true,"frequency":true,"harmonic":true,"survival":true},"bound_weight_min_max":[0.9998964409050789,1.0],"contact_min_max":[0.9576589997584245,0.9753847519507908],"mean_separation_min_max_a":[0.02704277259198545,0.05349488757315003],"axial_COM_excursion_a":0.356330634658587,"transverse_net_COM_displacement_a":-9.597449645835173},"separated":{"peak_omega_over_omegaB":0.9999916183606943,"A1":6.523288496485758,"A2":0.0004571764656087994,"A2_over_A1":7.008374163661329e-05,"A4":4.8783940909416566e-05,"norm_error":3.097522238704187e-13,"max_seam_weight":6.841594117288953e-06,"gates":{"norm":true,"relative_seam":true,"frequency":true,"harmonic":true,"initial_orthogonality":true,"survival":true},"bound_weight_min_max":[7.412961249873051e-37,2.825338887597849e-08],"contact_min_max":[1.2526982061848868e-08,1.732906590857482e-05],"mean_separation_min_max_a":[36.11454997620497,36.748016423566256],"axial_COM_excursion_a":10.882468694816014,"transverse_net_COM_displacement_a":73.14943312720514},"free":{"peak_omega_over_omegaB":1.000000273871292,"A1":6.52960063821716,"A2":1.572464105405194e-16,"A2_over_A1":2.408208698402938e-17,"A4":5.098099169942157e-16,"norm_error":4.440892098500626e-16,"max_seam_weight":4.651567665417642e-08,"gates":{"norm":true,"relative_seam":true,"frequency":true,"harmonic":true},"bound_weight_min_max":null,"contact_min_max":[2.181206258288019e-07,0.000735857014084982],"mean_separation_min_max_a":[36.11454997620497,36.46975165864336],"axial_COM_excursion_a":10.882486531612866,"transverse_net_COM_displacement_a":73.32522401941691}}},"refinement":{"differences":{"bound":{"survival":4.560893258620524e-07,"separation":0.0011504399894901388,"displacement":0.0001263801840476475},"separated":{"survival":1.5476591459333896e-11,"separation":0.005059997359474266,"displacement":4.416861742129186e-06},"free":{"separation":2.6883315591419432e-05,"displacement":4.973799150320701e-14}},"passes":false},"axial_0.90":{"eta":1.0,"F":0.9,"shape":[48,288],"substeps":4,"direction":"axial","packets":{"bound":{"peak_omega_over_omegaB":1.9999969964418096,"A1":6.434051082173995e-05,"A2":0.4281546646930212,"A2_over_A1":6654.511430275316,"A4":0.004304058729307612,"norm_error":1.588507103633674e-12,"max_seam_weight":5.5849100047613394e-06,"gates":{"norm":true,"relative_seam":true,"frequency":true,"harmonic":true,"survival":true},"bound_weight_min_max":[0.9997742706089026,0.9999999999999998],"contact_min_max":[0.9574270576509596,0.9752329175231751],"mean_separation_min_max_a":[0.027419911404355863,0.05665509553944739],"axial_COM_excursion_a":0.23794790732582083,"transverse_net_COM_displacement_a":-6.391066377883093},"separated":{"peak_omega_over_omegaB":0.9999985705060707,"A1":6.528380409882203,"A2":7.427968038282782e-05,"A2_over_A1":1.1377964474985016e-05,"A4":1.1273378947507725e-05,"norm_error":3.1308289294429414e-13,"max_seam_weight":1.271184925792822e-06,"gates":{"norm":true,"relative_seam":true,"frequency":true,"harmonic":true,"initial_orthogonality":true,"survival":true},"bound_weight_min_max":[2.0507968318033334e-36,2.051779773785392e-08],"contact_min_max":[1.3279887639886675e-08,6.2763876883401515e-06],"mean_separation_min_max_a":[36.11454997620497,36.259220688166245],"axial_COM_excursion_a":7.25498161193747,"transverse_net_COM_displacement_a":48.862398548453335},"free":{"peak_omega_over_omegaB":1.0000002738712919,"A1":6.5296006382171585,"A2":9.292355483093621e-17,"A2_over_A1":1.4231123766905912e-17,"A4":7.968375868973965e-16,"norm_error":2.220446049250313e-16,"max_seam_weight":6.943275052159516e-08,"gates":{"norm":true,"relative_seam":true,"frequency":true,"harmonic":true},"bound_weight_min_max":null,"contact_min_max":[2.181206258288012e-07,0.00020453029753434896],"mean_separation_min_max_a":[36.11454997620497,36.21080395218269],"axial_COM_excursion_a":7.254991021075247,"transverse_net_COM_displacement_a":48.883482679611426}}},"diagonal_0.60":{"eta":1.0,"F":0.6,"shape":[72,72],"substeps":4,"direction":"diagonal","packets":{"bound":{"peak_omega_over_omegaB":2.000007633365384,"A1":5.100407865681197e-05,"A2":0.26751374282891005,"A2_over_A1":5244.94804874162,"A4":0.22433286994545254,"norm_error":1.130984195185647e-12,"max_seam_weight":5.8020604789944025e-24,"gates":{"norm":true,"relative_seam":true,"survival":true},"bound_weight_min_max":[0.9996830889225271,1.0000000000000002],"contact_min_max":[0.9524075984454122,0.9767741465371851],"mean_separation_min_max_a":[0.026950714056049402,0.05606964402070328],"axial_COM_excursion_a":0.23837138160470744,"transverse_net_COM_displacement_a":0.0017593339624870277},"separated":{"peak_omega_over_omegaB":1.0001656497009064,"A1":3.369385569671978,"A2":3.1062777935340726,"A2_over_A1":0.9219122386864381,"A4":2.2989540854993837e-06,"norm_error":4.218847493575595e-15,"max_seam_weight":6.841851344902628e-11,"gates":{"norm":true,"relative_seam":true,"initial_orthogonality":true,"survival":true},"bound_weight_min_max":[3.44460998572646e-36,4.457143307140219e-09],"contact_min_max":[1.394619516500019e-13,1.708738970044766e-07],"mean_separation_min_max_a":[12.851293952741067,13.689055138137139],"axial_COM_excursion_a":6.1575782370777405,"transverse_net_COM_displacement_a":-0.00018023226685709437},"free":{"peak_omega_over_omegaB":1.0001655367191415,"A1":3.3695793658971733,"A2":3.106299343927729,"A2_over_A1":0.921865611881991,"A4":5.361560324005612e-16,"norm_error":2.220446049250313e-16,"max_seam_weight":6.841851333926156e-11,"gates":{"norm":true,"relative_seam":true},"bound_weight_min_max":null,"contact_min_max":[1.394619516500019e-13,3.5686484349489964e-06],"mean_separation_min_max_a":[12.851293952741067,13.688980788280547],"axial_COM_excursion_a":6.157609942694833,"transverse_net_COM_displacement_a":2.5673907444456745e-15}}}}
+ }
+}

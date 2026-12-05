@@ -1,0 +1,30 @@
+{
+  "packet_sha256": "c96496a66932a527023c50c8bad00db93efa6dcadac7f33cd6059b1068bfaf67",
+  "batch_sha256": "377c33f1429b733382dd92e3e04829e919b3717cbd243fd16640eb3d90398d78",
+  "reduced_peaks": {
+    "nominal": "5151407815215473141482278644185559448017408201565/12259964326927110866866776217202473468949912977468817408",
+    "raw": "11807076804886908603580569507542439236250747915383/24519928653854221733733552434404946937899825954937634816"
+  },
+  "model_sha256": "48c51a63045b6992b5335617a3a7782cb0a35c675f3ed8f6afbf0fefba2f0b45",
+  "manifests": {
+    "four_band_production_registration": "c16ad4ffaecd1cfe4c57f84a58a3695a544835229c77a0967f91a354db28a7db",
+    "wide_generator_pilot": "9cfda8e7fdf992d32f397ea242c5f09059e7308fd4628aba605ebc795bb6470c",
+    "static_certification_extension": "3dbd7a15fbf8bc23bb86b3ac3bd0acbd5777ed231da627855caf49b2fbcc12b5",
+    "static_certification_extension_registration": "e57226775a7f2e946289e0eb53bb7413be06447591b8f1309329ffaeb9bf874d",
+    "static_certification_pilot": "888cc5ef61a5c96d8836a169e71785300a025bfb828707a12db52a7ca7e1c167",
+    "static_certification_pilot_registration": "c9ce50d9bfde3fdcb8dc810804f62ab3f7a50c53ab3be1e33373148298e60bb0"
+  },
+  "weighted_infidelity_upper": "2108952158231553/36893488147419103232",
+  "native_outside_group_probability_upper": {
+    "nominal": "1769185355405377/18889465931478580854784",
+    "raw": "1791765739165389/18889465931478580854784"
+  },
+  "projected_duhamel_amplitude_upper": "1341/25000000",
+  "pole_contrast_upper_meV_A": "-4726463186083863/2251799813685248",
+  "verdict": "certified negative retained-U raw-minus-nominal sampled excursion contrast",
+  "native_higher_rank_upper": "9993800961/10000000000000000",
+  "contrast_upper_meV_A": {
+    "nominal": "-77960490693667643/281474976710656000",
+    "raw": "-77960490693667643/281474976710656000"
+  }
+}
