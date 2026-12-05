@@ -1,7 +1,11 @@
-# --- Heavy numerical archives (kept locally; to be archived on Zenodo) -------------------------
+# --- Heavy numerical archives (archived on Zenodo; see README) ----------------------------------
 # Raw short-arc, quench and common-preparation archives (~700 MB). Every file is listed with its
 # SHA-256 in the sealed manifests under two_particle/ and data/**/SHA256SUMS.
-data/
+data/*
+# ...except the crystal-structure inputs of the frozen model (about 85 kB), which are tracked.
+!data/structures_manifest.csv
+!data/schultz_1993_298k_029gpa.json
+!data/hiramatsu_2015_cod/
 # DYN-04 production checkpoints (8.0 GB). Every file is listed with its SHA-256 in
 # reports/molecular_pair_spectral_robustness/quenched_endpoint_production_20261205.sha256
 reports/molecular_pair_spectral_robustness/quenched_endpoint_production/
@@ -11,6 +15,10 @@ docs/reviewer/
 research_notes/
 docs/CLAIMS_AND_EVIDENCE.md
 reports/molecular_pair_spectral_robustness/CALLISTO_EXECUTION_NOTES.md
+# Exploratory static screen from a separate study; not used by this paper
+reports/molecular_pair_materials_static_screen.*
+two_particle/molecular_pair_materials_static_screen.sha256
+two_particle/screen_molecular_pair_static_sensitivity.py
 private/
 notes/
 scratch/

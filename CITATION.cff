@@ -1,0 +1,40 @@
+# Citation metadata. At the first release add version, date-released and the Zenodo version doi;
+# each later release needs a new version, date-released and doi. Add the arXiv identifier when posted.
+cff-version: 1.2.0
+message: "If you use these records, solvers, certificates or the Lean formalization, please cite the paper and this repository."
+type: software
+title: "Interaction-Controlled Pair Dynamics: Records, Certificates and Lean Formalization"
+abstract: >-
+  Registered protocols, solvers, verifiers, certificate receipts and a Lean 4 formalization for
+  "Interaction-Controlled Pair Dynamics in a Molecular Hubbard Model". On a four-molecule
+  Hubbard network, reversing one hopping orbit at fixed magnitudes and repulsion reorders a
+  prepared pair's short-arc directional excursion. Giving both Hamiltonians the same exact
+  initial state, the raw-minus-nominal contrast along c is certified negative with the molecular
+  repulsion and certified positive with U=0 for each of two common preparations, so for each
+  preparation the contrast vanishes at some interaction strength between 0 and the molecular value.
+authors:
+  - family-names: Souza
+    given-names: D.
+    orcid: "https://orcid.org/0000-0003-2671-9227"
+repository-code: "https://github.com/zhineos/interaction-controlled-pair-dynamics"
+license: Apache-2.0
+keywords:
+  - Hubbard model
+  - two-electron dynamics
+  - signed hopping
+  - interaction quench
+  - interval arithmetic
+  - Lean 4
+references:
+  - type: article
+    authors:
+      - family-names: Souza
+        given-names: D.
+      - family-names: Claro
+        given-names: F.
+    title: "Paired states of interacting electrons in a two-dimensional lattice"
+    journal: "Physical Review B"
+    volume: 82
+    start: 205437
+    year: 2010
+    doi: "10.1103/PhysRevB.82.205437"
