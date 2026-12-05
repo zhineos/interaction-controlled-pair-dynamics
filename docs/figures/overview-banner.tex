@@ -1,0 +1,129 @@
+% README banner: a four-molecule network with one sign-flipped triangular loop and a prepared pair,
+% beside the signed-hopping result and the certified common-preparation endpoints (no interpolation).
+% Two versions from this one file: overview-banner.svg (light: white background) and overview-banner-dark.svg (softer light
+% ink on a transparent background, for GitHub's dark themes); the README chooses with <picture>.
+% Build in a scratch folder (intermediate PDFs are never committed); needs pdflatex with TikZ and pdftocairo:
+%   d=$(mktemp -d) && cp docs/figures/overview-banner.tex "$d" && cd "$d"
+%   pdflatex overview-banner.tex
+%   pdflatex -jobname=overview-banner-dark '\def\darkmode{}\input{overview-banner.tex}'
+%   for f in overview-banner overview-banner-dark; do pdftocairo -svg $f.pdf $f.svg; done
+
+\documentclass{article}
+\usepackage{tikz}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{arrows.meta,positioning,backgrounds,calc,shapes.geometric}
+\definecolor{ExchVermillion}{HTML}{D55E00}  % Okabe-Ito, as in both papers
+\definecolor{DoublonGreen}{HTML}{009E73}
+\ifdefined\darkmode
+  \definecolor{Ink}{HTML}{C9D1D9}       % GitHub's softer dark-theme gray (as hierarchy-dark.svg)
+  \definecolor{Bg}{HTML}{0D1117}        % used only to mix faint tints; the page stays transparent
+  \definecolor{ConnBlue}{HTML}{2B93CE}
+  \definecolor{OccFill}{HTML}{6E7681}
+  \definecolor{OccText}{HTML}{F0F6FC}
+  \colorlet{DoublonFaded}{DoublonGreen!85!black}
+  \newcommand{\EmpFill}{none}
+  \newcommand{\BgFill}{none}
+\else
+  \colorlet{Ink}{black}
+  \colorlet{Bg}{white}
+  \definecolor{ConnBlue}{HTML}{0072B2}
+  \colorlet{OccFill}{black!75}
+  \colorlet{OccText}{white}
+  \colorlet{DoublonFaded}{DoublonGreen!55!white}
+  \newcommand{\EmpFill}{white}
+  \newcommand{\BgFill}{white}
+\fi
+\colorlet{Bond}{Ink!28!Bg}
+\colorlet{Faint}{Ink!55!Bg}
+\colorlet{Grid}{Ink!14!Bg}
+\newsavebox{\figbox}
+\begin{document}
+\savebox{\figbox}{%
+\begin{tikzpicture}[
+  show background rectangle,
+  background rectangle/.style={fill=\BgFill, draw=none},
+  color=Ink,
+  inner frame xsep=10pt, inner frame ysep=8pt,
+  site/.style={circle, draw=Ink, line width=0.75pt, minimum size=5.4mm, inner sep=0},
+  occ/.style={site, fill=OccFill, text=OccText},
+  emp/.style={site, fill=\EmpFill},
+  bond/.style={Bond, line width=1.0pt, line cap=round, shorten <=2.7mm, shorten >=2.7mm},  % stop at the site rim: empty sites are transparent in dark mode
+  hop/.style={-{Stealth[length=2.1mm,width=1.5mm]}, line width=0.9pt},
+  connhop/.style={hop, ConnBlue},
+  exchhop/.style={hop, ExchVermillion},
+  doubhop/.style={hop, DoublonGreen},
+  vdoubhop/.style={doubhop, dashed, DoublonFaded},
+  probe/.style={-{Stealth[length=2.1mm,width=1.5mm]}, line width=0.9pt, dash pattern=on 3pt off 1.6pt},
+  lev/.style={line width=1.1pt, Ink, line cap=round},
+  target/.style={line width=2.1pt, DoublonGreen, line cap=round},
+  lbl/.style={font=\footnotesize},
+  num/.style={font=\scriptsize, inner sep=1.2pt},
+  ttl/.style={font=\small\bfseries},
+  panelcap/.style={font=\footnotesize, align=center},
+  every node/.style={font=\small},
+]
+
+% ---------------- molecular network ----------------
+\tikzset{
+  dimer/.pic={
+    \fill[OccFill!35!Bg, draw=Ink, line width=.7pt, rotate=35] (-.17,0) ellipse (.25 and .40);
+    \fill[OccFill!35!Bg, draw=Ink, line width=.7pt, rotate=35] (.17,0) ellipse (.25 and .40);
+  },
+  hopbond/.style={line width=1.25pt, line cap=round, shorten <=6.3mm, shorten >=6.3mm},
+}
+\def\S{1.55}
+\coordinate (A) at (0,0); \coordinate (B) at (2*\S,0);
+\coordinate (C) at (\S,1.62*\S); \coordinate (Dd) at (3*\S,1.62*\S);
+% loop shading: nominal loop (blue) and sign-flipped loop (vermillion)
+\fill[ConnBlue!14!Bg] (A)--(B)--(C)--cycle;
+\fill[ExchVermillion!16!Bg] (B)--(Dd)--(C)--cycle;
+% bonds: the reversed hopping is dashed vermillion
+\draw[hopbond, Bond] (A)--(B);
+\draw[hopbond, Bond] (A)--(C);
+\draw[hopbond, Bond] (B)--(C);
+\draw[hopbond, Bond] (C)--(Dd);
+\draw[hopbond, ExchVermillion, dash pattern=on 4pt off 2.5pt] (B)--(Dd);
+\node[font=\footnotesize, text=ExchVermillion] at ($(B)!.5!(Dd)+(.42,-.12)$) {$-h$};
+\node[font=\footnotesize, text=ConnBlue] at ($(A)!.5!(B)!.33!(C)$) {$b_1$};
+\node[font=\footnotesize, text=ExchVermillion] at ($(B)!.5!(Dd)!.33!(C)$) {$b_2\!\to\!-b_2$};
+% molecules (two-lobed dimers)
+\foreach \p in {A,B,C,Dd} \pic at (\p) {dimer};
+% the prepared pair on molecule A
+\node[circle, fill=DoublonGreen, inner sep=1.7pt] at ($(A)+(-.13,.07)$) {};
+\node[circle, fill=DoublonGreen, inner sep=1.7pt] at ($(A)+(.13,-.07)$) {};
+\node[font=\scriptsize, text=DoublonGreen] at ($(A)+(-.05,-.62)$) {pair};
+% field and excursion along c
+\draw[-{Stealth[length=2.4mm]}, line width=1pt, Faint] ($(A)+(-.2,-1.05)$) -- ($(B)+(.2,-1.05)$)
+  node[midway, below=1pt, font=\footnotesize, text=Faint] {field along $c$};
+\draw[-{Stealth[length=2.4mm]}, line width=1.15pt, DoublonGreen] ($(A)+(.45,.42)$) to[bend left=18] ($(A)+(1.25,.55)$);
+
+% ---------------- text column ----------------
+\def\xt{6.15}
+% block 1: signed hopping
+\fill[ConnBlue] (\xt-.25,2.12) rectangle (\xt-.19,3.30);
+\node[ttl, anchor=base west, text=ConnBlue] at (\xt,3.02) {Signed-hopping response};
+\node[anchor=base west] at (\xt,2.55) {reversing one hopping orbit, at fixed magnitudes and $U$,};
+\node[anchor=base west] at (\xt,2.10+.0) {reorders the pair's directional excursion};
+% block 2: interaction-controlled crossover with a certificate strip
+\fill[ExchVermillion] (\xt-.25,-1.00) rectangle (\xt-.19,1.62);
+\node[ttl, anchor=base west, text=ExchVermillion] at (\xt,1.34) {Interaction-controlled crossover};
+\node[anchor=base west] at (\xt,.87) {same initial state, only $U$ changes: certified endpoint signs};
+% certificate strip (meV\,\AA): one-sided bound at U0, interval at U=0, nothing in between
+\begin{scope}[shift={(\xt+1.80,.02)}, x=2.65cm]
+  \draw[Faint, line width=.6pt] (-.62,0) -- (.72,0);
+  \draw[Faint, dash pattern=on 2pt off 1.5pt] (0,-.22) -- (0,.30);
+  \node[font=\scriptsize, text=Faint] at (0,-.40) {$0$};
+  \draw[-{Stealth[length=2.2mm]}, ConnBlue, line width=1.25pt] (-.277,.10) -- (-.60,.10);
+  \fill[ConnBlue] (-.277,.10) circle (1.6pt);
+  \node[font=\scriptsize, text=ConnBlue, anchor=south] at (-.30,.17) {$U_0\!:\ \le -0.2769$};
+  \node[diamond, fill=ExchVermillion, inner sep=1.6pt] at (.4632,.10) {};
+  \node[font=\scriptsize, text=ExchVermillion, anchor=south] at (.48,.17) {$U\!=\!0\!:\ \ge +0.463$};
+\end{scope}
+\node[anchor=base west, font=\small] at (\xt,-.98) {$\Rightarrow\ \exists\,U^{*}\in(0,U_0)$ with zero contrast, for each preparation};
+
+\end{tikzpicture}}
+% page = the figure, nothing else (no standalone class or pdfcrop here)
+\pdfpagewidth=\wd\figbox \pdfpageheight=\dimexpr\ht\figbox+\dp\figbox\relax
+\hoffset=-1in \voffset=-1in
+\shipout\hbox{\usebox{\figbox}}
+\end{document}
