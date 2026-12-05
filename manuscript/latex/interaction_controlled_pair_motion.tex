@@ -1,0 +1,516 @@
+\documentclass[10pt,letterpaper,twocolumn]{article}
+\usepackage[left=.72in,right=.72in,top=.63in,bottom=.66in]{geometry}
+\input{preamble}
+\input{authors}
+
+\hypersetup{pdftitle={Interaction-Controlled Directional Motion of Repulsively Bound Electron Pairs on Signed Molecular Networks},
+            pdfauthor={\AuthorName},
+            pdfsubject={Scientific review draft: two-electron signed-loop dynamics}}
+\renewcommand{\thesection}{\Roman{section}}
+\renewcommand{\thesubsection}{\thesection.\Alph{subsection}}
+\begin{document}
+
+\twocolumn[{%
+\begin{center}
+  {\LARGE\bfseries
+   Interaction-Controlled Directional Motion\\[2pt]
+   of Repulsively Bound Electron Pairs\\[2pt]
+   on Signed Molecular Networks\par}
+  \vspace{7pt}
+  \AuthorBlock\par
+  {\small Scientific review draft --- 26 November 2026\par}
+\end{center}
+\begin{minipage}{.94\textwidth}
+\small
+\textbf{Abstract.}
+We ask how real hopping signs and electronic interactions jointly determine
+the field-driven motion of a prepared electron pair. On a frozen four-molecule
+network, reversing one bond orbit at fixed hopping magnitudes and onsite
+repulsion enhances the longitudinal short-arc excursion along \(a\) by
+6.03\% and suppresses it along \(c\) and the equal-drop diagonal by 11.87\%
+and 8.86\%, respectively, at both tested field drops. Exact isolated-pair
+dispersions predict these contrasts, which are reproduced by unprojected
+two-electron dynamics. Uniformly rescaling the sign-reversed hoppings to
+restore the nominal single-electron bandwidth instead enhances all three
+excursions. Finally, removing the interaction at field switch-on without
+changing the archived preparation within either arm reverses all three
+magnitude-preserving excursion contrasts. The quenched response is not
+absent: retaining the interaction qualitatively reorganizes its directional
+pattern. These findings concern differences of peak-to-peak excursions on
+a short arc, not reversals of motion, transport coefficients, or a material
+response.
+\end{minipage}\par\vspace{15pt}
+}]
+
+\section{Introduction}
+
+Repulsive lattice interactions can isolate high-energy bound states above
+the two-particle scattering band \cite{winkler,kornilovitch}. Under a DC
+field, interactions can change the Bloch response of a two-particle state
+\cite{claro,souza,preiss,khomeriki}. Frequency alone is not conclusive: a one-particle
+hopping vector that projects onto two primitive field drops can itself
+acquire twice the reference phase. We therefore use branch occupation and
+localization in the interacting calculations, and take a directional
+excursion rather than an inferred frequency as the observable on a short arc.
+
+Local orbital rephasing changes individual hopping signs but not products
+around closed paths. The leading real pair transfer squares the electron
+hopping; longer paths on a graph with triangles restore sensitivity to
+signs. The role of hopping signs also arises at finite density
+\cite{merino}, a different regime. Contact-resolvent and virtual-path expansions \cite{dufour,salerno},
+flux-controlled caging \cite{creffield}, and interacting ladder walks
+\cite{giri} motivate the question here: how do signed paths and retaining
+interactions during evolution jointly change the response to the same
+force protocol?
+
+We separate three comparisons. A raw sign toggle leaves hopping
+magnitudes unchanged. A bandwidth-matched toggle changes those magnitudes
+to restore a scalar one-electron property. A same-state quench leaves the
+preparation within each arm unchanged and removes the repulsion only during
+field evolution. The model has two electrons on an otherwise empty
+lattice, not stoichiometric \(\kappa\)-Cl.
+
+\begin{figure*}[!t]
+ \centering
+ \includegraphics[width=.90\textwidth]{fig1_signed_loops}
+ \caption{Signed virtual paths. (a) Schematic direct and two-link
+ detour paths; the drawing does not represent crystallographic
+ distances. (b) Quadratic and cubic off-diagonal terms in the real
+ contact basis; the cubic term also shifts contact energies.
+ Tabulated loop-family products are taken from the sealed archive.}
+ \label{fig:loops}
+\end{figure*}
+
+\section{Model and signed virtual paths}
+
+We use the frozen real one-electron transfer blocks \(h_R\) with four
+molecular orbitals per conducting \(ac\) cell, zero site diagonals, and
+reciprocal transposes. They are the ordered 100-K, 10-bohr-overlap model
+using the structural input and Mori procedure \cite{hiramatsu,mori};
+no hopping is refitted. Define \(h_{ij}\) as the actual electron matrix
+element, with cell labels included. With one spin-up and one spin-down
+electron,
+\begin{equation}
+ \begin{aligned}
+ T&=h\otimes I+I\otimes h,\\
+ H_0&=T+UP,\qquad P=\sum_i\ket{i,i}\bra{i,i}.
+ \end{aligned}
+ \label{eq:model}
+\end{equation}
+The retained onsite repulsion is \(U=2.36119564\) eV, not an estimate of
+the screened interaction in the material.
+
+The nominal four-band electron width is \(W_{\rm nom}=1.18059782\) eV on the
+registered \(512^2\) folded mesh. The raw arm reverses the \(b_2\) orbit,
+including reciprocal partners, without changing any magnitude. Its width
+is \(W_{\rm raw}=0.91851276\) eV. The matched arm multiplies every raw
+hopping by \(r=W_{\rm nom}/W_{\rm raw}=1.28533633\) at fixed donor positions and \(U\).
+It is not a second sign-only control.
+
+The commuting one-electron legs give the exact contact moments
+\begin{equation}
+ (M_m)_{ij}=(PT^mP)_{ij}=
+ \sum_{\ell=0}^{m}\binom{m}{\ell}(h^\ell)_{ij}(h^{m-\ell})_{ij}.
+ \label{eq:moments}
+\end{equation}
+The factors are not conjugates. With \(Q=I-P\), elimination of the
+\(Q\) component gives the exact energy-dependent operator on \(P\),
+\begin{equation}
+\begin{aligned}
+ H_{\rm eff}(E)={}&UI_P+PTP\\
+ &+PTQ(E-QTQ)^{-1}QTP ,
+\end{aligned}
+\label{eq:schur}
+\end{equation}
+where \(E\) lies outside the spectrum of \(QTQ\), and the inverse
+acts on \(Q\). For \(h_{ii}=0\), \(PTP=0\). On the upper group as
+\(\|T\|/U\to0\), the Schur term shifts \(E\) by
+\(O(\|T\|^2/U)\). Expanding the resolvent for
+\(|E|>\|QTQ\|\) and replacing \(E\) by \(U\) in the retained
+denominators gives the energy-independent truncation
+\begin{align}
+ H_{\rm pair} &= UI_P + M_2/U + M_3/U^2
+                 + O(\lVert T\rVert^4/U^3), \label{eq:expansion}\\
+ (M_2)_{ij} &= 2\delta_{ij}(h^2)_{ii}+2h_{ij}^2, \label{eq:m2}\\
+ (M_3)_{ij} &= 2\delta_{ij}(h^3)_{ii}+6h_{ij}(h^2)_{ij}. \label{eq:m3}
+\end{align}
+Quadratic backtracking and pair translation are insensitive to the raw
+real sign reversal. Cubic terms include an onsite triangular shift and
+interference of a direct hop with a two-link detour. The relative phase
+depends on \((h^2)_{ij}h_{ji}\). The \(b_2\) triangle family changes sign;
+the \(b_1\) family does not (Fig.~\ref{fig:loops}). These formulas
+specialize the contact and virtual-path constructions \cite{dufour,salerno};
+they do not claim discovery of the cubic loop mechanism.
+
+For the matched arm \(M_2^{\rm matched}=r^2M_2^{\rm nom}\) and
+\(M_3^{\rm matched}=r^3M_3^{\rm raw}\). Its quadratic moment is therefore
+about 65\% larger. The expansion explains a leading source of sign
+sensitivity but does not assign the observed directional contrasts to
+a single family of paths.
+
+\section{Exact poles and directional forecast}
+
+\subsection{Benchmarks and isolation}
+
+In the qualified square benchmark the pair retains at least 99.958\%
+instantaneous bound weight and has a current peak at \(2\omega_B\);
+the separated controls peak at \(\omega_B\). In the axial triangular
+benchmark at \(W=8,\ U=16\) in hopping units, opposite signs at fixed
+magnitudes give bound widths of 1.221 and 0.631 and excursions of
+\(0.460a\) and \(0.238a\) at the stronger field. A diagonal geometry
+can produce \(2\omega_B\) for unbound motion. The original failed seam
+checks and the limited low-field follow-up are retained in the supplement.
+
+Opposite-sign triangular-lattice pair dispersions and mobilities have
+been studied in the extended Hubbard model \cite{bak}; our triangle
+is a benchmark, not a novelty claim.
+
+For each folded center-of-mass momentum of the molecular model, the
+upper poles outside the free spectrum obey the exact equation
+\begin{equation}
+ \det\nolimits_P\!\left[I_P-U P(E-T)^{-1}P\right]=0 .
+ \label{eq:pole}
+\end{equation}
+We solve this equation on discretized relative-momentum grids and
+check free edges, residuals, exchange, orthogonality, and refinement.
+At the common \(U=2W_{\rm nom}\), all arms have an upper four-band
+group separated from the free continuum. Guarded global indirect
+gap estimates are 1.017, 1.393, and 1.117 eV for nominal, raw, and matched.
+They use an analytic off-mesh enclosure evaluated in floating point,
+not interval-certified arithmetic (see supplement). The
+sampled lowest-pair bandwidths are 37.885, 33.855, and 56.023 meV
+(Fig.~\ref{fig:spectra}). At nominal \(U/W_{\rm nom}=1\) only the upper two ranks
+qualify globally. At \(U/W_{\rm nom}=16\), the all-rank centered raw sign
+contrast misses its cubic-accuracy gate: 10.66\% error relative to
+the exact peak, versus 10\%. Neither failure is repaired. The field
+forecasts use exact poles, not the cubic approximation.
+
+\begin{figure*}[!t]
+ \centering
+ \includegraphics[width=\textwidth]{fig2_pair_spectra}
+ \caption{Exact pair spectra and short-arc energy cuts. (a)--(c)
+ Four qualified pole ranks on the folded \(\Gamma,X,S,Z,\Gamma\) path
+ relative to \(U\). \(g_{\rm free}\) is the guarded global indirect
+ gap estimate above the free continuum, below the displayed range.
+ \(W_1\) is the lowest-pole width on the registered \(48^2\) mesh.
+ (d)--(f) Lowest-pole changes along the three centerlines; these
+ cuts do not include the finite-packet average in Fig.~\ref{fig:forecast}.}
+ \label{fig:spectra}
+\end{figure*}
+
+\subsection{Preparation, field, and observable}
+
+In each Hamiltonian the lowest isolated singlet is prepared near
+\(\Gamma\) with separable amplitude
+\(\prod_\alpha\cos^2(\pi k_\alpha/2\delta)\)
+for \(\lvert k_\alpha\rvert\le\delta=1/768\) reciprocal cycles,
+and zero outside. Phases have positive overlap with the arm's
+\(\Gamma\) state in the physical orbital frame. The nominal and raw
+states are mutual best matches among the four bound ranks at each
+quadrature node. They are both spatially exchange-even and inversion-odd
+at \(\Gamma\). Their squared overlap is at least 0.99994277 across
+the quadratures and their onsite contact probabilities exceed 0.99718.
+Away from \(\Gamma\), inversion relates opposite momenta.
+
+The field switches on abruptly along \(d=(1,0),(0,1),(1,1)\),
+respectively \(a,c,\) and the equal-drop diagonal. \(F=0.10\) or
+0.20 meV is the energy drop per nonzero primitive direction, not
+a common Cartesian field magnitude across directions. The model uses
+orthogonal primitive axes of lengths \(\ell=(a,c)\). Thus the inverse-length
+field vector, in the convention without \(2\pi\), has norm
+\(\|d/\ell\|\), with componentwise division. The scaled arc is
+\begin{equation}
+ s=\frac{Ft}{\pi\hbar},\quad 0\le s\le \tfrac18,\qquad
+ K(s)=k_0-sd .
+ \label{eq:arc}
+\end{equation}
+The physical endpoints are about 2.58 and 1.29 ps, respectively.
+The scalar-characteristic momenta of each leg are
+\(\pi k_0\pm q-\pi s d\) in radians, not the total pair shift.
+The forecast is
+\begin{equation}
+ F\Delta X_\parallel^{\rm pred}(s)=
+ -\frac{\langle E_1(k_0-sd)-E_1(k_0)\rangle_{\rm packet}}
+ {2\lVert d/\ell\rVert}.
+ \label{eq:forecast}
+\end{equation}
+We use two Gaussian nodes per axis for the \(\cos^4\) momentum
+density and check against three. The smallest guarded internal
+gap of the occupied tubes is 15.139 meV; the field preflight
+is a planning criterion, not a survival guarantee.
+The scored excursion \(A=\max_j\Delta X_\parallel(s_j)-
+\min_j\Delta X_\parallel(s_j)\) uses \(s_j=j/(8\cdot256)\),
+\(j=0,\ldots,256\). It is a nonnegative sampled peak-to-peak
+excursion, not a continuous-time extremum. Its difference between
+arms does not determine the sign of position, velocity, or current.
+
+\section{Interacting dynamics confirm the forecast}
+
+We evolve all sixteen relative orbital channels and \(UP\).
+The physical temporal phase of \(h_{R,ij}\) is
+\(\exp[-i\pi s\,d\cdot(R+\tau_j-\tau_i)]\) for donor offsets
+\(\tau_i\). The independent scalar characteristic uses cell-only
+hopping phases and \(F\,d\cdot(\tau_i+\tau_j)\).
+We compare states using the known donor phases, not fitted phases.
+The longitudinal center-of-mass current averages the two
+one-body currents evaluated with physical bond vectors. Its
+integral is checked against the exact mechanical-work identity,
+\begin{equation}
+ F\Delta X_\parallel=-\frac{\Delta\langle H_{\rm mech}\rangle}
+                               {2\lVert d/\ell\rVert}.
+ \label{eq:work}
+\end{equation}
+Unlike Eq.~\eqref{eq:forecast}, this identity does not assume
+single-band evolution. \(H_{\rm mech}\) contains kinetic and interaction terms when
+\(U\) is retained and excludes the scalar field potential.
+
+\begin{figure*}[!t]
+ \centering
+ \includegraphics[width=\textwidth]{fig3_forecast_and_dynamics}
+ \caption{Frozen exact-pole forecasts and qualified interacting
+ trajectories. Open circles sample the finite-packet forecasts.
+ The upper row shows both field traces; overlapping curves are
+ resolved in the residuals below, calculated on all 257 scored
+ times as propagated minus forecast.}
+ \label{fig:forecast}
+\end{figure*}
+
+We use fourth-order two-exponential commutator-free integration
+\cite{alvermann} with Chebyshev exponentials \cite{talezer} and
+exact exchange symmetry only.
+The first nominal calculation failed. An independent
+two-electron DOP853 check \cite{hairer} on the selected nominal \(a\) case
+isolated its gauge error to time propagation. The registered
+successors compare gauges and time resolution on \(32^2\),
+space against \(64^2\) in Peierls gauge, and packet quadrature
+on \(32^2\). Reference choices are 4096 steps at 0.20 meV and 8192
+at 0.10 meV, about 0.316 fs per step; current integration uses
+all microsteps, with the original 257 outputs for scoring.
+All 18 interacting trajectories qualify, with survival, norm,
+localization, seam, gauge, and contrast-based numerical gates
+given in the supplement.
+
+The exact-pole forecasts reproduce the interacting trajectories
+at both fields (Fig.~\ref{fig:forecast}). The magnitude-preserving
+raw contrast is about \((+0.3335,-2.0992,-1.5574)\,\meVAng\)
+in \(a,c,\) diagonal order. All six raw comparisons pass the
+20\% tolerance; the largest relative discrepancy is 0.00719\%.
+The full lowest-pair bandwidth narrows under raw reversal, yet
+the \(a\)-axis excursion grows. With one-electron bandwidth
+matching, excursion increases by about 77.20\%, 46.63\%, and
+51.81\% along the three directions relative to nominal.
+Equal one-electron bandwidth does not imply equal excursion.
+Near \(\Gamma\), the lowest isolated pole is even under inversion
+and its directional energy change starts with
+\(s^2 d^{T}(\nabla_K^2 E_1)d/2\). The archived pole stencils
+give larger curvature along \(a\) and smaller curvature along \(c\)
+and the diagonal under the raw sign flip. The cubic truncation
+reproduces these local signs and the signs of the finite-packet
+interacting forecasts, whereas the quadratic term is identical
+in both arms. On the full scored packet arc, the cubic
+contrasts differ from the pole forecasts by 3.6--8.1\%
+(Table~\ref{tab:cubic-arc}). This comparison shows that
+cubic signed virtual paths capture much of the interacting
+contrast in this regime. It does not overturn the failed
+all-rank test or explain the reversal under the quench.
+
+\begin{table}[!t]
+\centering
+\caption{Static raw-minus-nominal excursion forecasts on the
+same packet and arc, in \meVAng. Quadratic and cubic forecasts
+replace the lowest pole by the lowest eigenvalue of the corresponding
+truncated pair operator. \(d_{\rm eq}\) is the equal-drop diagonal.}
+\label{tab:cubic-arc}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Direction & Quadratic & Cubic & Pole \\
+\midrule
+\(a\) & 0 & \(+0.321\) & \(+0.334\) \\
+\(c\) & 0 & \(-2.227\) & \(-2.099\) \\
+\(d_{\rm eq}\) & 0 & \(-1.684\) & \(-1.557\) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure*}[!t]
+ \centering
+ \includegraphics[width=\textwidth]{fig4_interaction_control}
+ \caption{Interaction-controlled excursion contrasts.
+ (a), (c) Interacting and same-state quenched contrasts for
+ raw and bandwidth-matched arms relative to nominal.
+ (b), (d) Interaction diagnostics
+ \(\mathcal I=\Delta^U-\Delta^0\). Both fields and their
+ numerical sensitivity allowances are drawn; some bars are
+ smaller than the markers. Reversing a contrast reverses the
+ ordering of excursions, not the direction of motion.}
+ \label{fig:quench}
+\end{figure*}
+
+\section{Retaining interactions changes the excursion ordering}
+
+The production quench uses the exact archived interacting state
+and weights within each arm but sets \(U=0\) only in evolution.
+Different arms have separately prepared states. Their high overlap
+does not bound the preparation contribution to a small contrast.
+For a two-leg orbital amplitude matrix \(Z_q\) at fixed relative
+momentum, the initial marginals are
+\begin{align}
+ R_+(q)&=Z_qZ_q^\dagger,\qquad R_-(q)=Z_q^T Z_q^*,\\
+ R_\pm(q,s)&=V_\pm(q,s)R_\pm(q,0)V_\pm^\dagger(q,s).
+ \label{eq:marginals}
+\end{align}
+This exact quadratic evolution retains orbital coherence.
+Canonical-momentum off-diagonals do not contribute to the
+specified uniform one-body current. We average the two leg
+contractions; after checking exchange, the implementation
+uses the opposite relative momentum for the minus leg.
+The energy in Eq.~\eqref{eq:work} is referenced immediately
+after removing \(U\), so the instantaneous contact-energy
+jump is not field work. No survival gate at \(U=0\) is implied.
+
+In the nominal diagonal pilot at 0.20 meV, the reduced scalar
+and direct \(U=0\) two-electron temporal calculations agree in
+mapped density, scaled current, and integrated displacement to
+\(1.49\times10^{-12}\), \(3.23\times10^{-12}\,\eVAng\), and
+\(8.89\times10^{-16}\,\eVAng\), respectively, including times
+with nonzero driven current. Production checks 54 archived
+preparations and compares one-electron propagation with
+temporal DOP853 at fixed zero and opposite nonzero relative
+momenta in every case. The pilot is reused only after those
+checks. Time, relative-momentum grid, and packet quadrature
+sensitivities are measured separately; no extra refinements
+are used.
+
+For \(\alpha=\mathrm{raw},\mathrm{matched}\) and
+\(\nu\in\{U,0\}\), define
+\begin{equation}
+ \Delta_\alpha^\nu=F(A_\alpha^\nu-A_{\rm nom}^\nu),
+ \qquad \mathcal I_\alpha=\Delta_\alpha^U-\Delta_\alpha^0 .
+ \label{eq:contrast}
+\end{equation}
+Each trace is reduced to its own excursion before subtraction.
+The inequality
+\(\lvert\ptp(x)-\ptp(y)\rvert\le 2\lVert x-y\rVert_\infty\)
+gives \(2b\) per trace; four such terms enter \(\mathcal I\). These are
+numerical sensitivity allowances, not confidence intervals
+or certified bounds. No sign is prescribed.
+
+For raw reversal, removing \(U\) reverses all three contrasts
+at both fields (Fig.~\ref{fig:quench}). At 0.20 meV they change
+from \((+0.333512,-2.099233,-1.557425)\) to
+\((-0.553926,+0.495474,+0.121286)\) in \meVAng. The interaction
+diagnostics are shown in Table~\ref{tab:quench}. At both fields
+the matched \(a\) enhancement likewise becomes suppression
+under the quench; the matched \(c\) and diagonal contrasts
+remain positive but become much smaller. The reversal of
+relative ordering is distinct from the change in absolute
+excursion: at fixed preparation within each arm, retaining
+\(U\) gives a larger excursion in all 18 arm--field--direction
+cases, by factors of 5.78 to 83.30. For example, the nominal
+\(c\)-axis scaled excursion at 0.20 meV falls from 17.689 to
+0.212~\meVAng\ on quenching. This is a property of these
+prepared packets, not a general increase in mobility with
+repulsion. The supplement gives the absolute excursions and
+quenched traces.
+
+\begin{table}[!t]
+\centering
+\caption{Interaction diagnostic \(\mathcal I\) in \meVAng.
+The directions are \(a\), \(c\), and the equal-drop
+diagonal \(d_{\rm eq}\), not a prescribed \(45^\circ\) angle.
+All numerical allowances are tabulated in the supplement.}
+\label{tab:quench}
+\begin{tabular}{@{}llrr@{}}
+\toprule
+Direction & \(F\) (meV) & Raw & Matched \\
+\midrule
+\(a\) & 0.10 & \(+0.885542\) & \(+4.566790\) \\
+      & 0.20 & \(+0.887438\) & \(+4.566752\) \\
+\(c\) & 0.10 & \(-2.594694\) & \(+7.225946\) \\
+      & 0.20 & \(-2.594707\) & \(+7.226034\) \\
+\(d_{\rm eq}\) & 0.10 & \(-1.678494\) & \(+8.412626\) \\
+               & 0.20 & \(-1.678711\) & \(+8.413022\) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+All 18 quenched trajectories and 12 comparisons qualify. The
+smallest quenched-contrast and interaction-diagnostic magnitudes
+exceed their numerical allowances by factors of 19.6 and 82.6,
+respectively, rounded. The main quench sensitivity is the
+relative-momentum quadrature. We verified checksums and
+independently rescored archived currents, excursions, and
+contrasts. This is not a repeat of all production trajectories
+with an independent solver; the separate solver tests are the
+specific checks described above and in the supplement.
+
+A separate crossed-preparation pilot on \(c\) at 0.20 meV
+used either saved state in both hopping arms, without
+projecting it onto the receiving pair band. Both quenched
+contrasts remain positive and numerically resolved. Both
+retained-\(U\) contrasts are negative on the tested grids,
+but the relative-coordinate seam gate fails despite
+near-unity group occupation. A separate \(128^2\) follow-up
+reduces the seam but still fails the same threshold; at the
+diagnostic times the seam comes from the small component outside
+the receiving bound group. The pilot does not qualify a
+fully common-preparation reversal. The principal result
+therefore remains the quench at fixed preparation within
+each hopping arm.
+
+\section{Discussion and limitations}
+
+The sign-only test isolates real hopping signs even though the
+leading quadratic pair transfer is unchanged. The interacting
+ordering follows the exact directional pole variations, not a
+global bandwidth. The matched control changes \(U/W\) relative
+to raw and changes the quadratic and cubic terms, so it does
+not separate an interaction effect from a hopping rescaling.
+The same-state quench establishes the role of retaining the
+interaction during propagation for these preparations:
+sign-sensitive excursions still occur under free evolution,
+but their directional ordering is reorganized by \(U\).
+
+Same-state DC comparisons already exist: Khomeriki
+\emph{et al.} compare breathing, recurrence, and correlation
+of a two-boson onsite launch at fixed tilt \cite{khomeriki}.
+Other work addresses interaction-induced changes to caging and
+interference \cite{vidal,pelegri,maity,panpaths}, inversion of
+leg-antisymmetric chiral displacement \cite{panchiral}, and
+centroid drift under a pulse \cite{buarque}. These are distinct from
+crossing a real hopping-sign contrast with an interaction
+switch at DC onset and measuring directional excursions.
+We make no priority claim.
+
+The free-current reduction uses the known exact marginal
+evolution for quadratic Hamiltonians \cite{gluza}.
+Identical relevant one-electron marginals would reproduce
+this free current at the same Hamiltonian and field; the
+behavior of independent preparations with different
+marginals was not tested. The comparison is not a universal
+decomposition of kinetic and interaction effects.
+
+The model describes a prepared upper state in an otherwise
+empty lattice, at two drops and over one short arc per
+direction. The lowest internal gap closes midway along each
+full path in the static calculation, while the group remains
+isolated from the continuum. No full-cycle single-band
+prediction is implied. An outside-group weight observed
+in a numerical diagnostic did not yield a converged spatial
+tail. This work does not establish physical hopping signs
+or pressure dependence in the real material, a measured
+Bloch frequency, dissociation rates, conductivity,
+finite-density pairing, or superconductivity.
+
+\section*{Data and verification}
+
+The separate technical supplement details numerical gates,
+failed tests and recovery provenance. The source bundle includes
+\path{frozen_model.json}, with all real-space signed hoppings,
+orbital positions and triangular loop products for the three arms.
+The local reproducibility package contains the checked panel data,
+plotting source, archive manifest index and read-only verification commands.
+No numerical archive is replaced by this typesetting conversion.
+
+\input{references}
+\end{document}

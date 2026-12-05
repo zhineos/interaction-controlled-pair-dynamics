@@ -1,0 +1,18 @@
+\usepackage{xcolor}
+\definecolor{PaperInk}{HTML}{1B3A5C}
+\definecolor{PaperMuted}{HTML}{536572}
+\graphicspath{{figures/}{../latex/figures/}}
+\raggedbottom
+\setlength{\parskip}{2pt plus 1pt}
+\makeatletter
+\renewcommand\section{\@startsection{section}{1}{\z@}%
+  {-2.15ex plus -.6ex minus -.2ex}{.85ex plus .2ex}%
+  {\normalfont\large\bfseries\color{PaperInk}}}
+\renewcommand\subsection{\@startsection{subsection}{2}{\z@}%
+  {-1.65ex plus -.45ex minus -.2ex}{.55ex plus .15ex}%
+  {\normalfont\normalsize\bfseries\color{PaperInk}}}
+\makeatother
+
+% Statement of the common-preparation crossover (Sec. "Common-preparation crossover").
+\usepackage{amsthm}
+\newtheorem*{crossover}{Theorem}

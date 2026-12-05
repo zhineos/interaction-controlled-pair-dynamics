@@ -1,0 +1,223 @@
+\section{Finite-grid retained-interaction certificate}
+\label{sec:s-retained}
+
+\subsection{Observable and spectral inputs}
+On the \(64^2\) relative grid, compare raw and nominal hopping along
+\(c\) at \(F=0.20\) meV, with four native fibers of weight \(1/4\) and
+scores \(s_j=j/2048\), \(0\le j\le256\). For each source \(\beta\), the
+same exact lowest upper-group launch at \(U_0=2.36119564\) eV is
+used by both receivers, without projection. If \(\overline E\) is the
+same-time packet mechanical energy in eV, the field-weighted sampled
+excursion is \(500c\,\ptp_j\overline E(s_j)\) in \meVAng,
+not the displacement itself. The work origin cancels in the range.
+
+The static interval calculation brackets all 2,056 scored
+lowest-pole frames by secular inertia. It encloses the separated
+rank-four group, the source overlap, the packet pole excursions,
+and the native leakage below the group over the driven arc.
+With \(B\le0.672047\) eV the one-electron row-sum bound, use
+spectral widths \(L=U_0+4B\) below and \(R=2B\) above the lowest
+upper-group pole. The packet-weighted infidelity between the two
+sources is \(\bar\delta<5.717\times10^{-5}\); it is not an error
+bound for a single trajectory. The certified native outside-group
+weights are below \(9.3660\times10^{-8}\) (nominal) and
+\(9.4856\times10^{-8}\) (raw).
+
+\subsection{Validated four-band evolution}
+Let \(\Pi(s)\) be the isolated group projector and \(J\) the contact
+inclusion. The frame \(V=\Pi J(J^\dagger\Pi J)^{-1/2}\)
+is smooth under the registered Gram lower bound. In the physical donor
+gauge its homogeneous generator is
+\[
+ i\eta\,a'=(V^\dagger HV-i\eta V^\dagger V')a,\qquad \eta=F/\pi.
+\]
+Enclose the contour quadratures for \(\Pi\) and \(\Pi'\) separately.
+The eight native receiver/fiber jobs each contain 64 slabs of four
+score intervals. Each slab uses 96 contour nodes, degree-10 generator
+interpolation and 16 degree-16 microsteps. Unitary error transport
+bounds the trajectory discrepancy by the initial discrepancy, integrated
+continuous defects and all interface jumps. This is not a tolerance
+inferred from a sequence of sampled residuals.
+
+At each score, combine the trial complement, launch, evolution and
+scoring projector errors in amplitude before squaring and averaging
+over the four fibers. The exact rational replay gives reduced
+probability peaks below \(4.202\times10^{-7}\) and \(4.816\times10^{-7}\)
+for nominal and raw respectively; both pass the \(8.95\times10^{-7}\)
+gate at all 257 scores. Adding the projected Duhamel allowance
+\(5.364\times10^{-5}\) in packet amplitude suffices for the
+registered native higher-rank probability cap \(10^{-6}\).
+
+\subsection{From pole contrast to certified sign}
+In receiver \(\alpha\) with source \(\beta\), let
+\(\epsilon_{\alpha|\beta,-}\) and \(\epsilon_{\alpha|\beta,+}\)
+bound, uniformly over the scores, the packet weights below and
+above its lowest upper-group pole. For the crossed source,
+transfer each native cap \(\epsilon_\pm\) by the packet amplitude
+bound \((\sqrt{\epsilon_\pm}+\sqrt{\bar\delta})^2\).
+Write \(\overline E_{\alpha,1}\) for the weighted lowest-pole energy
+at the same score. Spectral orthogonality separates the contributions
+below and above that reference:
+\[
+ -L\epsilon_{\alpha|\beta,-}
+ \le \overline E_{\alpha|\beta}(s_j)-\overline E_{\alpha,1}(s_j)
+ \le R\epsilon_{\alpha|\beta,+},
+ \qquad L=U_0+4B,\quad R=2B.
+\]
+For sampled lists \(x,y\), subadditivity of the range in both
+directions gives \(\lvert\ptp(x)-\ptp(y)\rvert\le\ptp(x-y)\).
+The range of the signed energy error is bounded by the width of
+its interval above. Subtracting the receiver excursions and using
+the triangle inequality yields
+\[
+ \lvert D_\beta-D_{\rm pole}\rvert
+ \le 500c\sum_{\alpha\in\{\mathrm{nom},\mathrm{raw}\}}
+       \bigl(L\epsilon_{\alpha|\beta,-}+R\epsilon_{\alpha|\beta,+}\bigr)
+ \quad (\meVAng).
+\]
+Here \(D_{\rm pole}\) is the raw-minus-nominal field-weighted
+range contrast of the two pole traces. For either fixed source,
+one receiver is native and one crossed. With the registered native
+caps \(10^{-7}\), \(10^{-6}\), infidelity cap \(6\times10^{-5}\),
+and \(B=0.672047\) eV in the widths, the reducer uses the outward
+square-root bounds \(0.00031623\), \(0.001\), and \(0.007746\).
+The resulting allowance is below \(1.821537937\,\meVAng\);
+the certificate uses the registered \(1.822\,\meVAng\).
+The following arithmetic applies to \emph{each} fixed source:
+\begin{center}
+\begin{tabular}{@{}lr@{}}
+\toprule
+Term & \meVAng \\
+\midrule
+Lowest-pole contrast upper bound (outward rounded) & \(-2.0989713\) \\
+Conservative excursion allowance & \(+1.822\) \\
+\midrule
+Certified contrast upper bound (outward rounded) & \(\mathbf{-0.2769713}\) \\
+\bottomrule
+\end{tabular}
+\end{center}
+The exact bounds are preserved in
+\path{retained_sign_reduction_20261201.json}: the pole upper endpoint
+is \(-4726463186083863/2251799813685248\), and adding \(1.822\)
+gives \(-77960490693667643/281474976710656000\) for each source.
+This is a one-sided certificate for an exact finite-grid observable.
+It does not qualify the failed \(64^2\) and \(128^2\) crossed seam
+tests, spatial tails, continuous-time extrema, or an infinite-volume limit.
+
+\subsection{Checkpoint provenance and independent replay}
+The completed production record includes the original 17-slab laptop
+prefix, the serial-to-parallel predecessor, the 83-slab cutover
+receipt, both clock ancestries, and all 512 terminal slabs.
+The allowed wall-time revision retained each original first-start
+time and the original batch deadline. Independent pinned-Linux
+semantic replay checked the stored enclosures, all residuals,
+512/512 slabs and 514/514 scores. The separate exact-rational
+reduction reproduced the sign JSON byte-for-byte; it did not
+regenerate the contour actions. The full historical manifest
+closure is author-verified, not independently replayed.
+The sign report SHA-256 is
+\begin{quote}\small
+\path{740bf443004de943ed177164031dd9e78c3a04578a74651b3fb5d99d716eebd5}.
+\end{quote}
+The 2 December review disposition and the production execution notes
+distinguish the independently replayed certificate from the
+historical manifests. The 3 December results archive was checked
+independently against the earlier exact reduction.
+
+\pagebreak[3]
+\section{Common-preparation \texorpdfstring{\(U=0\)}{U=0} endpoint}
+\label{sec:s-quenched-endpoint}
+
+The method was predeclared in a mathematical protocol and bound to an
+executable registration that was sealed and committed before any physical
+propagation. The two retained-preparation sources, grid, field and scoring
+are unchanged. At \(U=0\) the two legs factorize in canonical momenta
+\(p_\pm=\pi k_0\pm q\), and the plus-leg table is reused via \(q\mapsto-q\)
+in the physical donor gauge. The two Gram marginals of the normalized
+archived representative retain all orbital coherences; their launch
+energy is checked against the direct 16-channel expression.
+
+The validation used 1,024 microsteps of width \(1/8192\), degree-eight
+hopping phase polynomials and degree-16 propagator candidates, with
+continuous defects and jumps. The untrusted candidates are formed by an
+explicitly ordered complex product rather than a platform BLAS, enabling
+deterministic replay; every piece is still validated by the interval
+replay. Bit-for-bit cross-platform agreement was independently
+demonstrated for a synthetic slab, while the physical checkpoint sequence
+was verified by the registered primary semantic replay. The one-leg cap is \(2\times10^{-7}\) at
+each score. Let \(e=e_++e_-+e_+e_-\) bound the tensor action error and
+\(d_{\beta,k}\) be the launch radius. The separate launch and propagation
+allowances widen the fiber energy by
+\[
+ 4B_\alpha d_{\beta,k}+2B_\alpha e(2+e).
+\]
+The propagation term does not assume that the numerical propagators are
+unitary. For an exact unitary \(V\), an approximate propagator \(A\) with
+\(\|V-A\|\le\varepsilon\), and a positive marginal \(\rho\),
+\[
+ V\rho V^\dagger-A\rho A^\dagger=(V-A)\rho V^\dagger+A\rho(V-A)^\dagger,
+\]
+and the trace-ideal inequalities with \(\|A\|\le1+\varepsilon\) give
+\[
+ \|V\rho V^\dagger-A\rho A^\dagger\|_1\le\varepsilon(2+\varepsilon)\operatorname{Tr}\rho .
+\]
+Each leg marginal has trace one in a fiber, so by trace duality the energy
+error is at most \(B_\alpha[e_+(2+e_+)+e_-(2+e_-)]\). Since
+\(e\ge e_\pm\), this is at most \(2B_\alpha e(2+e)\), the registered
+allowance. The packet energy width cap is \(6\times10^{-6}\) eV. Fibers are averaged at
+the same score before the interval range is taken. Acceptance required
+strictly positive lower bounds for both contrasts; a failed guard or
+nonpositive lower bound would have been inconclusive, with no change to the
+thresholds or registered numerical choices.
+
+\begin{table}[!htbp]
+\centering\small
+\caption{Certified common-preparation endpoint. Sampled excursions
+\(\mathcal A_{\alpha|\beta}(0)\) for receiving arm \(\alpha\) and source
+\(\beta\), and the contrast \(D_\beta(0)\), in \(\meVAng\), outward-rounded.
+The retained-\(U_0\) bound is Eq.~(16) of the main text.}
+\begin{tabular}{@{}lllll@{}}
+\toprule
+Source & \(\mathcal A_{\mathrm{nom}|\beta}(0)\) & \(\mathcal A_{\mathrm{raw}|\beta}(0)\) & \(D_\beta(0)\) & \(D_\beta(U_0)\)\\
+\midrule
+Nominal & \([0.212355,\,0.212367]\) & \([0.675573,\,0.675575]\) & \([+0.463207,\,+0.463219]\) & \(\le-0.2769713\)\\
+Raw & \([0.187807,\,0.187818]\) & \([0.707835,\,0.707836]\) & \([+0.520017,\,+0.520029]\) & \(\le-0.2769713\)\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Both lower bounds are strictly positive, so the registered verdict is
+\emph{certified positive quenched contrasts}. The numerical margins are
+wide: the largest one-leg error over all 4,112 fiber-score records is at
+most \(2.317\times10^{-10}\), about \(1/863\) of its cap; the widest of the
+1,028 packet energy enclosures is at most \(2.500\times10^{-9}\) eV, about
+\(1/2400\) of its cap. The largest allowances are at most \(4.92\times10^{-12}\) eV
+(preparation), \(1.25\times10^{-9}\) eV (propagation) and
+\(3.9\times10^{-15}\) eV (contraction width). Together with the retained
+bound, these signs give the crossover theorem of the main text for each
+source; they say nothing about the location or number of roots.
+
+\subsection{Execution and verification record}
+The first host, a Linux x86\_64 workstation, was withdrawn after a
+concurrent-read integrity diagnostic failed twice, including after a
+memory test; this was an execution-preflight failure, not a physical
+gate, and it does not establish that earlier computations were corrupted.
+The registered host is an Apple M3 (macOS arm64) with a pinned CPython
+3.13.11 environment. Its four-worker synthetic production and read-only
+replay passed, and a synthetic slab produced on it was independently
+replayed bit for bit on Linux x86\_64 hardware. After independent
+executable review and owner authorization, the registration seal was
+committed before launch. Production ran 00:17--03:16 CET on 5 December
+2026 and the primary read-only semantic replay 03:16--06:15 CET, both with
+exit status 0 and within their 8 h and 9 h batch budgets. The primary
+receipt has SHA-256
+\begin{quote}\small
+\path{64cbfdc2adccc2d89cf811a4f584273c419c3ef8e6c952cf35a53290e7e8bb9b};
+\end{quote}
+a manifest lists all 147 production files, including the 128 checkpoint
+slabs. An independent exact-rational reduction reproduced the verdict and
+both intervals. The independent review did not repeat the physical
+propagation or the semantic checkpoint replay, and the production files
+and private launch archives were not part of that bundle. The historical
+fixed-within-arm quench and the crossed pilot are not part of this
+endpoint.

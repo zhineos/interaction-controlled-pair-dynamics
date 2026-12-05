@@ -1,0 +1,404 @@
+{
+  "declarations": 67,
+  "dependencies": {
+    "Cli": "c24fe6078c630e89b489bffe59b3e20ac30d12c8",
+    "LeanSearchClient": "d6b4c7be5be75ec4917c873ac50c756dc1436372",
+    "Qq": "dce0ad79c486cb1fb504af04f953c3466b0c6db8",
+    "aesop": "4a174c490d8707121c4a9290800489f105d85e07",
+    "batteries": "66e469188fe07963e5cf666c7d4433f45b8131c5",
+    "importGraph": "a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93",
+    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "plausible": "dfa4f38190d07c37e315953e08b90fe2d95b3c24",
+    "proofwidgets": "df72b022e558978a1c50264cfc4d7fec86fa8e04"
+  },
+  "lean": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "modules": {
+    "PairMotion": {
+      "axioms": {
+        "PairMotion.contactProjector_idempotent": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairMotion.contactProjector_selfAdjoint": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairMotion.contact_binomial": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairMotion.contact_three": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairMotion.contact_two": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairMotion.contact_two_real_magnitudes": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairMotion.cycle_rephase": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairMotion.duhamel_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairMotion.excursion_continuous": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairMotion.excursion_lipschitz": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairMotion.marginal_minus": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairMotion.marginal_plus": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairMotion.sampled_crossover": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "sha256": "c90f67475be79976f6373f3a5b32d8921a16a29c2dea53a76079d9299bf8a947"
+    },
+    "PairMotionAdiabaticGroup": {
+      "axioms": {
+        "PairMotion.AdiabaticGroup.contact_frame_weight_lower": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairMotion.AdiabaticGroup.higher_rank_from_group_error": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairMotion.AdiabaticGroup.projected_difference_deriv": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairMotion.AdiabaticGroup.projected_duhamel": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairMotion.AdiabaticGroup.projected_uniform_error": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairMotion.AdiabaticGroup.reduced_threshold_sufficient": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "sha256": "20b2f11986bf3246bb51358a8e475105ba98f975ecd96feb79152be3d13abd73"
+    },
+    "PairMotionBounds": {
+      "axioms": {
+        "PairMotion.mesh_bilinear_upper": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairMotion.mesh_linear_upper": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "sha256": "59f3e31890b29d9841f5248d58833cf5b2bfba6d3d5a5dcdd8d82f337c5e3eb8"
+    },
+    "PairMotionCertificateComposition": {
+      "axioms": {
+        "PairMotion.CertificateComposition.checkpoint_split": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairMotion.CertificateComposition.packet_to_native_gate": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairMotion.CertificateComposition.retained_sign_from_reduced_gate": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairMotion.CertificateComposition.sampled_contrast_crossover": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairMotion.CertificateComposition.sampled_excursion_continuous": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairMotion.CertificateComposition.step_prefix": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "sha256": "1a223ab53f890ad1b867d835e3a6fd047ec839b176fda1ad4bcaebbcf11b5ebf"
+    },
+    "PairMotionCertification": {
+      "axioms": {
+        "PairMotion.Certification.contact_schur_left": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairMotion.Certification.contact_schur_right": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairMotion.Certification.residual_integral_error": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairMotion.Certification.spectral_residual_weight": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "sha256": "dc703d0468ea1f1ed257d2da8287210e42cd113bce4a020a21caa9309821f056"
+    },
+    "PairMotionEndpointDynamics": {
+      "axioms": {
+        "PairMotion.EndpointDynamics.affine_energy_continuous": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairMotion.EndpointDynamics.affine_sampled_excursion_continuous": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairMotion.EndpointDynamics.interaction_parameter_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairMotion.EndpointDynamics.left_marginal": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairMotion.EndpointDynamics.parameter_bound_implies_continuity": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairMotion.EndpointDynamics.right_marginal": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairMotion.EndpointDynamics.tensor_has_deriv": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairMotion.EndpointDynamics.tensor_kronecker_sum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairMotion.EndpointDynamics.trace_norm_propagator_error": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "sha256": "05b5fb558a00f30f4f8d4f301d6270fbc5300f738d66f2597e6054ccd32aad20"
+    },
+    "PairMotionFourBandDefect": {
+      "axioms": {
+        "PairMotion.FourBandDefect.interpolation_cell_product": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairMotion.FourBandDefect.jump_error": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairMotion.FourBandDefect.mechanical_residual": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairMotion.FourBandDefect.occupation_amplitude": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairMotion.FourBandDefect.packet_occupation": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairMotion.FourBandDefect.piece_defect": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "sha256": "a4b542b93960feeb9d00207066148c309c291e9dfbce0d477fb428109c15232b"
+    },
+    "PairMotionReducedGenerator": {
+      "axioms": {
+        "PairMotion.ReducedGenerator.conditional_common_preparation_sign": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairMotion.ReducedGenerator.connection_skew": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairMotion.ReducedGenerator.contact_frame_orthonormal": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairMotion.ReducedGenerator.contour_filter": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairMotion.ReducedGenerator.generator_hermitian": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairMotion.ReducedGenerator.registered_leakage_caps": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairMotion.ReducedGenerator.registered_retained_sign": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "sha256": "682e53b4e8766810d60b226d0238f3cc3d9c5e7825783eb761bdd3c8c0a53613"
+    },
+    "PairMotionSpectralRobustness": {
+      "axioms": {
+        "PairMotion.SpectralRobustness.contrast_sign_certificate": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairMotion.SpectralRobustness.excursion_asymmetric_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairMotion.SpectralRobustness.excursion_samplewise_interval": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairMotion.SpectralRobustness.projected_leakage_from_overlap": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairMotion.SpectralRobustness.spectral_energy_decomposition": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairMotion.SpectralRobustness.spectral_energy_error_bounds": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairMotion.SpectralRobustness.unitary_overlap_invariant": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairMotion.SpectralRobustness.weighted_leakage": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "sha256": "10fa0cfbf19027f2169ae71a7a5816b3c3a61b4d47fd8efae3b2017f2d3139e6"
+    },
+    "PairMotionWork": {
+      "axioms": {
+        "PairMotion.duhamel_interaction_frame": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairMotion.gauge_propagation": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairMotion.mechanical_energy_deriv": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairMotion.mechanical_work": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairMotion.peierls_bond_deriv": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PairMotion.peierls_phase_factorization": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "sha256": "3cea5090ff3f5615de85a6d03c944e6c7e41a5e34017a36889d05d985db7627d"
+    }
+  },
+  "scope": "Author-side source rebuild and declaration audit against a cached pinned Mathlib environment; not independent replay.",
+  "toolchain": "leanprover/lean4:v4.35.0"
+}

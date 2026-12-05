@@ -1,0 +1,48 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,booktabs}
+\usepackage[margin=.83in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\pdftrailerid{} % Omit the build-directory-dependent pdfTeX file ID.
+\newcommand{\excunit}{\mathrm{meV\,\mathring A}}
+\title{\bfseries Common-preparation sign certificate for sampled molecular-pair excursions\\[.4em]
+       \large Retained-interaction supplement for Paper II}
+\author{Working review copy; separate from the frozen manuscript}
+\date{3 December 2026}
+\begin{document}
+\maketitle
+
+\paragraph{Result.}
+With the on-site interaction retained, the raw hopping arm has a smaller sampled excursion magnitude than the nominal arm for each of the two common preparations on the registered finite grid. This is a one-sided sign certificate, not an estimate of the contrast. The common-preparation \(U=0\) endpoint has not been run.
+
+\paragraph{Comparison.}
+Use the registered \(64^2\) relative momentum grid, four packet fibers of weight \(1/4\), the \(c\) direction, \(F=0.20\) meV, \(U_0=2.36119564\) eV, and scores \(s_j=j/2048\) for \(j=0,\ldots,256\). For each source \(\beta\) (nominal or raw), both receiving arms start from the same exact lowest upper-group source state in each fiber, without receiver projection or retuning. Let \(\overline E_{\alpha|\beta}(s_j;U_0)\) be the same-time average of the four fiber energies. The registered work identity gives
+\[
+ A_{\alpha|\beta}(U_0)=500c\,\operatorname{range}_j\overline E_{\alpha|\beta}(s_j;U_0),\qquad
+ D_\beta(U_0)=A_{\mathrm{raw}|\beta}(U_0)-A_{\mathrm{nom}|\beta}(U_0),
+\]
+with energies in eV, \(c=8.4161\) \AA, and the excursions in \(\excunit\). The average is taken before the extrema.
+
+\paragraph{Certificate.}
+The spectral reduction encloses native leakage below the lowest pole and occupation of the other three upper ranks. Continuous defects and interface jumps bound the four-band evolution error. The independently bounded source infidelity transfers the native weight bounds to each crossed preparation; the registered excursion allowance then combines with the enclosed lowest-pole contrast. The exact rational reduction gives the following upper bounds:
+
+\begin{center}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Common source \(\beta\) & Upper bound on \(D_\beta(U_0)\) (\(\excunit\)) & Certified sign\\
+\midrule
+Nominal & \(-77960490693667643/281474976710656000\) & Negative\\
+Raw     & \(-77960490693667643/281474976710656000\) & Negative\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\paragraph{Verification.}
+Independent pinned-Linux replay verified both clock ancestries, all residuals, 512/512 slabs and 514/514 packet scores. The exact rational sign report
+\path{retained_sign_reduction_20261201.json} was reproduced byte-for-byte.
+Replay checked stored enclosures; it did not regenerate the contour actions. The full historical manifest closure is author-verified, not independently replayed.
+
+\paragraph{Limits.}
+The earlier fixed-within-arm quench used different launches across arms and supplies no common-source \(U=0\) sign. No crossover is claimed. The earlier crossed-grid seam failures remain unchanged. The sign concerns sampled excursion magnitude only, not a continuous-time extremum, an infinite-volume result, direction reversal, transport, conductivity, or superconductivity.
+
+\end{document}

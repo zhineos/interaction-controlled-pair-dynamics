@@ -1,0 +1,594 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[letterpaper,left=.83in,right=.83in,top=.65in,bottom=.65in]{geometry}
+\input{../latex/preamble}
+\input{../latex/authors}
+\input{paper2_style}
+\setlength{\parskip}{.75pt plus .5pt}
+\input{../latex/curvature_rows}
+\input{../latex/excursion_rows}
+
+\hypersetup{pdftitle={Technical supplement: Interaction-Controlled Pair Dynamics in a Molecular Hubbard Model},
+            pdfauthor={\AuthorName}}
+\renewcommand{\thesection}{S\arabic{section}}
+\renewcommand{\theequation}{S\arabic{equation}}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+
+\begin{document}
+\begin{center}
+ {\Large\bfseries\color{PaperInk} Technical Supplement\par}
+ \vspace{5pt}
+ {\large\bfseries Interaction-Controlled Pair Dynamics in a Molecular Hubbard Model\par}
+ \vspace{7pt}
+ \AuthorBlock\par
+\end{center}
+\noindent This supplement records conventions, qualification, failures, and
+replay. The historical crossed-preparation pilot (Sec.~\ref{sec:s-cross})
+is distinct from the certified finite-grid retained-interaction and
+zero-interaction results (Secs.~\ref{sec:s-retained}
+and~\ref{sec:s-quenched-endpoint}).
+
+\section{Frozen model and gauge convention}
+
+The ordered 100 K measured-structure 10-bohr Mori transfer blocks are in
+\path{ambient_cooling/mori_comparison.json}. The SHA-256 digest is
+\begin{quote}
+\small\path{5bd62428549dc2c19a173be23060717799922c83e93c4baa0d36bee245896484}.
+\end{quote}
+Use the archived donor ordering and positions, folded \(ac\) cell, reciprocal
+blocks, and zero site diagonals. The model uses orthogonal \(a,c\) axes
+with lengths \(12.8852,8.4161\)~\AA. The file \path{frozen_model.json}
+lists the four fractional orbital positions, every directed nonzero entry
+of the three \(h_R\) sets with its bond family, and all eight triangular
+loops per folded cell (four of each family). The entry \((R,i,j)\) is the
+matrix element from the column \((R,j)\) to the row \((0,i)\), with
+indices starting at zero. Unlisted entries vanish.
+\(W_{\rm nom}\) is the span of all four nominal one-electron bands
+on the \(512^2\) folded mesh, with a \(256^2\) comparison. The raw flip changes
+the four directed \(b_2\) entries (two unoriented entries and transposes).
+The matched arm retains those signs and applies a uniform positive scale
+to all blocks, not a fit to a single overlap or to driven data.
+
+With \(h(p)=\sum_R h_R e^{ip\cdot R}\) and \(p\) in radians, the one-leg
+scalar characteristic is
+\begin{align}
+ h_S(p,s)&=h(p-\pi s d)+FD_1,\qquad (D_1)_{ii}=d\cdot\tau_i,\\
+ G_1(s)&=e^{i\pi s D_1},\qquad h_P(p,s)=G_1 h_S G_1^\dagger-FD_1 .
+ \label{eq:s-gauge}
+\end{align}
+The phase factors multiply on the two legs and commute with the contact
+projector. In this convention the derivative defining the scaled longitudinal
+current contains \(i\,d\cdot(R+\tau_j-\tau_i)\) times the hopping; the two-leg
+prefactor in \(s\)-integration units is \(\pi/(2\lVert d/\ell\rVert)\).
+The \(-FD_1\) term in Eq.~\eqref{eq:s-gauge} follows from
+\(ds/dt=F/(\pi\hbar)\). Gauge comparisons apply the known phases, including
+the numerical constant energy shift where needed, and do not fit a phase.
+The mechanical-energy work check excludes the scalar potential; it also
+excludes the interaction after the quench.
+For a nonorthogonal cell the normalization would instead use
+\(\|d_a\mathbf a^*+d_c\mathbf c^*\|\), with dual vectors defined without
+the \(2\pi\) convention. This reduces to \(\|d/\ell\|\) for the present model.
+
+\section{Spectral and field-preflight checks}
+
+At fixed folded pair momentum the upper-pole condition is the eigenvalue
+\(1/U\) of the four-contact resolvent \(P(E-T)^{-1}P\) for \(E\) above the
+free spectrum. Residual, exchange and orthogonality checks qualify the
+reconstructed states. Upper free edges and the relative-grid remainder are
+kept separately. At the production setting the contact trial subspace
+gives a fourth-highest energy at least \(U\) by the min--max principle;
+the rank-four perturbation implies at most four energies above the free
+edge. A uniform upper free edge is
+\begin{equation}
+2\max_{k\in\mathcal G_{512}}\lambda_{\max}\bigl(h(k)\bigr)
++\frac{(2\pi/512)^2}{4}\sum_R(R_a^2+R_c^2)\|h_R\|_2 .
+\label{eq:s-edge}
+\end{equation}
+Here \(k\) is in radians. The pad follows by bounding the second
+derivatives of the Rayleigh quotient along each coordinate and applying
+bilinear interpolation. Subtracting this upper edge from \(U\) gives
+a lower bound on the group gap in exact arithmetic. The quoted values
+are guarded numerical estimates: the matrix norms and mesh
+eigenvalues were evaluated in floating point, not enclosed by interval
+arithmetic. The \(48^2\) pair-momentum mesh measures widths, with \(24^2\)
+comparison and relative-grid checks on the fixed validation set. Plotted pole
+ranks can cross inside the bound group and do not define a fully isolated
+rank along a complete driven cycle.
+
+The spectral audit retains four lower-\(U\) relative-grid flags and the sole
+permitted refinement. At nominal \(U/W_{\rm nom}=1\), only ranks 3 and 4 qualify globally.
+At \(U/W_{\rm nom}=16\), the centered cubic raw sign contrast misses the all-rank 10\%
+gate (10.66\%, largest discrepancy on rank four at \(S\)).
+A lower rank-one error does not override this failure. No higher-\(U\)
+extension, higher-order fit, or substitute for the exact poles entered the
+driven forecasts.
+
+The original static field integral missed the factor \(2\pi\) converting cycles
+to radians. Its correction reused the unchanged spectra, operators and links;
+the original failure is archived. The finite-packet check used 129 points
+along each of nine offset centerlines per arm and direction and guarded the
+minimum internal gap against momentum sampling. The weakest guarded gap was
+15.139 meV and the maximum higher-field coupling indicator was 0.03358
+against 0.05. The full-cycle lowest internal gap closes at each path's midpoint.
+There is no qualified single-band full-cycle extrapolation.
+
+\begin{table}[!htbp]
+\centering\small
+\caption{Directional curvature \(d^T\nabla_K^2E_1(0)d\) in reciprocal
+cycles (eV per squared cycle). Pole entries use the accepted archived
+local stencils. Quadratic and cubic entries are from the lowest
+eigenvalues of \(M_2/U\) and \(M_2/U+M_3/U^2\) on the same
+stencils. The values at each spacing are in
+\texttt{directional\_curvature.json}.}
+\label{tab:s-curvature}
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Arm & Operator & \(a\) & \(c\) & Equal-drop diagonal\\
+\midrule
+\CurvatureRows
+\bottomrule
+\end{tabular}
+\end{table}
+
+The curvature comparison (Table~\ref{tab:s-curvature}) is local to
+\(\Gamma\) and to the lowest nondegenerate pole. It does not substitute
+for the finite-packet energy difference over the full scored arc.
+The cubic approximation gives the signs of the local raw curvature
+changes but does not isolate the microscopic cause of the interaction
+quench response.
+As a separate static comparison, applying the same packet weights
+and sample grid to the quadratic model gives zero raw contrast.
+The cubic model gives \((+0.321,-2.227,-1.684)\,\meVAng\),
+compared with \((+0.334,-2.099,-1.557)\,\meVAng\) from the
+numerical poles, in \(a,c,\) diagonal order. Thus the cubic
+contribution captures the signs for this interacting arc but
+is not the quantitative forecast used in production and does not
+describe the quenched limit.
+
+\section{Benchmarks and retained numerical failures}
+
+\paragraph{Square.} Both separated lower-field controls fail the initial
+\(48^2\) relative seam check, \(8.68\times10^{-5}\) versus \(2\times10^{-5}\).
+The registered \(72^2\) follow-up passes without changing the gate; the
+original strict all-run flag remains false.
+
+\paragraph{Triangle.} All original lower-field interacting separated arms
+on \(48\times288\) fail the seam condition. At the two signed endpoints
+\(72\times360\) clears the seam but fails the separation-change requirement.
+The bounded \(96\times480\) follow-up qualifies the two endpoints only.
+Intermediate lower-field controls remain unqualified; a diagonal
+single-particle or separated packet can exhibit \(2\omega_B\) without binding.
+
+\paragraph{Original molecular short arc.} All six nominal forecast errors
+are within 0.51\%, but all relative seam gates, both propagated gauge
+comparisons, and three contrast budgets fail. Neither reversal is attempted
+in that batch. A latent late-binding error in the deferred free-control code
+never entered propagated data; the separate corrected implementation passes
+static checks. It is not the same-state quench.
+
+\paragraph{Selected independent time diagnosis.} At nominal \(a\), 0.20 meV,
+the full two-electron \(8^2\) DOP853 solve gives a mapped gauge difference
+of \(3.72\times10^{-12}\). At fixed \(16^2\), the CF4 gauge difference falls
+from \(6.95\times10^{-3}\) at 256 steps to \(1.69\times10^{-8}\) at 4096 steps.
+Time refinement removes the above-limit seam weight before increasing the box.
+For \(32^2\to64^2\), the total radial histogram passes while the outside-group
+histogram changes by 51.1\% of its peak weight against a 10\% shape gate.
+The observed outside-group weight of order \(7\times10^{-11}\) is therefore
+not evidence for a qualified outgoing scattering tail.
+
+\section{Qualification of the interacting trajectories}
+
+The scalar and Peierls evolutions are separate propagations with the same CF4
+integrator. Its two exponentials combine Hamiltonians at Gaussian times
+\(1/2\pm\sqrt3/6\) within a step, with coefficients \((3\pm2\sqrt3)/12\).
+The Chebyshev recurrence uses a conservative spectral radius and a tail
+cutoff of \(3\times10^{-16}\). Exact exchange reduction removes redundant
+singlet momenta, not bands. The compiled solver is checked against full-space
+operations and the earlier Python CF4 implementation. Gauge and population
+scores use the 257 registered times, while current integration uses all
+microsteps.
+
+Time checks use \(2048\to4096\) steps at 0.20 meV and \(4096\to8192\)
+at 0.10 meV on the \(32^2\) grid and in both gauges. Reference Peierls
+results use \(64^2\); two- versus three-node packet checks use \(32^2\).
+No predefined time rescue is needed in the qualified interacting arms.
+
+\begin{table}[!htbp]
+\centering
+\small
+\caption{Worst accepted interacting scores across six cases per arm.}
+\label{tab:s-int}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Metric & Nominal & Raw & Matched\\
+\midrule
+Forecast trace error (\%) & 0.001330 & 0.001687 & 0.000635\\
+Gauge state-norm discrepancy & \(1.87\times10^{-8}\) & \(1.84\times10^{-8}\) & \(2.43\times10^{-8}\)\\
+Gauge population discrepancy & \(5.57\times10^{-12}\) & \(5.56\times10^{-12}\) & \(2.42\times10^{-12}\)\\
+Seam probability & \(3.83\times10^{-11}\) & \(4.59\times10^{-11}\) & \(9.55\times10^{-11}\)\\
+Norm error & \(4.83\times10^{-12}\) & \(4.84\times10^{-12}\) & \(2.78\times10^{-12}\)\\
+Minimum lowest-band weight & 0.9999993724 & 0.9999993865 & 0.9999997527\\
+Minimum full-group weight & 0.99999999963 & 0.99999999966 & 0.99999999926\\
+Maximum RMS separation (\AA) & 0.438 & 0.443 & 0.604\\
+Maximum RMS rise (\AA) & 0.1073 & 0.0851 & 0.1106\\
+Tightest allowance margin (limit / estimate) & 10,259 & 10,504 & 7,524\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The gates are initial lowest-band population \(\ge0.9999\), lowest-band and
+full-group weights \(\ge0.99\) and \(\ge0.999\), norm \(<10^{-9}\), RMS
+separation \(\le2\) \AA, RMS rise \(\le0.5\) \AA, seam \(<10^{-7}\), trace
+error \(<1\%\) of forecast excursion, and mapped gauge limits \(10^{-5}\)
+in state norm and \(10^{-6}\) in populations. Occupations are instantaneous
+spectral-projector weights, not contact probabilities.
+
+The per-arm displacement allowance sums the time, box, packet, gauge,
+mechanical work, current-integration, and static forecast terms and is
+compared to \(0.05D_F\), where \(D_F\) is the magnitude of the frozen
+raw-minus-nominal scaled excursion contrast. The raw comparison further
+requires the correct sign, error below 20\% of \(D_F\) and a summed allowance
+below \(0.10D_F\). The matched arm retains the \(0.05D_F\) raw scale but
+is scored against its own forecast; the 20\% comparative raw gate is not
+retroactively applied to matched data.
+
+\section{Quench validation and production}
+
+Initial density blocks are formed independently from each stored \(Z_q\):
+\begin{equation}
+ R_+(q)=Z_q Z_q^\dagger,\qquad R_-(q)=Z_q^T Z_q^*,\qquad
+ R_\pm(q,s)=V_\pm(q,s)R_\pm(q,0)V_\pm^\dagger(q,s).
+ \label{eq:s-rdm}
+\end{equation}
+The one-leg solver evolves factors by left multiplication in scalar gauge.
+After preparation checks, the production minus leg uses the exchange
+relation at opposite relative momentum. The physical one-leg accelerations
+and donor phases are retained. The two leg contributions are averaged to
+give the center-of-mass current. The pilot direct temporal calculation
+reconstructs densities independently and compares both mapped blocks at
+all scored times.
+
+\begin{table}[!htbp]
+\centering
+\small
+\caption{One-case validation: nominal equal-drop diagonal at 0.20 meV.}
+\label{tab:s-pilot}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Quantity & Maximum discrepancy or allowance & Gate\\
+\midrule
+Mapped density Frobenius norm & \(1.49\times10^{-12}\) & \(10^{-8}\)\\
+Scaled current (\eVAng) & \(3.23\times10^{-12}\) & \(10^{-8}\)\\
+Integrated displacement (\eVAng) & \(8.89\times10^{-16}\) & \(10^{-9}\)\\
+Independent one-leg DOP853 state norm & \(2.01\times10^{-9}\) & \(10^{-7}\)\\
+Combined allowance (\eVAng) & \(1.99\times10^{-6}\) & \(7.79\times10^{-5}\)\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The instantaneous removed contact energy in the pilot is 2.35537230 eV.
+The mechanical-work integral starts at the post-quench kinetic expectation
+0.01153654 eV. The peak scored current is \(0.0122323\,\eVAng\), so agreement
+does not only concern the initially vanishing current.
+
+Production rechecks all 54 archived preparations, including the \(64^2\)
+two-node state and both \(32^2\) quadratures for each arm, direction, and field.
+The largest preparation residual is \(1.38\times10^{-14}\) in scored units,
+against \(10^{-11}\). Independent temporal DOP853 tests use all four primary
+fibers at predefined \(64^2\) relative indices \((0,0),(16,8),(48,56)\),
+with relative/absolute tolerances \(2\times10^{-12}/2\times10^{-13}\).
+Maximum mapped state error is \(2.01\times10^{-9}\). The worst trace drift,
+compiled-versus-density current discrepancy, and energy-origin mismatch are
+\(5.56\times10^{-12}\), \(1.61\times10^{-16}\,\eVAng\), and
+\(2.26\times10^{-17}\) eV, below limits \(10^{-9}\), \(10^{-10}\,\eVAng\),
+and \(10^{-11}\) eV. The pilot passes these added checks and its trace is
+reused. No \(U=0\) bound survival or localization gate applies.
+
+The maximum quench allowance is \(5.15\times10^{-6}\,\eVAng\) for raw \(a\)
+at 0.10 meV, 3.24 times below its limit. Its momentum-grid contribution is
+\(5.12\times10^{-6}\,\eVAng\); measured time, energy and current-integration
+terms are kept separately. At cases without a direct counterpart,
+\(10^{-9}\,\eVAng\) is an explicit implementation reserve, not a uniform
+error bound inferred from the pilot. No additional grids were used.
+
+\section{Contrast resolution}
+
+For a displacement trace with a uniform allowance \(b\), separate maxima
+and minima can each vary by \(b\), so we charge \(2b\) to the excursion.
+We add the two contributions in each contrast and the four in
+\(\mathcal I=\Delta^U-\Delta^0\). The measured components are numerical
+sensitivities, not confidence intervals. An unresolved sign would not
+establish equivalence, and no sign was required to accept a trajectory.
+Every sign in Table~\ref{tab:s-quench} is resolved. The smallest
+quenched-contrast and interaction-diagnostic magnitudes are 19.6 and
+82.6 times their allowances, respectively, rounded.
+Reintegration at every saved reference microstep, rather than
+only sampling the integrated trace at 257 points, changes any
+absolute scaled excursion by at most \(2.5\times10^{-6}\,\meVAng\).
+This is an output-sampling comparison, not a bound on the
+continuous-time extremum. The file \path{sampled_observables.json}
+contains both sets of excursion scores, the signed 257-point
+displacement traces and the static packet-model comparison.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth]{figS1_quenched_traces}
+\caption{Signed field-weighted quenched center-of-mass displacements from the archived
+reference traces on the original 257-point score grid. Each trace
+starts in that arm's interacting preparation. Lines connect the scored
+samples; the excursions in Table~\ref{tab:s-absolute} are computed
+from these samples, not fitted extrema.}
+\label{fig:s-quench}
+\end{figure}
+
+\begin{table}[!htbp]
+\centering\small
+\caption{Absolute scaled excursions \(FA\) in \meVAng\ for the interacting
+and quenched trajectories. Each arm uses its native preparation.
+Quenched traces are shown in Fig.~\ref{fig:s-quench}.}
+\label{tab:s-absolute}
+\begin{tabular}{@{}llrrrrrr@{}}
+\toprule
+ & & \multicolumn{3}{c}{Retained \(U\)} & \multicolumn{3}{c}{Quenched}\\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+Direction & \(F\) (meV) & Nominal & Raw & Matched & Nominal & Raw & Matched\\
+\midrule
+\ExcursionRows
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\small
+\caption{All 12 comparisons. Contrasts and allowances \(B\) are in \meVAng,
+with fields \(F\) in meV. \(d_{\rm eq}\) is the equal-drop diagonal.}
+\label{tab:s-quench}
+\begin{tabular}{@{}lllrrrrr@{}}
+\toprule
+Arm & Direction & \(F\) & \(\Delta^U\) & \(\Delta^0\) & \(B_{\Delta^0}\) & \(\mathcal I\) & \(B_{\mathcal I}\)\\
+\midrule
+Raw & \(a\) & 0.10 & \(+0.333551\) & \(-0.551991\) & 0.010718 & \(+0.885542\) & 0.010720\\
+Raw & \(a\) & 0.20 & \(+0.333512\) & \(-0.553926\) & 0.005254 & \(+0.887438\) & 0.005261\\
+Raw & \(c\) & 0.10 & \(-2.099259\) & \(+0.495435\) & 0.003962 & \(-2.594694\) & 0.003965\\
+Raw & \(c\) & 0.20 & \(-2.099233\) & \(+0.495474\) & 0.008393 & \(-2.594707\) & 0.008405\\
+Raw & \(d_{\rm eq}\) & 0.10 & \(-1.557375\) & \(+0.121119\) & 0.003060 & \(-1.678494\) & 0.003063\\
+Raw & \(d_{\rm eq}\) & 0.20 & \(-1.557425\) & \(+0.121286\) & 0.006189 & \(-1.678711\) & 0.006203\\
+\midrule
+Matched & \(a\) & 0.10 & \(+4.268323\) & \(-0.298467\) & 0.005887 & \(+4.566790\) & 0.005890\\
+Matched & \(a\) & 0.20 & \(+4.268277\) & \(-0.298475\) & 0.009507 & \(+4.566752\) & 0.009514\\
+Matched & \(c\) & 0.10 & \(+8.247835\) & \(+1.021889\) & 0.005323 & \(+7.225946\) & 0.005326\\
+Matched & \(c\) & 0.20 & \(+8.247932\) & \(+1.021897\) & 0.010729 & \(+7.226034\) & 0.010744\\
+Matched & \(d_{\rm eq}\) & 0.10 & \(+9.109496\) & \(+0.696869\) & 0.005036 & \(+8.412626\) & 0.005040\\
+Matched & \(d_{\rm eq}\) & 0.20 & \(+9.109598\) & \(+0.696576\) & 0.006430 & \(+8.413022\) & 0.006446\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Crossed-preparation pilot}
+\label{sec:s-cross}
+
+On \(c\) at 0.20 meV we used the same nominal state in both
+hopping arms and separately used the same raw state in both arms.
+Within a numerical level, preparation vectors and weights are
+unaltered; levels with different grids or quadratures use the
+corresponding saved representations. We reused the native
+evolutions and computed the four missing crossed combinations at
+retained and zero \(U\). For the former we used both gauges and 2048
+and 4096 steps on \(32^2\), with \(64^2\) and three-node packet checks.
+We used the receiving Hamiltonian's mechanical energy at \(s=0\)
+as the work origin. The receiving lowest-rank and group weights
+and the RMS separation are diagnostics, not acceptance gates.
+In particular, the native-pair RMS threshold of 2~\AA\ does not
+apply to these unprojected crossed states.
+
+\begin{table}[!htbp]
+\centering\small
+\caption{Crossed-preparation \(c\)-axis pilot at 0.20 meV.
+Raw-minus-nominal contrasts and sensitivities are in \meVAng.
+Failed retained-\(U\) rows are not qualified contrast signs.}
+\label{tab:s-cross}
+\begin{tabular}{@{}llrrl@{}}
+\toprule
+Common preparation & Evolution & Contrast & Allowance & Verdict\\
+\midrule
+Nominal & Retained & \(-2.100772\) & 0.010671 & Failed seam\\
+Nominal & Quenched & \(+0.463213\) & 0.008310 & Pass\\
+Raw & Retained & \(-2.099678\) & 0.001650 & Failed seam\\
+Raw & Quenched & \(+0.520023\) & 0.008868 & Pass\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The two \(64^2\) retained runs start with group weights close
+to 0.999943 and remain above 0.9999428, but reach seam
+probabilities \(8.42\times10^{-6}\) and \(1.01\times10^{-5}\)
+for the nominal and raw source respectively, above \(10^{-7}\).
+The peak RMS separations are 2.295 and 2.190~\AA. Small
+outside-group weight does not imply small spatial extent.
+Neither the large contrast-to-allowance ratios nor the gauge
+agreement overrides the seam failure. No intermediate interaction
+was simulated.
+
+The first launch stopped on the inherited list subtraction
+error before scoring; the recorded recovery uses NPZ array
+read-back without changing any solver or gate. It is separate
+from the production quench recovery.
+
+\subsection{Registered \(128^2\) follow-up}
+
+We repeated only the two retained-interaction crossed arms at
+\(128^2\) with 4096 steps. The \(64^2\) source initialization
+replayed the archived arrays exactly. On the finer grid we used
+the same source preparation rule, not a projection onto the
+receiving Hamiltonian. The native reference remains on \(64^2\),
+so this is a cross-resolution comparison, not a comparison of
+two evolutions of the same \(128^2\) vector. The registered cap
+was \(128^2\), and the seam threshold and 257-point score are
+unchanged.
+
+The maximum seam probabilities fall to \(3.050\times10^{-6}\)
+and \(5.625\times10^{-6}\), still 30.5 and 56.3 times the gate.
+The retained contrasts remain provisional, \(-2.100822\) and
+\(-2.099415\)\,\meVAng, in nominal then raw preparation order.
+The \(64^2\)-to-\(128^2\) changes in the crossed displacement
+traces are at most \(6.89\times10^{-5}\) and
+\(2.76\times10^{-4}\)\,\meVAng. Small changes in this observable
+do not override the seam failure. Peak total RMS separation
+rises to 3.721 and 4.224~\AA, respectively.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth]{figS2_crossed_seams}
+\caption{Relative-coordinate diagnostics on \(128^2\). (a) Curves:
+total seam probability; open symbols: outside-group contribution
+at the selected diagnostic times, where visible.
+The dashed line is the unchanged \(10^{-7}\) threshold. (b)
+Endpoint radial cumulative distributions normalized by each
+component's mass. Curves for the two upper groups nearly overlap.
+These are distributions on the numerical torus, not
+spatially converged tail shapes.}
+\label{fig:s-seam}
+\end{figure}
+
+Across seven diagnostic times the upper-group weight remains
+near 0.999943, but its seam contribution is below
+\(7\times10^{-32}\). When the seam is appreciable, the outside
+component accounts for it; the interference term is negligible
+there (Fig.~\ref{fig:s-seam}). At \(s=1/8\), the outside weight is
+about \(5.72\times10^{-5}\) with a conditional RMS separation of
+489 or 556~\AA. Band velocities weighted by the initial outside
+component give free ballistic relative \(c\)-axis scales of
+1756 and 2588~\AA\ over the arc, versus a half-box width of
+539~\AA. This estimate holds velocities fixed at launch and
+is not a bound on interacting propagation. It supports the
+broad-tail diagnosis without determining a passing grid size.
+
+\section{Independent checks and recovery provenance}
+
+The independent solver tests are the selected two-electron DOP853 time
+diagnosis, the pilot direct-versus-reduced calculation, and the per-case
+one-electron DOP853 spot checks. Interacting gauges are separate evolutions
+using a shared CF4 method. Independent archive rescoring recomputed currents,
+excursions, contrasts and allowances from saved files and checked hashes.
+It is not an independent rerun of all production simulations.
+
+Nominal and raw low-field diagonal trajectories were completed from saved
+\(32^2\) checkpoints after wall-time interruption. The raw checkpoint was
+rechecked before reuse; its pre-reuse digest matches the sealed copy.
+Matched and quench production use per-stage checksums. The first quench
+production launch stopped on a Python list-versus-array error before any
+trajectory was scored. Its traceback, empty ledger, and saved DOP853 and
+coarse checkpoints remain archived. The pinned recovery wrapper reads
+fresh results back in the checked array schema without changing solver,
+driver, or gates. The full archive paths and hash chain are in
+\path{manuscript/REPRODUCIBILITY.md}. All recovery and earlier failed-test
+records remain local.
+
+\section{Read-only reproduction}
+
+The compact panel extract \path{manuscript/figure_data.npz} contains the
+four pole ranks and isolation bounds for each arm,
+centerline cuts, both fields' signed reference traces, and the numerical
+contrast allowances. Its companion \path{figure_data.json} gives axis
+orders, units, and hashes of the upstream manifests. The extract can
+reproduce the figures, but is not a substitute for the full numerical
+archives used for preparation and solver checks.
+
+With the repository and sealed numerical archives available, these
+commands rescore the stored results without evolving wavefunctions:
+{\small
+\begin{verbatim}
+python3 -B -m two_particle.verify_molecular_pair_quench_validation
+python3 -B -m two_particle.verify_molecular_pair_quench_production
+\end{verbatim}
+}
+The plotting module \path{two_particle.plot_molecular_pair_manuscript}
+checks the input manifests, reintegrates the saved microstep currents,
+and recomputes the displayed excursions and contrasts. Its
+\texttt{--from-extract} mode reads only the compact panel data.
+The two tested fields share the same scored \(s\) grid; residuals
+are calculated separately for each field and each Hamiltonian.
+The crossed pilot has its own read-only archive verifier and
+registration: \path{two_particle.verify_molecular_pair_common_preparation}
+and \path{MOLECULAR_PAIR_COMMON_PREPARATION_PROTOCOL.md}.
+The larger-box check is separately rescored by
+\path{two_particle.verify_molecular_pair_common_preparation_box}.
+
+The original nominal, raw, and matched archive manifests and both
+quench-stage manifests remain in \path{two_particle/}.
+The production recovery manifest separately identifies the startup
+interruption and the read-back wrapper. The LaTeX files and vector
+figures can be compiled without these numerical archives; compiling
+checks typesetting and references, not the propagation.
+
+\input{paper2_certificate_methods}
+
+\section{Formal verification}
+
+The Lean sources accompany the manuscript. The finite-dimensional
+foundation checks in \texttt{PairMotion.lean} are grouped below.
+Their axiom reports list only \texttt{propext}, \texttt{Classical.choice},
+and \texttt{Quot.sound}. None of these proofs encloses a computed
+trajectory or numerical sign.
+
+\begin{table}[!htbp]
+\centering\small
+\caption{The 13 foundation theorems, with their physical interpretation.}
+\begin{tabular}{@{}p{.54\textwidth}p{.42\textwidth}@{}}
+\toprule
+Lean theorem(s) & Statement checked\\
+\midrule
+\texttt{contactProjector\_idempotent},\newline
+\texttt{contactProjector\_selfAdjoint} & Contact is an orthogonal projector.\\
+\texttt{contact\_binomial}, \texttt{contact\_two},\newline
+\texttt{contact\_three} & Contact-moment binomial formula and its second and third orders.\\
+\texttt{contact\_two\_real\_magnitudes},\newline
+\texttt{cycle\_rephase} & Real sign-only changes preserve the quadratic moment; closed path products are gauge invariant.\\
+\texttt{marginal\_plus}, \texttt{marginal\_minus} & Exact one-leg marginal updates under product unitaries, even for an entangled state.\\
+\texttt{excursion\_lipschitz}, \texttt{excursion\_continuous} & Sampled excursion has the factor-of-two error bound and is continuous in continuous samples.\\
+\texttt{sampled\_crossover}, \texttt{duhamel\_bound} & Opposite exact endpoints imply a zero given continuous sampled traces; the Duhamel estimate assumes the integral representation and an integrand bound.\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\texttt{PairMotionWork.lean} checks the time-dependent frame product
+rule, the donor-phase factorization and Peierls bond derivative, and
+the differential and integrated work identities given the stated
+density evolution and current normalization. \texttt{PairMotionBounds.lean}
+checks the one-axis interpolation pad from a second-derivative bound
+and its two-axis composition for Eq.~\eqref{eq:s-edge}. The
+interaction-frame Duhamel identity is also checked given the
+propagator differential equations and integrability. This does
+not certify the existence or numerical values of the propagators,
+the floating-point gaps, or the contrast signs.
+
+\texttt{PairMotionAdiabaticGroup.lean} checks parts of the projected
+evolution and forcing estimates, the contact-frame bound, and sufficient
+acceptance arithmetic. \texttt{PairMotionCertificateComposition.lean}
+checks step-error accumulation, its checkpoint splitting, the transfer
+from the reduced packet gate to the native probability cap, and the
+retained sign and crossover implications under stated hypotheses.
+It does not verify the stored enclosures, checkpoint I/O, or the
+continuity of the physical model from first principles.
+\texttt{PairMotionEndpointDynamics.lean} checks the free-evolution
+factorization (the entrywise product rule), both exact marginal
+identities, the trace-norm estimate under the stated norm and trace-ideal
+hypotheses, and the fixed-preparation Duhamel bound and score-continuity
+inputs. It does not formalize the trace-ideal inequalities themselves, the
+interval implementation, or the physical Hamiltonian.
+
+The crossover of the main text is an established result: the certified
+endpoint signs (Secs.~\ref{sec:s-retained}
+and~\ref{sec:s-quenched-endpoint}) together with the analytical
+continuity argument give an interior zero for each source. Lean checks
+the implication from opposite exact endpoint signs and continuous sampled
+traces to that zero (\texttt{sampled\_crossover}); it does not construct
+or verify the physical evolution or the numerical enclosures, and the
+theorem gives no uniqueness, location or common-root claim. An author-side
+rebuild of the ten \texttt{PairMotion} modules audited 67 declarations
+against the pinned dependencies; the receipt lists each declaration
+and its axioms. The independent production-certificate review read
+the Lean statements but did not rebuild them.
+
+\end{document}

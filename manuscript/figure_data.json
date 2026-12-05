@@ -1,0 +1,321 @@
+{
+  "schema": 1,
+  "sources_sha256": {
+    "two_particle/square_benchmark.sha256": "20d8ca71019f9945e3e4d1051897ff38f73fd88dd7f03f9713da03b5b004b0ba",
+    "two_particle/triangular_benchmark.sha256": "c16698f4b01505dda0448ebe270fad5571e9ba87cdb392de65371fa08e59f090",
+    "two_particle/molecular_pair_preflight.sha256": "ce558f2df83d9542d2a27df4621cd40a89bb7c70c216ec641adb8a4c8e4d711a",
+    "two_particle/molecular_pair_spectrum.sha256": "3c99330d718b503233a124f0c8401d88a0864892e4d6460cfbc2ef4b87ed9b27",
+    "two_particle/molecular_pair_field_preflight.sha256": "49d04b690ae176b1092f7a509d69e2eda3587251e72678f3135f0140f5dd9079",
+    "two_particle/molecular_pair_short_arc.sha256": "12966fab634a34c016e8cc6651fb31056c69e8b2e927f21d4c520e6e3a801299",
+    "two_particle/molecular_pair_propagation_qualification.sha256": "82e709738601ce1e24fce15e2d20f634609b0165c701f920fdb31682570bb0d8",
+    "two_particle/molecular_pair_nominal_qualification.sha256": "d2fdc8faf277a97407613397e426a21b5d4dd625bc5cb98182e6ade3f3adf2c2",
+    "two_particle/molecular_pair_raw_reversal.sha256": "57f90957a12f7e6fd69dac7688cd125ba5ceb3a90cc213fffece9ed2b8f9d113",
+    "two_particle/molecular_pair_matched_reversal.sha256": "6e4181edc24b8185a8b3cb9fcdbb1c236ac4340dade5e76c42293bf85decb953",
+    "two_particle/molecular_pair_quench_preparation.sha256": "4bd8a27583910bacc553643ca031af199e59772227b266ce9ce9aeff1d3db536",
+    "two_particle/molecular_pair_quench_validation.sha256": "7d24b5caf0427ddc715bbcafe151d22612b73db571a326fda17bf5ce0fd2e5d8",
+    "two_particle/molecular_pair_quench_production_registration.sha256": "d31e38f31a040d1bc06df6399b1f03834a599bbbf772c7fa1a0ace78f9066b80",
+    "two_particle/molecular_pair_quench_production_recovery.sha256": "37eef92b93426bc953378f0979333e1cde5aee7c7509efe58de757a9ef244632",
+    "two_particle/molecular_pair_quench_production.sha256": "72d64fec0f8a161ef6092d477cee94567b478d373a9e0861c230bb691a00c6b6",
+    "data/molecular_pair_dynamics/preflight/SHA256SUMS": "f5d721ad8c500db342a1b31ff88d45e9b06a2dbd23edf5ad14de67d20f0fdf78",
+    "data/molecular_pair_dynamics/zero_field/SHA256SUMS": "0ccf47d350bdeca3d4cdcb8deb7416cb338450e75f8e97cecbf35994d20f175d",
+    "data/molecular_pair_dynamics/field_preflight/SHA256SUMS": "ad028bc14797ffdd6438ab0727c56af6e097b7e3d4d7ba237224597b08536e94",
+    "data/molecular_pair_dynamics/field_preflight_initial_units/SHA256SUMS": "400edca0cfa2ec04d366c37779e1da3666724854bd1cbf6d9886122aee1aecfe",
+    "data/molecular_pair_dynamics/short_arc/packet_registration/SHA256SUMS": "bcd5e981bfef2f32a1050820240e016aa94899191e5a31040bdf5fa69021729b",
+    "data/molecular_pair_dynamics/short_arc/evolution/SHA256SUMS": "83fe9d8ab1918172b1323a3fdaf093b518582f814562a271398679c25b97666d",
+    "data/molecular_pair_dynamics/short_arc/propagation_qualification/SHA256SUMS": "a97410faf860f679af48b430f703b6cc3ae8b2c1f9a47761b0c8a57dbe7f8dcb",
+    "data/molecular_pair_dynamics/short_arc/nominal_qualification/SHA256SUMS": "b8840ddc4bafd2ce4eb1277331bca05acab9c9d0f6b536a7ca8aec19c175edcc",
+    "data/molecular_pair_dynamics/short_arc/raw_reversal/SHA256SUMS": "02703e01673a6c1369359647513d3244a0ad4122351ab03d09a6ecf784c177ae",
+    "data/molecular_pair_dynamics/short_arc/matched_reversal/SHA256SUMS": "1415058321d698ee11296acb5b3e87963ea68449b3d3ad4cd6be032401153369",
+    "data/molecular_pair_dynamics/short_arc/quench_validation/preparation/SHA256SUMS": "25a784006b2f19d02f508f8a395e7ccb4d81ca0c603d720571a809c7147e1032",
+    "data/molecular_pair_dynamics/short_arc/quench_validation/finite_time/SHA256SUMS": "3d5812283ae0b4bef9eef500faee7eea3b7ffb40434041637a70f1e028fcb9cb",
+    "data/molecular_pair_dynamics/short_arc/quench_production/SHA256SUMS": "f1219ae1d79b0244bd4fc6b8f559bd1e426c80e0064e864b44c8e775d6ddd28b",
+    "data/molecular_pair_dynamics/short_arc/quench_production_startup_interruption/SHA256SUMS": "7e837edf7334cbedc27af207c3f5e092f68de4e996d7fede6f532fae7dea08a2",
+    "data/two_particle_bloch/SHA256SUMS": "78bebf62cdac6dfdfc81c0adb14ab209f87c6594ca9f2d22829dde18548b9c62",
+    "data/triangular_pair_dynamics/preflight/SHA256SUMS": "291002b06ab462611cbc3c9f034773e8d7cc56e8ff1d8d76da263c58f30c6136",
+    "data/triangular_pair_dynamics/eta_-1/SHA256SUMS": "3a5f0cc8d86837144c41d66d858a80a0063ade15fa968188fb67e49b36d7d527",
+    "data/triangular_pair_dynamics/eta_0/SHA256SUMS": "2c5807c0df1c956fadbd8615c359cd2cabab07fe667e882d6a6007f5b8090b0e",
+    "data/triangular_pair_dynamics/eta_0.5/SHA256SUMS": "f7c5360b1594353b4f7dc6adedcaec4060699e94d57a4314058053504a519b7b",
+    "data/triangular_pair_dynamics/eta_1/SHA256SUMS": "f4131da6532593e8f89a371cc66c8a2970dd74ef7cb8bfcaa7e5f3cf087f20b2",
+    "data/triangular_pair_dynamics/eta_-1_extension/SHA256SUMS": "65c5da2e565ece5d87832985f6d5d8e64a2801b901b588e2437d3c8c9e15bfca",
+    "data/triangular_pair_dynamics/eta_1_extension/SHA256SUMS": "9aed13e4db736babc5c30d063dddfced111c9faa7e6bc5fe392147a13f405703"
+  },
+  "arms": [
+    "nominal",
+    "raw",
+    "matched"
+  ],
+  "fields_meV": [
+    "0.10",
+    "0.20"
+  ],
+  "directions": [
+    "a",
+    "c",
+    "diagonal"
+  ],
+  "loop_products": [
+    {
+      "vertices": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          2,
+          0,
+          0
+        ]
+      ],
+      "family": [
+        "b1",
+        "long",
+        "short"
+      ],
+      "product_eV3": [
+        0.0011753506428645178,
+        0.0011753506428645178
+      ]
+    },
+    {
+      "vertices": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          -1
+        ]
+      ],
+      "family": [
+        "b2",
+        "long",
+        "short"
+      ],
+      "product_eV3": [
+        0.00045547083823073827,
+        -0.00045547083823073827
+      ]
+    },
+    {
+      "vertices": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          2,
+          0,
+          0
+        ]
+      ],
+      "family": [
+        "b2",
+        "long",
+        "short"
+      ],
+      "product_eV3": [
+        0.00045547083823073827,
+        -0.00045547083823073827
+      ]
+    },
+    {
+      "vertices": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          3,
+          -1,
+          0
+        ]
+      ],
+      "family": [
+        "b2",
+        "long",
+        "short"
+      ],
+      "product_eV3": [
+        0.0004554708382307383,
+        -0.0004554708382307383
+      ]
+    },
+    {
+      "vertices": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          3,
+          -1,
+          0
+        ]
+      ],
+      "family": [
+        "b1",
+        "long",
+        "short"
+      ],
+      "product_eV3": [
+        0.0011753506428645176,
+        0.0011753506428645176
+      ]
+    },
+    {
+      "vertices": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          0
+        ]
+      ],
+      "family": [
+        "b1",
+        "long",
+        "short"
+      ],
+      "product_eV3": [
+        0.0011753506428645178,
+        0.0011753506428645178
+      ]
+    },
+    {
+      "vertices": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          -1,
+          1
+        ],
+        [
+          3,
+          -1,
+          0
+        ]
+      ],
+      "family": [
+        "b2",
+        "long",
+        "short"
+      ],
+      "product_eV3": [
+        0.0004554708382307383,
+        -0.0004554708382307383
+      ]
+    },
+    {
+      "vertices": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          -1,
+          1
+        ],
+        [
+          3,
+          -1,
+          1
+        ]
+      ],
+      "family": [
+        "b1",
+        "long",
+        "short"
+      ],
+      "product_eV3": [
+        0.0011753506428645176,
+        0.0011753506428645176
+      ]
+    }
+  ],
+  "bandwidth_scale": 1.2853363301786673,
+  "single_electron_W_eV": 1.18059782,
+  "raw_single_electron_W_eV": 0.9185127598749907,
+  "axes": {
+    "traces": [
+      "arm",
+      "field",
+      "direction",
+      "time"
+    ],
+    "forecast": [
+      "arm",
+      "direction",
+      "time"
+    ],
+    "spectra": [
+      "arm",
+      "path node",
+      "rank"
+    ],
+    "arc_energies": [
+      "arm",
+      "direction",
+      "arc node"
+    ],
+    "amplitude_and_trace_allowance": [
+      "interaction (U,0)",
+      "arm",
+      "field",
+      "direction"
+    ],
+    "contrast_and_allowance": [
+      "comparison (raw,matched)",
+      "field",
+      "direction",
+      "quantity (U,0,I)"
+    ]
+  },
+  "data_sha256": "b0b9542131ab74a9c09ad342a143412225d19dd4c06c0321dc08794664862edb"
+}

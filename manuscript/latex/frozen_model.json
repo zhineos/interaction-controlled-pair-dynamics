@@ -1,0 +1,1043 @@
+{
+  "schema": 1,
+  "model": {
+    "nominal": {
+      "a": {
+        "group_preflight_passed": true,
+        "derivative_error_eV": 2.7009117191278195e-11,
+        "mesh_energy_error_eV": 9.325873406851315e-14,
+        "mesh_projected_operator_error_eV": 7.388482840914956e-13,
+        "mesh_group_coupling_error_eV": 6.106226635438361e-15,
+        "min_mesh_projector_overlap_squared": 0.9999999999905418,
+        "min_neighbor_overlap_squared": {
+          "32": 0.9999996992161015,
+          "64": 0.9999996992161087
+        },
+        "min_neighbor_overlap_squared_coarse": {
+          "32": 0.9999987968680932,
+          "64": 0.9999987968680946
+        },
+        "sewn_overlap_squared": {
+          "32": 0.9999999999998919,
+          "64": 0.9999999999998648
+        },
+        "rank1_gap_lipschitz_allowance_eV": 0.007362973667506792,
+        "certified_continuum_bound_eV": 1.0170652280302506,
+        "arcs": {
+          "short": {
+            "single_band_centerline_passed": true,
+            "minimum_rank1_gap_eV": 0.030029464749566248,
+            "minimum_rank1_gap_s": 0.125,
+            "rank1_gap_guarded_eV": 0.02266649108187294,
+            "ranked_lowest_energy_range_eV": 0.000858219347093403,
+            "out_of_group_coupling_max_eV": 0.7518255816915623,
+            "group_F_scale_eV_not_registered": 0.21612270343484877,
+            "velocity_integral_and_mesh_error_eV_A": 4.903702357367257e-11,
+            "endpoint_longitudinal_times_F_eV_A": -0.0055291639655839575,
+            "peak_to_peak_times_F_eV_A": 0.0055291639655839575,
+            "endpoint_transverse_dispersion_times_F_eV_A": -2.2951090901238732e-17,
+            "rank1_to_other_bound_coupling_max_eV": 0.0639061330224585,
+            "rank1_F_scale_eV_not_registered": 0.0012628330094598323
+          },
+          "full": {
+            "single_band_centerline_passed": false,
+            "minimum_rank1_gap_eV": 8.881784197001252e-16,
+            "minimum_rank1_gap_s": 0.5,
+            "rank1_gap_guarded_eV": -0.007362973667692421,
+            "ranked_lowest_energy_range_eV": 0.01305495094312148,
+            "out_of_group_coupling_max_eV": 0.7518255816915683,
+            "group_F_scale_eV_not_registered": 0.21612270343484705
+          }
+        },
+        "initial_units_short_error_eV_A": 0.004649170189604208
+      },
+      "c": {
+        "group_preflight_passed": true,
+        "derivative_error_eV": 3.637224554028683e-11,
+        "mesh_energy_error_eV": 9.281464485866309e-14,
+        "mesh_projected_operator_error_eV": 1.3530149274589831e-12,
+        "mesh_group_coupling_error_eV": 7.327471962526033e-15,
+        "min_mesh_projector_overlap_squared": 0.9999999999943809,
+        "min_neighbor_overlap_squared": {
+          "32": 0.9999990059988587,
+          "64": 0.9999990059988716
+        },
+        "min_neighbor_overlap_squared_coarse": {
+          "32": 0.9999960240585654,
+          "64": 0.9999960240585714
+        },
+        "sewn_overlap_squared": {
+          "32": 0.9999999999999021,
+          "64": 0.999999999999905
+        },
+        "rank1_gap_lipschitz_allowance_eV": 0.00888754265557031,
+        "certified_continuum_bound_eV": 1.0170652280302506,
+        "arcs": {
+          "short": {
+            "single_band_centerline_passed": true,
+            "minimum_rank1_gap_eV": 0.029795426072752207,
+            "minimum_rank1_gap_s": 0.125,
+            "rank1_gap_guarded_eV": 0.020907883416996266,
+            "ranked_lowest_energy_range_eV": 0.004203522989742581,
+            "out_of_group_coupling_max_eV": 1.2079598242489276,
+            "group_F_scale_eV_not_registered": 0.13451322963301976,
+            "velocity_integral_and_mesh_error_eV_A": 1.699260027826499e-09,
+            "endpoint_longitudinal_times_F_eV_A": -0.017688634916986266,
+            "peak_to_peak_times_F_eV_A": 0.017688634916986266,
+            "endpoint_transverse_dispersion_times_F_eV_A": 1.992119390573025e-17,
+            "rank1_to_other_bound_coupling_max_eV": 0.09612806223163087,
+            "rank1_F_scale_eV_not_registered": 0.0007143150966778154
+          },
+          "full": {
+            "single_band_centerline_passed": false,
+            "minimum_rank1_gap_eV": 3.1086244689504383e-15,
+            "minimum_rank1_gap_s": 0.5,
+            "rank1_gap_guarded_eV": -0.00888754265575283,
+            "ranked_lowest_energy_range_eV": 0.03736891472442849,
+            "out_of_group_coupling_max_eV": 1.21002397567298,
+            "group_F_scale_eV_not_registered": 0.13428376668015019
+          }
+        },
+        "initial_units_short_error_eV_A": 0.014873401235635927
+      },
+      "diagonal": {
+        "group_preflight_passed": true,
+        "derivative_error_eV": 5.399347616965758e-11,
+        "mesh_energy_error_eV": 9.192646643896296e-14,
+        "mesh_projected_operator_error_eV": 3.0766044957572515e-12,
+        "mesh_group_coupling_error_eV": 5.121680857200772e-12,
+        "min_mesh_projector_overlap_squared": 0.9999999999853435,
+        "min_neighbor_overlap_squared": {
+          "32": 0.9999985366103761,
+          "64": 0.9999985366078066
+        },
+        "min_neighbor_overlap_squared_coarse": {
+          "32": 0.9999941465288427,
+          "64": 0.9999941465257094
+        },
+        "sewn_overlap_squared": {
+          "32": 0.9999999999998841,
+          "64": 0.999999999999887
+        },
+        "rank1_gap_lipschitz_allowance_eV": 0.00888754265557031,
+        "certified_continuum_bound_eV": 1.0170652280302506,
+        "arcs": {
+          "short": {
+            "single_band_centerline_passed": true,
+            "minimum_rank1_gap_eV": 0.027270895497497616,
+            "minimum_rank1_gap_s": 0.125,
+            "rank1_gap_guarded_eV": 0.01838335284174345,
+            "ranked_lowest_energy_range_eV": 0.004991025696264195,
+            "out_of_group_coupling_max_eV": 1.4225015985469163,
+            "group_F_scale_eV_not_registered": 0.11422593647180294,
+            "velocity_integral_and_mesh_error_eV_A": 2.147929176786001e-09,
+            "endpoint_longitudinal_times_F_eV_A": -0.017583964857077975,
+            "peak_to_peak_times_F_eV_A": 0.017583964857077975,
+            "endpoint_transverse_dispersion_times_F_eV_A": -0.005156191210331827,
+            "rank1_to_other_bound_coupling_max_eV": 0.11578366342620118,
+            "rank1_F_scale_eV_not_registered": 0.00045848173217630115
+          },
+          "full": {
+            "single_band_centerline_passed": false,
+            "minimum_rank1_gap_eV": 0.0,
+            "minimum_rank1_gap_s": 0.5,
+            "rank1_gap_guarded_eV": -0.008887542655754163,
+            "ranked_lowest_energy_range_eV": 0.037885017382891295,
+            "out_of_group_coupling_max_eV": 1.4225015985469267,
+            "group_F_scale_eV_not_registered": 0.1142259364718021
+          }
+        },
+        "initial_units_short_error_eV_A": 0.014785389930552253
+      }
+    },
+    "raw": {
+      "a": {
+        "group_preflight_passed": true,
+        "derivative_error_eV": 4.154444390281089e-11,
+        "mesh_energy_error_eV": 6.261657858885883e-14,
+        "mesh_projected_operator_error_eV": 7.101128734327591e-13,
+        "mesh_group_coupling_error_eV": 5.218048215738236e-15,
+        "min_mesh_projector_overlap_squared": 0.99999999999085,
+        "min_neighbor_overlap_squared": {
+          "32": 0.9999997178270216,
+          "64": 0.9999997178270231
+        },
+        "min_neighbor_overlap_squared_coarse": {
+          "32": 0.9999988713107605,
+          "64": 0.9999988713107596
+        },
+        "sewn_overlap_squared": {
+          "32": 0.9999999999998861,
+          "64": 0.9999999999997213
+        },
+        "rank1_gap_lipschitz_allowance_eV": 0.007362973667506792,
+        "certified_continuum_bound_eV": 1.393287940996129,
+        "arcs": {
+          "short": {
+            "single_band_centerline_passed": true,
+            "minimum_rank1_gap_eV": 0.02911210060792868,
+            "minimum_rank1_gap_s": 0.125,
+            "rank1_gap_guarded_eV": 0.021749126940296657,
+            "ranked_lowest_energy_range_eV": 0.0009099897978428473,
+            "out_of_group_coupling_max_eV": 0.7296383350802255,
+            "group_F_scale_eV_not_registered": 0.4179208031777036,
+            "velocity_integral_and_mesh_error_eV_A": 9.29703978733154e-11,
+            "endpoint_longitudinal_times_F_eV_A": -0.005862700271582328,
+            "peak_to_peak_times_F_eV_A": 0.005862700271582328,
+            "endpoint_transverse_dispersion_times_F_eV_A": -1.1526765575818691e-17,
+            "rank1_to_other_bound_coupling_max_eV": 0.06450029438879021,
+            "rank1_F_scale_eV_not_registered": 0.0011519717696287623
+          },
+          "full": {
+            "single_band_centerline_passed": false,
+            "minimum_rank1_gap_eV": 1.3322676295501878e-15,
+            "minimum_rank1_gap_s": 0.5,
+            "rank1_gap_guarded_eV": -0.007362973667630693,
+            "ranked_lowest_energy_range_eV": 0.013366122784802315,
+            "out_of_group_coupling_max_eV": 0.7296383350802281,
+            "group_F_scale_eV_not_registered": 0.4179208031777021
+          }
+        },
+        "initial_units_short_error_eV_A": 0.004929622543688704
+      },
+      "c": {
+        "group_preflight_passed": true,
+        "derivative_error_eV": 5.029851924546765e-11,
+        "mesh_energy_error_eV": 8.748557434046234e-14,
+        "mesh_projected_operator_error_eV": 9.266772630083173e-13,
+        "mesh_group_coupling_error_eV": 6.439293542825908e-15,
+        "min_mesh_projector_overlap_squared": 0.9999999999943077,
+        "min_neighbor_overlap_squared": {
+          "32": 0.9999990554325829,
+          "64": 0.9999990554325885
+        },
+        "min_neighbor_overlap_squared_coarse": {
+          "32": 0.9999962218347066,
+          "64": 0.9999962218347084
+        },
+        "sewn_overlap_squared": {
+          "32": 0.9999999999999478,
+          "64": 0.999999999999897
+        },
+        "rank1_gap_lipschitz_allowance_eV": 0.00888754265557031,
+        "certified_continuum_bound_eV": 1.393287940996129,
+        "arcs": {
+          "short": {
+            "single_band_centerline_passed": true,
+            "minimum_rank1_gap_eV": 0.02906937765640194,
+            "minimum_rank1_gap_s": 0.125,
+            "rank1_gap_guarded_eV": 0.020181835000656657,
+            "ranked_lowest_energy_range_eV": 0.0037046434438487985,
+            "out_of_group_coupling_max_eV": 1.216688722397649,
+            "group_F_scale_eV_not_registered": 0.2506237079481287,
+            "velocity_integral_and_mesh_error_eV_A": 1.5348584565447578e-09,
+            "endpoint_longitudinal_times_F_eV_A": -0.015589324843887937,
+            "peak_to_peak_times_F_eV_A": 0.015589324843887937,
+            "endpoint_transverse_dispersion_times_F_eV_A": 1.5416939776578308e-17,
+            "rank1_to_other_bound_coupling_max_eV": 0.10052001424850017,
+            "rank1_F_scale_eV_not_registered": 0.0006364856812888039
+          },
+          "full": {
+            "single_band_centerline_passed": false,
+            "minimum_rank1_gap_eV": 5.773159728050814e-15,
+            "minimum_rank1_gap_s": 0.5,
+            "rank1_gap_guarded_eV": -0.008887542655739508,
+            "ranked_lowest_energy_range_eV": 0.03366686238417671,
+            "out_of_group_coupling_max_eV": 1.2166887223976497,
+            "group_F_scale_eV_not_registered": 0.2506237079481286
+          }
+        },
+        "initial_units_short_error_eV_A": 0.013108206735366107
+      },
+      "diagonal": {
+        "group_preflight_passed": true,
+        "derivative_error_eV": 6.869599358733153e-11,
+        "mesh_energy_error_eV": 8.038014698286133e-14,
+        "mesh_projected_operator_error_eV": 2.0068293265169707e-12,
+        "mesh_group_coupling_error_eV": 4.140465748037059e-12,
+        "min_mesh_projector_overlap_squared": 0.9999999999870117,
+        "min_neighbor_overlap_squared": {
+          "32": 0.9999985556174575,
+          "64": 0.999998555616936
+        },
+        "min_neighbor_overlap_squared_coarse": {
+          "32": 0.9999942225854692,
+          "64": 0.9999942225857401
+        },
+        "sewn_overlap_squared": {
+          "32": 0.9999999999998757,
+          "64": 0.9999999999998819
+        },
+        "rank1_gap_lipschitz_allowance_eV": 0.00888754265557031,
+        "certified_continuum_bound_eV": 1.393287940996129,
+        "arcs": {
+          "short": {
+            "single_band_centerline_passed": true,
+            "minimum_rank1_gap_eV": 0.026695564880447886,
+            "minimum_rank1_gap_s": 0.125,
+            "rank1_gap_guarded_eV": 0.017808022224716814,
+            "ranked_lowest_energy_range_eV": 0.004548987301971064,
+            "out_of_group_coupling_max_eV": 1.4186978350685964,
+            "group_F_scale_eV_not_registered": 0.21493726957807496,
+            "velocity_integral_and_mesh_error_eV_A": 2.0442094869498235e-09,
+            "endpoint_longitudinal_times_F_eV_A": -0.016026612107612553,
+            "peak_to_peak_times_F_eV_A": 0.016026612107612553,
+            "endpoint_transverse_dispersion_times_F_eV_A": -0.0037196690896367994,
+            "rank1_to_other_bound_coupling_max_eV": 0.12070696780627928,
+            "rank1_F_scale_eV_not_registered": 0.00041268521936468303
+          },
+          "full": {
+            "single_band_centerline_passed": false,
+            "minimum_rank1_gap_eV": 2.220446049250313e-15,
+            "minimum_rank1_gap_s": 0.5,
+            "rank1_gap_guarded_eV": -0.00888754265572885,
+            "ranked_lowest_energy_range_eV": 0.0338554886700968,
+            "out_of_group_coupling_max_eV": 1.4186978350685964,
+            "group_F_scale_eV_not_registered": 0.21493726957807496
+          }
+        },
+        "initial_units_short_error_eV_A": 0.013475897569254096
+      }
+    },
+    "matched": {
+      "a": {
+        "group_preflight_passed": true,
+        "derivative_error_eV": 6.061703509350758e-11,
+        "mesh_energy_error_eV": 9.992007221626409e-14,
+        "mesh_projected_operator_error_eV": 9.711658035692894e-13,
+        "mesh_group_coupling_error_eV": 6.328271240363392e-15,
+        "min_mesh_projector_overlap_squared": 0.9999999999937039,
+        "min_neighbor_overlap_squared": {
+          "32": 0.9999995185725128,
+          "64": 0.9999995185725157
+        },
+        "min_neighbor_overlap_squared_coarse": {
+          "32": 0.9999980742987633,
+          "64": 0.99999807429877
+        },
+        "sewn_overlap_squared": {
+          "32": 0.9999999999999358,
+          "64": 0.999999999999978
+        },
+        "rank1_gap_lipschitz_allowance_eV": 0.009463897552995345,
+        "certified_continuum_bound_eV": 1.1171087102106863,
+        "arcs": {
+          "short": {
+            "single_band_centerline_passed": true,
+            "minimum_rank1_gap_eV": 0.04821351368509763,
+            "minimum_rank1_gap_s": 0.125,
+            "rank1_gap_guarded_eV": 0.03874961613190245,
+            "ranked_lowest_energy_range_eV": 0.0015207345389884885,
+            "out_of_group_coupling_max_eV": 0.9289326013137489,
+            "group_F_scale_eV_not_registered": 0.21102142344742894,
+            "velocity_integral_and_mesh_error_eV_A": 1.6453511469949333e-10,
+            "endpoint_longitudinal_times_F_eV_A": -0.009797484340887236,
+            "peak_to_peak_times_F_eV_A": 0.009797484340887236,
+            "endpoint_transverse_dispersion_times_F_eV_A": -7.463206021675029e-19,
+            "rank1_to_other_bound_coupling_max_eV": 0.10001994975141955,
+            "rank1_F_scale_eV_not_registered": 0.002358131687433323
+          },
+          "full": {
+            "single_band_centerline_passed": false,
+            "minimum_rank1_gap_eV": 0.0,
+            "minimum_rank1_gap_s": 0.5,
+            "rank1_gap_guarded_eV": -0.009463897553195185,
+            "ranked_lowest_energy_range_eV": 0.022231927946794183,
+            "out_of_group_coupling_max_eV": 0.9289326013137489,
+            "group_F_scale_eV_not_registered": 0.21102142344742894
+          }
+        },
+        "initial_units_short_error_eV_A": 0.00823816627849905
+      },
+      "c": {
+        "group_preflight_passed": true,
+        "derivative_error_eV": 4.3900687692067627e-11,
+        "mesh_energy_error_eV": 8.171241461241152e-14,
+        "mesh_projected_operator_error_eV": 6.944480943447411e-13,
+        "mesh_group_coupling_error_eV": 8.881784197001252e-15,
+        "min_mesh_projector_overlap_squared": 0.9999999999929114,
+        "min_neighbor_overlap_squared": {
+          "32": 0.999998347457944,
+          "64": 0.9999983474579542
+        },
+        "min_neighbor_overlap_squared_coarse": {
+          "32": 0.9999933900735927,
+          "64": 0.9999933900735956
+        },
+        "sewn_overlap_squared": {
+          "32": 0.9999999999999065,
+          "64": 0.9999999999999587
+        },
+        "rank1_gap_lipschitz_allowance_eV": 0.01142348146121711,
+        "certified_continuum_bound_eV": 1.1171087102106863,
+        "arcs": {
+          "short": {
+            "single_band_centerline_passed": true,
+            "minimum_rank1_gap_eV": 0.04813637794612102,
+            "minimum_rank1_gap_s": 0.125,
+            "rank1_gap_guarded_eV": 0.036712896484740486,
+            "ranked_lowest_energy_range_eV": 0.006163535753491267,
+            "out_of_group_coupling_max_eV": 1.5694558887781689,
+            "group_F_scale_eV_not_registered": 0.12489977017994225,
+            "velocity_integral_and_mesh_error_eV_A": 2.689749476919329e-09,
+            "endpoint_longitudinal_times_F_eV_A": -0.025936466627478928,
+            "peak_to_peak_times_F_eV_A": 0.025936466627478928,
+            "endpoint_transverse_dispersion_times_F_eV_A": 6.923960884470077e-18,
+            "rank1_to_other_bound_coupling_max_eV": 0.16394576259721722,
+            "rank1_F_scale_eV_not_registered": 0.0012913886953974465
+          },
+          "full": {
+            "single_band_centerline_passed": false,
+            "minimum_rank1_gap_eV": 3.552713678800501e-15,
+            "minimum_rank1_gap_s": 0.5,
+            "rank1_gap_guarded_eV": -0.011423481461376983,
+            "ranked_lowest_energy_range_eV": 0.05556987904478161,
+            "out_of_group_coupling_max_eV": 1.5694558887781689,
+            "group_F_scale_eV_not_registered": 0.12489977017994225
+          }
+        },
+        "initial_units_short_error_eV_A": 0.02180854975701514
+      },
+      "diagonal": {
+        "group_preflight_passed": true,
+        "derivative_error_eV": 8.183693031221078e-11,
+        "mesh_energy_error_eV": 7.904787935331115e-14,
+        "mesh_projected_operator_error_eV": 5.011674798914932e-12,
+        "mesh_group_coupling_error_eV": 7.263967205517474e-12,
+        "min_mesh_projector_overlap_squared": 0.9999999999874445,
+        "min_neighbor_overlap_squared": {
+          "32": 0.9999975482257268,
+          "64": 0.9999975482256507
+        },
+        "min_neighbor_overlap_squared_coarse": {
+          "32": 0.9999901931659241,
+          "64": 0.9999901931664672
+        },
+        "sewn_overlap_squared": {
+          "32": 0.9999999999998821,
+          "64": 0.9999999999999114
+        },
+        "rank1_gap_lipschitz_allowance_eV": 0.01142348146121711,
+        "certified_continuum_bound_eV": 1.1171087102106863,
+        "arcs": {
+          "short": {
+            "single_band_centerline_passed": true,
+            "minimum_rank1_gap_eV": 0.04420783765009295,
+            "minimum_rank1_gap_s": 0.125,
+            "rank1_gap_guarded_eV": 0.03278435618871774,
+            "ranked_lowest_energy_range_eV": 0.007576674890713786,
+            "out_of_group_coupling_max_eV": 1.8237619265145182,
+            "group_F_scale_eV_not_registered": 0.107483700019214,
+            "velocity_integral_and_mesh_error_eV_A": 3.504757329418997e-09,
+            "endpoint_longitudinal_times_F_eV_A": -0.026693508132313973,
+            "peak_to_peak_times_F_eV_A": 0.026693508132313973,
+            "endpoint_transverse_dispersion_times_F_eV_A": -0.006149630052636355,
+            "rank1_to_other_bound_coupling_max_eV": 0.19413784823385086,
+            "rank1_F_scale_eV_not_registered": 0.0008696469623868829
+          },
+          "full": {
+            "single_band_centerline_passed": false,
+            "minimum_rank1_gap_eV": 3.9968028886505635e-15,
+            "minimum_rank1_gap_s": 0.5,
+            "rank1_gap_guarded_eV": -0.01142348146137121,
+            "ranked_lowest_energy_range_eV": 0.05602344744469079,
+            "out_of_group_coupling_max_eV": 1.8237619265145257,
+            "group_F_scale_eV_not_registered": 0.10748370001921356
+          }
+        },
+        "initial_units_short_error_eV_A": 0.022445104363823923
+      }
+    }
+  },
+  "axes_A": {
+    "a": 12.8852,
+    "c": 8.4161
+  },
+  "angle_a_c_deg": 90,
+  "tau_fractional_ac": [
+    [
+      0.61188625,
+      0.34207125
+    ],
+    [
+      0.38811375000000004,
+      0.65792875
+    ],
+    [
+      0.8881137499999999,
+      -0.15792875
+    ],
+    [
+      1.11188625,
+      0.15792875
+    ]
+  ],
+  "orbital_indices": "0 through 3",
+  "convention": "H[(0,i),(R,j)] = h_R[i,j]; omitted entries are zero",
+  "W_nominal_eV": 1.18059782,
+  "U_eV": 2.36119564,
+  "hoppings": [
+    {
+      "R": [
+        0,
+        -1
+      ],
+      "i": 0,
+      "j": 1,
+      "orbit": "b2",
+      "h_eV": {
+        "nominal": -0.10631955,
+        "raw": 0.10631955,
+        "matched": 0.13665638022324733
+      }
+    },
+    {
+      "R": [
+        0,
+        0
+      ],
+      "i": 0,
+      "j": 1,
+      "orbit": "b1",
+      "h_eV": {
+        "nominal": -0.2743595,
+        "raw": -0.2743595,
+        "matched": -0.3526442328796541
+      }
+    },
+    {
+      "R": [
+        0,
+        0
+      ],
+      "i": 0,
+      "j": 2,
+      "orbit": "short",
+      "h_eV": {
+        "nominal": -0.10480993,
+        "raw": -0.10480993,
+        "matched": -0.134716010792483
+      }
+    },
+    {
+      "R": [
+        0,
+        1
+      ],
+      "i": 0,
+      "j": 2,
+      "orbit": "short",
+      "h_eV": {
+        "nominal": -0.10480993,
+        "raw": -0.10480993,
+        "matched": -0.134716010792483
+      }
+    },
+    {
+      "R": [
+        -1,
+        0
+      ],
+      "i": 0,
+      "j": 3,
+      "orbit": "long",
+      "h_eV": {
+        "nominal": 0.0408738,
+        "raw": 0.0408738,
+        "matched": 0.05253658009245681
+      }
+    },
+    {
+      "R": [
+        0,
+        0
+      ],
+      "i": 0,
+      "j": 3,
+      "orbit": "long",
+      "h_eV": {
+        "nominal": 0.0408738,
+        "raw": 0.0408738,
+        "matched": 0.05253658009245681
+      }
+    },
+    {
+      "R": [
+        0,
+        0
+      ],
+      "i": 1,
+      "j": 0,
+      "orbit": "b1",
+      "h_eV": {
+        "nominal": -0.2743595,
+        "raw": -0.2743595,
+        "matched": -0.3526442328796541
+      }
+    },
+    {
+      "R": [
+        0,
+        1
+      ],
+      "i": 1,
+      "j": 0,
+      "orbit": "b2",
+      "h_eV": {
+        "nominal": -0.10631955,
+        "raw": 0.10631955,
+        "matched": 0.13665638022324733
+      }
+    },
+    {
+      "R": [
+        -1,
+        1
+      ],
+      "i": 1,
+      "j": 2,
+      "orbit": "long",
+      "h_eV": {
+        "nominal": 0.0408738,
+        "raw": 0.0408738,
+        "matched": 0.05253658009245681
+      }
+    },
+    {
+      "R": [
+        0,
+        1
+      ],
+      "i": 1,
+      "j": 2,
+      "orbit": "long",
+      "h_eV": {
+        "nominal": 0.0408738,
+        "raw": 0.0408738,
+        "matched": 0.05253658009245681
+      }
+    },
+    {
+      "R": [
+        -1,
+        0
+      ],
+      "i": 1,
+      "j": 3,
+      "orbit": "short",
+      "h_eV": {
+        "nominal": -0.10480993,
+        "raw": -0.10480993,
+        "matched": -0.134716010792483
+      }
+    },
+    {
+      "R": [
+        -1,
+        1
+      ],
+      "i": 1,
+      "j": 3,
+      "orbit": "short",
+      "h_eV": {
+        "nominal": -0.10480993,
+        "raw": -0.10480993,
+        "matched": -0.134716010792483
+      }
+    },
+    {
+      "R": [
+        0,
+        -1
+      ],
+      "i": 2,
+      "j": 0,
+      "orbit": "short",
+      "h_eV": {
+        "nominal": -0.10480993,
+        "raw": -0.10480993,
+        "matched": -0.134716010792483
+      }
+    },
+    {
+      "R": [
+        0,
+        0
+      ],
+      "i": 2,
+      "j": 0,
+      "orbit": "short",
+      "h_eV": {
+        "nominal": -0.10480993,
+        "raw": -0.10480993,
+        "matched": -0.134716010792483
+      }
+    },
+    {
+      "R": [
+        0,
+        -1
+      ],
+      "i": 2,
+      "j": 1,
+      "orbit": "long",
+      "h_eV": {
+        "nominal": 0.0408738,
+        "raw": 0.0408738,
+        "matched": 0.05253658009245681
+      }
+    },
+    {
+      "R": [
+        1,
+        -1
+      ],
+      "i": 2,
+      "j": 1,
+      "orbit": "long",
+      "h_eV": {
+        "nominal": 0.0408738,
+        "raw": 0.0408738,
+        "matched": 0.05253658009245681
+      }
+    },
+    {
+      "R": [
+        0,
+        -1
+      ],
+      "i": 2,
+      "j": 3,
+      "orbit": "b2",
+      "h_eV": {
+        "nominal": -0.10631955,
+        "raw": 0.10631955,
+        "matched": 0.13665638022324733
+      }
+    },
+    {
+      "R": [
+        0,
+        0
+      ],
+      "i": 2,
+      "j": 3,
+      "orbit": "b1",
+      "h_eV": {
+        "nominal": -0.2743595,
+        "raw": -0.2743595,
+        "matched": -0.3526442328796541
+      }
+    },
+    {
+      "R": [
+        0,
+        0
+      ],
+      "i": 3,
+      "j": 0,
+      "orbit": "long",
+      "h_eV": {
+        "nominal": 0.0408738,
+        "raw": 0.0408738,
+        "matched": 0.05253658009245681
+      }
+    },
+    {
+      "R": [
+        1,
+        0
+      ],
+      "i": 3,
+      "j": 0,
+      "orbit": "long",
+      "h_eV": {
+        "nominal": 0.0408738,
+        "raw": 0.0408738,
+        "matched": 0.05253658009245681
+      }
+    },
+    {
+      "R": [
+        1,
+        -1
+      ],
+      "i": 3,
+      "j": 1,
+      "orbit": "short",
+      "h_eV": {
+        "nominal": -0.10480993,
+        "raw": -0.10480993,
+        "matched": -0.134716010792483
+      }
+    },
+    {
+      "R": [
+        1,
+        0
+      ],
+      "i": 3,
+      "j": 1,
+      "orbit": "short",
+      "h_eV": {
+        "nominal": -0.10480993,
+        "raw": -0.10480993,
+        "matched": -0.134716010792483
+      }
+    },
+    {
+      "R": [
+        0,
+        0
+      ],
+      "i": 3,
+      "j": 2,
+      "orbit": "b1",
+      "h_eV": {
+        "nominal": -0.2743595,
+        "raw": -0.2743595,
+        "matched": -0.3526442328796541
+      }
+    },
+    {
+      "R": [
+        0,
+        1
+      ],
+      "i": 3,
+      "j": 2,
+      "orbit": "b2",
+      "h_eV": {
+        "nominal": -0.10631955,
+        "raw": 0.10631955,
+        "matched": 0.13665638022324733
+      }
+    }
+  ],
+  "triangles": [
+    {
+      "vertices": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          2,
+          0,
+          0
+        ]
+      ],
+      "family": [
+        "b1",
+        "long",
+        "short"
+      ],
+      "product_eV3": [
+        0.0011753506428645178,
+        0.0011753506428645178
+      ]
+    },
+    {
+      "vertices": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          -1
+        ]
+      ],
+      "family": [
+        "b2",
+        "long",
+        "short"
+      ],
+      "product_eV3": [
+        0.00045547083823073827,
+        -0.00045547083823073827
+      ]
+    },
+    {
+      "vertices": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          2,
+          0,
+          0
+        ]
+      ],
+      "family": [
+        "b2",
+        "long",
+        "short"
+      ],
+      "product_eV3": [
+        0.00045547083823073827,
+        -0.00045547083823073827
+      ]
+    },
+    {
+      "vertices": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          3,
+          -1,
+          0
+        ]
+      ],
+      "family": [
+        "b2",
+        "long",
+        "short"
+      ],
+      "product_eV3": [
+        0.0004554708382307383,
+        -0.0004554708382307383
+      ]
+    },
+    {
+      "vertices": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          3,
+          -1,
+          0
+        ]
+      ],
+      "family": [
+        "b1",
+        "long",
+        "short"
+      ],
+      "product_eV3": [
+        0.0011753506428645176,
+        0.0011753506428645176
+      ]
+    },
+    {
+      "vertices": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          0
+        ]
+      ],
+      "family": [
+        "b1",
+        "long",
+        "short"
+      ],
+      "product_eV3": [
+        0.0011753506428645178,
+        0.0011753506428645178
+      ]
+    },
+    {
+      "vertices": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          -1,
+          1
+        ],
+        [
+          3,
+          -1,
+          0
+        ]
+      ],
+      "family": [
+        "b2",
+        "long",
+        "short"
+      ],
+      "product_eV3": [
+        0.0004554708382307383,
+        -0.0004554708382307383
+      ]
+    },
+    {
+      "vertices": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          -1,
+          1
+        ],
+        [
+          3,
+          -1,
+          1
+        ]
+      ],
+      "family": [
+        "b1",
+        "long",
+        "short"
+      ],
+      "product_eV3": [
+        0.0011753506428645176,
+        0.0011753506428645176
+      ]
+    }
+  ]
+}

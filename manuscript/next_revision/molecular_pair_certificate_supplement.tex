@@ -1,0 +1,124 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs}
+\usepackage[margin=.83in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newcommand{\Pending}{\textit{unpopulated}}
+\newcommand{\Gated}{\textit{not activated}}
+\renewcommand{\thesection}{S\arabic{section}}
+\title{\bfseries Common-preparation certificate for sampled molecular-pair excursions\\[.4em]
+       \large Result-independent supplement template}
+\author{Prepared separately from the frozen manuscript}
+\date{28 November 2026}
+\begin{document}
+\maketitle
+\noindent\textbf{Status.} The numerical tables below are intentionally blank. This template does not declare a retained or quenched sign. Historical fixed-within-arm results and failed crossed-seam gates keep their original verdicts. The observable is the change in \emph{sampled excursion magnitude}, not a reversal of motion, current, conductivity or a material response.
+
+\section{Common-preparation spectral certificate}
+
+The frozen comparison uses the \(64^2\) relative grid, four packet fibers of weight \(1/4\), the \(c\) direction, \(F=0.20\) meV, \(U_0=2.36119564\) eV, and exactly \(s_j=j/2048\) for \(j=0,\ldots,256\). Let \(\alpha\in\{\mathrm{nom},\mathrm{raw}\}\) be the receiving hopping arm and \(\beta\) the source. In each fiber \(k\), the exact normalized lowest upper-group state of the source Hamiltonian at \(s=0,U_0\) defines \(\psi_{\beta,k}\). The two receivers start with the same \(\psi_{\beta,k}\) for each \(\beta\); there is no receiver projection or launch retuning. The packet is the fixed incoherent weighted sum of the fibers.
+
+For receiving arm \(\alpha\) define the same-time packet energy \(\overline E_{\alpha|\beta}(s_j;U)\). The arc work identity in the registered physical gauge gives the excursion \(A_{\alpha|\beta}(U)=500c\,\operatorname{range}_j\overline E_{\alpha|\beta}(s_j;U)\) in \(\mathrm{meV\,\mathring A}\) when energies are in eV and \(c\) in \(\mathring{\mathrm A}\). The contrast is \(D_\beta(U)=A_{\mathrm{raw}|\beta}(U)-A_{\mathrm{nom}|\beta}(U)\). Average same-time intervals over fibers first; averaging per-fiber excursions would define a different observable. Neither continuous-time extrema nor infinite-volume limits are in scope.
+
+\section{Static interval enclosures}
+
+Use outward enclosures of the frozen hopping decimals, launch nodes, donor phases and packet/source inputs. Independently bracket the sampled lowest pole using secular inertia, certify the rank-four upper group relative to the free edge, and isolate the lowest group rank before using a residual or overlap estimate. Denote the packet-weighted infidelity between the exact sources by \(\bar\delta\); it is not the error of a single scored trajectory.
+
+\begin{center}\small
+\begin{tabular}{@{}lll@{}}\toprule
+Prerequisite & Registered sufficient test & Verified output and digest \\\midrule
+Packet-weighted source infidelity & \(\bar\delta\le6.0\times10^{-5}\) & \Pending\\
+Native outside-group weight & \(\epsilon_-\le10^{-7}\) & \Pending\\
+Same-grid lowest-pole contrast upper endpoint & \(\le-2.08\ \mathrm{meV\,\mathring A}\) & \Pending\\
+Hopping row-sum bound & \(B\le0.672047\ \mathrm{eV}\) & \Pending\\\bottomrule
+\end{tabular}
+\end{center}
+The static interval report (\path{STATIC_EXTENSION.md}) supplies the enclosure inventory for the closure bundle. A pole-only interval is not an enclosure of the driven common-source contrast.
+
+\section{Four-band reduction and continuous defects}
+
+For the isolated spectral projector \(P(s)\) and contact inclusion \(J\), use \(A=PJ\), \(G=A^\dagger A\) and \(V=AG^{-1/2}\). The smooth orthonormal frame exists from the registered lower bound on \(G\); no arbitrary internal eigenvector traversal is substituted. In the physical donor gauge the reduced equation is
+\[
+i\eta\,a'=(V^\dagger H V-i\eta V^\dagger V')a,\qquad \eta=F/\pi .
+\]
+The \(V'\) term includes the physical donor phases. Bound the contour quadratures for \(P\) and \(P'\) separately. At a scoring time, the other-three-rank projector is computed as the complement of the lowest rank of \(V^\dagger HV\), using its isolated lowest eigenvalue.
+
+Each of the eight fiber trajectories has 64 four-score-interval slabs. The registered choices are 96 contour nodes, degree-10 generator interpolation, and 16 degree-16 microsteps per slab. Use continuous defect integrals and all endpoint/interface jumps. In a homogeneous unitary frame the norm error is bounded by initial discrepancy plus the integrated defect and jump sum, not by fitting a convergence rate. Treat validation of a time slab differently from a sample-residual or work-closure check.
+
+\section{Packet-weighted higher-rank occupation}
+
+For fiber \(k\) at score \(j\), assemble outward amplitude allowances for the trial complement, evolution, launch, and scoring projector. If \(u_{\alpha,kj}\) is the resulting amplitude cap, the reduced probability cap is \(\sum_k u_{\alpha,kj}^2/4\). Require it to be at most \(8.95\times10^{-7}\) at every score of both receiving arms. The projected Duhamel allowance linking the homogeneous four-band equation to the true group component is bounded by \(5.364\times10^{-5}\) in weighted amplitude using the independently controlled native lower-spectrum leakage. Thus the approved reduced cap suffices for native upper-rank probability at most \(10^{-6}\). Do not treat individual fiber amplitudes, their RMS, and packet probabilities as interchangeable.
+
+\begin{center}\small
+\begin{tabular}{@{}llll@{}}\toprule
+Receiver & Largest bound over 257 scores & Maximizing score(s) & Gate/replay \\\midrule
+Nominal & \Pending & \Pending & \Pending\\
+Raw & \Pending & \Pending & \Pending\\\bottomrule
+\end{tabular}
+\end{center}
+
+\section{Independent retained sign reduction}
+
+Seal and semantically replay all 512 checkpoints, including the continuous interval arithmetic, predecessor checksums and clocks, before the independent rational reduction of 514 packet scores. The latter recomputes complement amplitudes, endpoint jumps, accumulated allowances and sign arithmetic without using a reported packet verdict as input. It is not an independent repetition of the contour-action solver. With lower/upper spectral widths \(L=U_0+4B\) and \(R=2B\), native lower and higher-rank weights separately transfer to the crossed preparation by the weighted amplitude inequality \((\sqrt{\epsilon_\pm}+\sqrt{\bar\delta})^2\). Spectral orthogonality gives the mechanical energy enclosure; interval ranges in the two arms then give the sign enclosure. Preserve the registered \(1.822\ \mathrm{meV\,\mathring A}\) transfer allowance, and demand a strictly negative upper endpoint for each source. A missing or failed occupation gate means inconclusive, not a positive sign.
+
+\begin{center}\small
+\begin{tabular}{@{}llll@{}}\toprule
+Common source & Retained contrast interval & Verdict & Independent reduction digest \\\midrule
+Nominal & \Pending & \Pending & \Pending\\
+Raw & \Pending & \Pending & \Pending\\\bottomrule
+\end{tabular}
+\end{center}
+
+\section{Same-preparation noninteracting endpoint}
+
+This section activates only after both retained signs independently pass and a separate executable registration seals code, exact inputs, environment, caps and checkpoint policy. Evolve the \emph{same} source states, changing only \(U\) in the generator to zero. The noninteracting two-leg evolution factorizes exactly for canonical momenta \(p_\pm=\pi k_0\pm q\). Reuse the one-leg propagator table via \(q\mapsto -q\), with the same donor-phase and half-shift convention on both legs. Form the two momentum-diagonal marginal matrices of each normalized dyadic representative by Gram contraction, retaining orbital coherences. Check the launch energy independently against the direct 16-channel expression.
+
+The validated one-leg scheme uses 1,024 microsteps of width \(1/8192\), degree-eight hopping phase polynomials, degree-16 propagator centers and continuous defect and jump integrals. Each receiver fiber/leg must pass the \(2\times10^{-7}\) trajectory error cap at every score. With leg errors \(e_\pm\), use the tensor bound \(e=e_++e_-+e_+e_-\), and widen the fiber energy by \(4B_\alpha d_{\beta,k}+2B_\alpha e(2+e)\) using the registered launch radius. The approximate-leg trace-norm allowance has factor \(e(2+e)\), not \(2e\) alone. Keep the original energy allowance and full packet width gate \(6\times10^{-6}\) eV.
+
+For packet intervals \([l_j,u_j]\), the range lies in
+\([\max(0,\max_jl_j-\min_j u_j),\,\max_j u_j-\min_jl_j]\).
+Re-reduce the fixed extrema read-only and require a strictly positive contrast lower endpoint for both sources after outward subtraction. A nonpositive lower endpoint or a failed guard is inconclusive.
+
+\begin{center}\small
+\begin{tabular}{@{}llll@{}}\toprule
+Common source & Quenched contrast interval & Verdict & Execution/verification digests \\\midrule
+Nominal & \Gated & \Gated & \Gated\\
+Raw & \Gated & \Gated & \Gated\\\bottomrule
+\end{tabular}
+\end{center}
+The historic fixed-within-arm \(U=0\) simulation is not a common-source datum for this table.
+
+\section{Conditional crossover on the fixed finite grid}
+
+Keep the initial state fixed for each source as the retained interaction parameter is varied. Since \(H_\alpha(s;U)-H_\alpha(s;U')=(U-U')P_{\rm contact}\) with \(\|P_{\rm contact}\|=1\), unitary Duhamel bounds the state difference by \(s|U-U'|/\eta\) on the compact arc. Matrix elements and each fixed-time packet energy are continuous in \(U\), and the maximum and minimum of a fixed finite list of continuous functions are continuous. Hence \(D_\beta(U)\) is continuous. If the two independently verified endpoint signs are opposite, an interior zero exists in \(0<U<U_0\) for that \emph{same source}. There is no implication of a unique zero, of a common zero for both sources, or of an infinite-volume crossover. This section remains conditional until the endpoint tables are independently populated.
+
+\section{Failed seam gates and recovery provenance}
+
+The crossed \(32^2/64^2\) pilot and the separately registered \(128^2\) follow-up retain their original seam failures. The follow-up did not project a crossed launch onto the receiving band or authorize any larger box. These failures concern the spatial localization/seam tests and are not repaired by a finite-grid spectral sign certificate. The interval certificate is a distinct observable-specific approach on a single finite model.
+
+Keep the historical \path{common_preparation_c} and \path{common_preparation_c_box128} manifests, interrupted run records, and replay receipts. For the separate interval production preserve the original laptop prefix (17 replayed slabs), the serial-to-parallel predecessor, and the later 83-slab semantic cutover receipt. The 48-hour revision preserves each fiber's first-start time (including nominal fiber 0's laptop origin) and the original batch deadline (3 December 2026 07:04 Paris). The old supervisor stopped intentionally on handoff. Record the terminal result separately from progress snapshots, with complete ancestry and storage hashes before running the sign reducer.
+
+\begin{center}\small
+\begin{tabular}{@{}ll@{}}\toprule
+Closure record & Final digest or terminal disposition \\\midrule
+Clocks, budget links and predecessor/handoff receipts & \Pending\\
+Complete slab set or audited sealed prefix & \Pending\\
+Packet and independent retained verdict (if qualified) & \Pending\\
+Separate executable endpoint and verifier (if activated) & \Gated\\\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection*{Evidence paths}
+\begin{itemize}\small
+\item Registration and method (repository root):\\
+\path{MOLECULAR_PAIR_SPECTRAL_ROBUSTNESS_PROTOCOL.md}\\
+\path{MOLECULAR_PAIR_FOUR_BAND_CERTIFICATION_DESIGN.md}\\
+\path{MOLECULAR_PAIR_CALLISTO_48H_EXTENSION.md}\\
+\path{MOLECULAR_PAIR_QUENCHED_ENDPOINT_PROTOCOL.md}\\
+\path{MOLECULAR_PAIR_COMMON_PREPARATION_BOX_AUDIT.md}
+\item Under \path{reports/molecular_pair_spectral_robustness/}:\\
+\path{STATIC_EXTENSION.md}, \path{CERTIFICATE_CLOSURE_PREPARATION.md},
+\path{CALLISTO_EXECUTION_NOTES.md}.
+\item Registered replay and independent reducers: \path{two_particle/}. The Lean composition source is \path{bloch_math/lean/PairMotionCertificateComposition.lean}; it checks error accumulation, transfer and continuity implications, not a proof that a numerical endpoint passes.
+\end{itemize}
+\end{document}
