@@ -1,0 +1,52 @@
+# --- Heavy numerical archives (kept locally; to be archived on Zenodo) -------------------------
+# Raw short-arc, quench and common-preparation archives (~700 MB). Every file is listed with its
+# SHA-256 in the sealed manifests under two_particle/ and data/**/SHA256SUMS.
+data/
+# DYN-04 production checkpoints (8.0 GB). Every file is listed with its SHA-256 in
+# reports/molecular_pair_spectral_robustness/quenched_endpoint_production_20261205.sha256
+reports/molecular_pair_spectral_robustness/quenched_endpoint_production/
+
+# --- Private working material (kept locally, never published) ----------------------------------
+docs/reviewer/
+research_notes/
+docs/CLAIMS_AND_EVIDENCE.md
+reports/molecular_pair_spectral_robustness/CALLISTO_EXECUTION_NOTES.md
+private/
+notes/
+scratch/
+
+# --- Secrets and local configuration ------------------------------------------------------------
+.env
+.env.*
+*.pem
+*.key
+.netrc
+*.local
+
+# --- OS, editors, assistants --------------------------------------------------------------------
+.DS_Store
+.idea/
+.vscode/
+.claude/
+CLAUDE.md
+graft/
+
+# --- Python and Lean build output ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+bloch_math/lean/.lake/
+
+# --- LaTeX build output (the released PDFs are tracked; *.log is NOT ignored: run logs are evidence)
+.build/
+*.aux
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.stdout
+
+# --- Ad hoc archives and release packages -------------------------------------------------------
+dist/
